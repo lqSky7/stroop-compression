@@ -170,8 +170,8 @@ For real-world production, this suggests a natural **Two-Tier Serving Architectu
 ### 9. Quick Start & Reproduction
 
 ```bash
-git clone https://github.com/lqSky7/cognitive-working-memory.git
-cd cognitive-working-memory
+git clone https://github.com/lqSky7/stroop-compression.git
+cd stroop-compression
 pip install -r requirements.txt
 
 # Run LongBench Paired Benchmark
