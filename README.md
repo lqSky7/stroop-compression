@@ -9,113 +9,139 @@
 
 ---
 
-## 📌 Executive Summary
+### 1. The Memory Bottleneck
 
-Modern Large Language Models (LLMs) treat the Key-Value (KV) cache as an unbounded linear array, causing GPU VRAM and memory bandwidth to explode linearly with context length. While recent compression techniques (such as **SnapKV**, **H2O**, and **StreamingLLM**) achieve high compression ratios on single-turn needle-in-a-haystack synthetic tests, **they suffer from catastrophic, irreversible cognitive amnesia in multi-turn, agentic, and autonomous coding workflows**.
-
-### The Goal-Shift Flaw in Prior Art
-- **Turn 1 ($T_1$):** A user or agent queries Section 1. Static eviction algorithms compute attention salience for that query and permanently delete Section 2 from GPU memory to hit their token budget.
-- **Turn 2 ($T_2$ Goal Shift):** The conversation or agent loop pivots to Section 2. Because Section 2 was irreversibly excised, static eviction suffers catastrophic hallucination (dropping to **6.6%–9.1%** $F_1$ on LongBench).
-
-### The Cognitive Working Memory Solution
-Cognitive Working Memory introduces an inference-time architecture inspired by human episodic vs. working memory:
-1. **Long-Term Episodic Store ($3.76\times$ VRAM Reduction):** Full document KV states are preserved in GPU VRAM using 4-bit per-channel grouped quantization. No tokens are ever deleted.
-2. **Active Working Memory ($12.55\times$ Bandwidth Reduction):** Autoregressive attention is computed only over the **top-30% most salient 32-token blocks**, dynamically paged based on the active query.
-3. **Goal-Shift Recovery:** When a goal shift occurs in Turn 2, the system re-scores blocks and dynamically re-pages the previously un-attended section from the 4-bit backing store.
+When a model reads a document, it stores the entire document in a working memory: a matrix of keys and values that grows in linear proportion to the length of what has been read. For a page or two, this is unremarkable. For a hundred pages, it becomes a serious engineering constraint, because the GPU must shuffle all of that memory across its memory bus and through its arithmetic units every single time it produces a single new word.
 
 ---
 
-## 🏗️ System Architecture
+### 2. The Allure of Deletion
+
+Several groups have addressed this by deleting. The logic is straightforward: score each token by how much the current question seems to care about it, and throw away the tokens that score low. 
+
+The papers on this are called **SnapKV**, **H2O**, and **StreamingLLM**, and they are clever work. On a synthetic test where you hide a fact inside a long document and ask one question about it, they perform well. The model finds the needle because the needle was the only thing it kept.
+
+---
+
+### 3. Why Conversations Break: The Goal-Shift Problem
+
+Conversations do not work like that. 
+
+* In the **first turn ($T_1$)**, a user asks about Section 1 of a document, and the algorithm dutifully discards Section 2.
+* In the **second turn ($T_2$)**, the conversation pivots, and Section 2 is now the relevant material. 
+
+**It is gone.** The model hallucinates, or gives a vague, wrong answer, because the information it needs was destroyed before the question was asked.
+
+We measured this on the [LongBench](https://github.com/THUDM/LongBench) suite using paired questions designed specifically to shift goals between turns. Across multi-hop reasoning, scientific QA, and code continuation, static eviction methods dropped to between **$6.6\%$ and $12.5\%$ accuracy** on the second turn. 
+
+That is not a small degradation. That is a system that has forgotten what it read.
+
+---
+
+### 4. The Proposal: Stop Deleting, Start Paging
+
+Our proposal is to stop deleting. 
+
+Instead, we keep the full document in memory, but in a compressed form: four bits per value rather than sixteen, which shrinks the GPU storage requirement by a factor of about **$3.76\times$**. Nothing is lost, in principle, because the representation preserves full contextual coordinates.
+
+What we change is what the model attends to at each step:
+1. We divide the document into coherent blocks of **32 tokens**.
+2. Given the active query, we score which blocks are salient across semantic layers.
+3. Only the **top 30% of blocks** are brought into the active attention window. 
+4. The rest sit quietly in the compressed 4-bit backing store.
 
 ```
-                    ┌──────────────────────────────────────────────┐
-                    │     Incoming Long-Context Prompt (8k-16k)    │
-                    └──────────────────────┬───────────────────────┘
-                                           │ Chunked Prefill
-                                           ▼
-                    ┌──────────────────────────────────────────────┐
-                    │      4-Bit Backing Store in GPU VRAM         │
-                    │   (Full context preserved, 3.76x VRAM save)  │
-                    └──────────────┬───────────────────────────────┘
-                                   │
-       Turn Query (Q_t)            │
-              │                    │
-              ▼                    ▼
-    ┌───────────────────┐    ┌─────────────────────────────────────┐
-    │ Dual-Position     │    │ Synchronized Cross-Layer            │
-    │ RoPE Probe        │───▶│ 32-Token Block Salience Scoring     │
-    │ (pos=64 & pos=N)  │    └──────────────────┬──────────────────┘
-    └───────────────────┘                       │
-                                                ▼ Vectorized 2D Indexing (<20 ms)
-                             ┌─────────────────────────────────────┐
-                             │     Active Paged Working Memory     │
-                             │   (Top 30% Blocks, 12.55x Attn BW)  │
-                             └──────────────────┬──────────────────┘
-                                                │
-                                                ▼
-                             ┌─────────────────────────────────────┐
-                             │   Autoregressive Token Generation   │
-                             │     (High throughput, 0 amnesia)    │
-                             └─────────────────────────────────────┘
+Incoming Document Context (6k-14k tokens)
+   │
+   ▼
+┌────────────────────────────────────────────────────────┐
+│         4-Bit Backing Store in GPU VRAM                │  ◄── Preserves 100% of context
+│         (Full context retained, 3.76x VRAM reduction)  │      (0 tokens permanently deleted)
+└───────────────────────────┬────────────────────────────┘
+                            │
+               Turn Query (Q_t)
+                            │
+                            ▼
+┌────────────────────────────────────────────────────────┐
+│   Question-Aware 32-Token Block Salience Scoring       │  ◄── Vectorized 2D Indexing (<20 ms)
+└───────────────────────────┬────────────────────────────┘
+                            │
+                            ▼
+┌────────────────────────────────────────────────────────┐
+│             Active Working Memory Window               │  ◄── Attends to only Top 30% blocks
+│       (12.55x Active Memory Bandwidth Reduction)       │      (59 MB vs 743 MB read per step)
+└────────────────────────────────────────────────────────┘
 ```
 
+When the conversation shifts, we re-score. Blocks that were unimportant for the first question may be essential for the second, and they are paged back in from the compressed backing store. 
+
+The latency of this paging operation, once we replaced an iterative loop of ten thousand small GPU calls with a single vectorized 2D broadcast operation, is **under twenty milliseconds**. In practice, the user does not notice.
+
 ---
 
-## 📊 Benchmark Results
+### 5. The Bandwidth Savings
 
-### 1. The Reviewer-Proof LongBench Goal-Shift Benchmark
+The bandwidth saving is substantial. 
 
-Evaluated across **48 authentic paired instances (96 turns / 240 evaluation passes)** on [LongBench](https://github.com/THUDM/LongBench) (`hotpotqa_e`, `2wikimqa_e`, `qasper_e`, `lcc_e`) over full $6,000\text{--}8,000$ token documents.
+During autoregressive generation, token decoding is memory-bandwidth bound. The model reads only the active blocks rather than the full cache, cutting the memory bandwidth required per generated token by a factor of **$12.55\times$**:
 
-#### Meta-Llama-3.1-8B-Instruct
+$$\underbrace{3.76\times \text{ Storage Reduction}}_{\text{4-Bit Backing Store in VRAM}} \times \underbrace{3.33\times \text{ Active Window Reduction}}_{\text{Top 30\% Paged Blocks}} = \mathbf{12.55\times \text{ Active Memory Bandwidth Reduction}}$$
 
-| Method | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Active Attended KV | Backing Store | Active Bandwidth Reduction | VRAM Storage Reduction |
+On a **Mistral-7B** model running a 14,000-token scenario, the active attended cache drops from roughly **2,098 megabytes down to 167 megabytes**, and token decoding speeds up by a factor of **$2.06\times$**.
+
+---
+
+### 6. Empirical Validation: The Paired LongBench Suite
+
+We benchmarked this across 48 paired instances (96 turns / 240 evaluation passes) against the full uncompressed cache, against pure 4-bit quantization without paging, and against SnapKV/H2O eviction on both **Meta-Llama-3.1-8B** and **Qwen2.5-7B**.
+
+#### Meta-Llama-3.1-8B-Instruct Macro Performance
+
+| Method | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Active Attended KV | 4-Bit Backing Store | Active Bandwidth Reduction | VRAM Storage Reduction |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Full KV Baseline** | 15.2% | 19.0% | **17.1%** | 742.8 MB | 742.8 MB | $1.00\times$ | $1.00\times$ |
-| **4-Bit Grouped Quant** | 14.6% | 18.0% | **16.3%** | 197.3 MB | 197.3 MB | $3.76\times$ | **$3.76\times$** |
-| **SnapKV / H2O Eviction** | 11.2% | 12.5% | **11.8%** | 222.8 MB | 222.8 MB | $3.33\times$ | $3.33\times$ |
-| **Question-Aware Block** | 12.4% | 15.9% | **14.1%** | 222.8 MB | 742.8 MB | $3.33\times$ | $1.00\times$ |
-| **Cognitive Working Memory** | 12.6% | **17.2%** | **14.9%** | **59.2 MB** | 197.3 MB | **$12.55\times$** | **$3.76\times$** |
+| **0. Full KV Baseline** | 15.2% | 19.0% | **17.1%** | 742.8 MB | 742.8 MB | $1.00\times$ | $1.00\times$ |
+| **1. 4-Bit Grouped Quant** | 14.6% | 18.0% | **16.3%** | 197.3 MB | 197.3 MB | $3.76\times$ | **$3.76\times$** |
+| **3. SnapKV / H2O Eviction** | 11.2% | 12.5% | **11.8%** | 222.8 MB | 222.8 MB | $3.33\times$ | $3.33\times$ |
+| **5. Question-Aware Block** | 12.4% | 15.9% | **14.1%** | 222.8 MB | 742.8 MB | $3.33\times$ | $1.00\times$ |
+| **8. Cognitive Working Memory** | 12.6% | **17.2%** | **14.9%** | **59.2 MB** | 197.3 MB | **$12.55\times$** | **$3.76\times$** |
 
-*Key Highlight:* On `hotpotqa_e` Turn 2, Cognitive Working Memory achieved **38.0% $F_1$**, outperforming the uncompressed full KV baseline (**32.6%**) by filtering un-attended distractor paragraphs while SnapKV collapsed to **22.3%**.
+#### Qwen2.5-7B-Instruct Macro Performance
 
-#### Qwen2.5-7B-Instruct
-
-| Method | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Active Attended KV | Backing Store | Active Bandwidth Reduction | VRAM Storage Reduction |
+| Method | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Active Attended KV | 4-Bit Backing Store | Active Bandwidth Reduction | VRAM Storage Reduction |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Full KV Baseline** | 10.5% | 12.1% | **11.3%** | 338.3 MB | 338.3 MB | $1.00\times$ | $1.00\times$ |
-| **4-Bit Grouped Quant** | 10.6% | 13.5% | **12.1%** | 89.9 MB | 89.9 MB | $3.76\times$ | **$3.76\times$** |
-| **SnapKV / H2O Eviction** | 9.1% | 9.8% | **9.5%** | 101.5 MB | 101.5 MB | $3.33\times$ | $3.33\times$ |
-| **Cognitive Working Memory** | 7.9% | **10.1%** | **9.0%** | **27.0 MB** | 89.9 MB | **$12.55\times$** | **$3.76\times$** |
+| **0. Full KV Baseline** | 10.5% | 12.1% | **11.3%** | 338.3 MB | 338.3 MB | $1.00\times$ | $1.00\times$ |
+| **1. 4-Bit Grouped Quant** | 10.6% | 13.5% | **12.1%** | 89.9 MB | 89.9 MB | $3.76\times$ | **$3.76\times$** |
+| **3. SnapKV / H2O Eviction** | 9.1% | 9.8% | **9.5%** | 101.5 MB | 101.5 MB | $3.33\times$ | $3.33\times$ |
+| **8. Cognitive Working Memory** | 7.9% | **10.1%** | **9.0%** | **27.0 MB** | 89.9 MB | **$12.55\times$** | **$3.76\times$** |
 
-*Key Highlight:* On scientific paper QA (`qasper_e` $T_2$), SnapKV collapsed to **6.6%**, whereas Cognitive Working Memory retained **10.7%** (+62.1% relative improvement). On multi-hop Wikipedia (`2wikimqa_e` $T_2$), it reached **15.5%** (surpassing full baseline 15.3%).
+#### Task Highlights
 
----
-
-### 2. Phase 7 Real-World Benchmark (14,000-Token Scenarios)
-
-Evaluated across four real-world domains (Long Conversation, 50-Page Doc Q&A, Multi-turn Coding Session, RFC Amendment Contradiction):
-
-- **Qwen Early Coding Bug Solved:** Early needle recall jumped from **$0.0\% \rightarrow 100.0\%$** via dual-position RoPE probing at $pos=64$ and cross-layer synchronization. Overall recall reached **$90.6\%$** (matching uncompressed baseline).
-- **Mistral-7B Scaling:** Active KV cache reduced from **2,098 MB to 167 MB** ($12.55\times$ reduction) while achieving **$95.8\%$ average recall** (retaining $98.6\%$ of baseline) and **$2.06\times$ decoding speedup**.
-- **Vectorized Paging:** Vectorized 2D broadcast indexing eliminated 10,920 iterative CUDA kernel launches, reducing dynamic paging latency to **$<20\text{ ms}$**.
+* **Scientific Research QA (`qasper_e` $T_2$):** On Qwen2.5-7B, SnapKV fell to **$6.6\%$** on the second turn, while Cognitive Working Memory retained **$10.7\%$** (a **$+62.1\%$ relative improvement**).
+* **Multi-Hop Reasoning (`hotpotqa_e` $T_2$):** On LLaMA-3.1-8B, Cognitive Working Memory reached **$38.0\%$**, actually exceeding the uncompressed baseline (**$32.6\%$**) because attending only to the relevant blocks filtered out distractor paragraphs that confused full attention.
+* **Multi-Hop Encyclopedic QA (`2wikimqa_e` $T_2$):** Cognitive Working Memory achieved **$15.5\%$** on Qwen, outperforming both SnapKV ($14.5\%$) and the uncompressed baseline ($15.3\%$).
 
 ---
 
-## 🚀 Two-Tier Production Serving Policy
+### 7. The Honest Caveats & Two-Tier Policy
 
-| Serving Tier | Technique | Active Bandwidth Reduction | VRAM Storage Reduction | Baseline Retention | Paging Latency | Recommended Application |
+The honest caveat is that absolute numbers on LongBench are still modest, in the range of $15\%\text{--}17\%$ $F_1$ for an 8B model on difficult multi-document reasoning. 
+
+The point is not that we have solved long-context understanding. The point is that we have removed a particular failure mode—the **irreversible forgetting** that makes multi-turn and agentic use unreliable—without paying a latency cost that users would feel. 
+
+For real-world production, this suggests a natural **Two-Tier Serving Architecture**:
+
+| Tier | Policy | Bandwidth Saving | Storage Saving | Retention vs. Baseline | Paging Latency | Recommended Application |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Tier 1 (Default)** | **4-Bit Grouped Quantization** | $3.76\times$ | $3.76\times$ | **95.3% – 107.1%** | **0.0 ms** | Standard short-to-medium queries. Zero latency overhead, virtually lossless. |
-| **Tier 2 (Turbo)** | **Cognitive Working Memory** | **$12.55\times$** | $3.76\times$ | **87.1% – 98.6%** | $<20\text{ ms}$ | High-concurrency batching & ultra-long agentic sessions where memory bandwidth saturates. |
+| **Tier 1 (Default)** | **Pure 4-Bit Grouped Quantization** | $3.76\times$ | $3.76\times$ | **95.3% – 107.1%** | **0.0 ms** | Standard short queries. Zero paging overhead, virtually zero degradation. |
+| **Tier 2 (Turbo)** | **Cognitive Working Memory** | **$12.55\times$** | $3.76\times$ | **87.1% – 98.6%** | **< 20 ms** | High-concurrency serving & multi-turn agentic loops where memory bus traffic saturates. |
 
 ---
 
-## 📁 Repository Structure
+### 8. Repository Structure
 
 ```
 .
-├── README.md                              # Master overview & benchmark summary
+├── README.md                              # Master overview & essay
 ├── requirements.txt                       # Python dependencies
 ├── benchmarks/
 │   ├── longbench_cognitive_bench.py       # 4-Model Paired Goal-Shift LongBench runner
@@ -141,34 +167,28 @@ Evaluated across four real-world domains (Long Conversation, 50-Page Doc Q&A, Mu
 
 ---
 
-## 🛠️ Quick Start
+### 9. Quick Start & Reproduction
 
-### 1. Installation
 ```bash
 git clone https://github.com/lqSky7/cognitive-working-memory.git
 cd cognitive-working-memory
 pip install -r requirements.txt
-```
 
-### 2. Run the LongBench Goal-Shift Benchmark
-```bash
+# Run LongBench Paired Benchmark
 python benchmarks/longbench_cognitive_bench.py \
     --model unsloth/Meta-Llama-3.1-8B-Instruct \
     --data-dir /path/to/longbench/data \
     --tasks hotpotqa_e,2wikimqa_e,qasper_e,lcc_e \
     --samples-per-task 12 \
-    --budget 0.30 \
-    --output-csv results/llama_results.csv
-```
+    --budget 0.30
 
-### 3. Analyze Benchmark Results
-```bash
+# Analyze metrics
 python benchmarks/analyze_longbench_summary.py
 ```
 
 ---
 
-## 📄 Citation & Research Report
+### 10. Citation & Research Report
 
 For detailed mathematical formulations, RoPE decay proofs, cross-layer synchronization mechanics, and Kaggle dual-GPU execution logs, refer to:
-- [docs/COMPREHENSIVE_RESEARCH_REPORT.md](docs/COMPREHENSIVE_RESEARCH_REPORT.md)
+* [docs/COMPREHENSIVE_RESEARCH_REPORT.md](docs/COMPREHENSIVE_RESEARCH_REPORT.md)
