@@ -1077,7 +1077,48 @@ We evaluated the exact same 48 paired instances on `Qwen/Qwen2.5-7B-Instruct`.
 
 ---
 
-### 15.4 Core Scientific Insights from the 4-Model LongBench Benchmark
+### 15.4 Empirical Results: Mistral-7B-Instruct-v0.3
+
+We evaluated the exact same 48 paired instances (240 evaluation passes) on `mistralai/Mistral-7B-Instruct-v0.3` on dual Tesla T4 GPUs.
+
+#### Mistral-7B Macro Benchmark Summary
+
+| Configuration | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Overall EM | Decode Speed | Paging Latency | Active Attended KV | 4-Bit Backing Store | Active Bandwidth Comp | VRAM Storage Comp |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `0_full_kv_baseline` | 13.4% | 14.5% | **14.0%** | 0.0% | 6.89 tok/s | 0.00 ms | 882.0 MB | 882.0 MB | $1.00\times$ | $1.00\times$ |
+| `1_kv_quant_4bit` | 12.7% | 14.0% | **13.4%** | 0.0% | 6.89 tok/s | 0.00 ms | 234.3 MB | 234.3 MB | $3.76\times$ | **$3.76\times$** |
+| `3_snap_h2o_evict` | 10.8% | 12.4% | **11.6%** | 0.0% | 9.64 tok/s | 556.30 ms | 264.6 MB | 264.6 MB | $3.33\times$ | $3.33\times$ |
+| `5_question_aware_block` | 12.2% | 11.5% | **11.8%** | 0.0% | 9.67 tok/s | 2,038.29 ms | 264.6 MB | 882.0 MB | $3.33\times$ | $1.00\times$ |
+| `8_kivi4bit_paged_block_s1_s2` | 12.1% | **11.5%** | **11.8%** | 0.0% | 6.71 tok/s | 2,040.83 ms | **70.3 MB** | 234.3 MB | **$12.55\times$** | **$3.76\times$** |
+
+#### Mistral-7B Task Breakdown
+
+| Task | Configuration | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ |
+| :--- | :--- | :---: | :---: | :---: |
+| **`hotpotqa_e`** | `0_full_kv_baseline` | 13.6% | 18.1% | 15.8% |
+| | `1_kv_quant_4bit` | 13.5% | 16.6% | 15.1% |
+| | `3_snap_h2o_evict` | 12.4% | 15.3% | 13.8% |
+| | `5_question_aware_block` | 12.2% | 14.5% | 13.4% |
+| | `8_kivi4bit_paged_block_s1_s2` | 12.6% | 13.2% | 12.9% |
+| **`2wikimqa_e`** | `0_full_kv_baseline` | 14.5% | 21.3% | 17.9% |
+| | `1_kv_quant_4bit` | 14.7% | 21.3% | 18.0% |
+| | `3_snap_h2o_evict` | 12.7% | 20.5% | 16.6% |
+| | `5_question_aware_block` | 13.5% | 17.1% | 15.3% |
+| | `8_kivi4bit_paged_block_s1_s2` | 13.7% | 17.9% | 15.8% |
+| **`qasper_e`** | `0_full_kv_baseline` | 20.7% | 10.5% | 15.6% |
+| | `1_kv_quant_4bit` | 17.9% | 9.2% | 13.6% |
+| | `3_snap_h2o_evict` | 14.7% | 6.1% | 10.4% |
+| | `5_question_aware_block` | 19.2% | 8.2% | 13.7% |
+| | `8_kivi4bit_paged_block_s1_s2` | 19.0% | **8.9%** | 13.9% |
+| **`lcc_e`** | `0_full_kv_baseline` | 4.9% | 8.2% | 6.5% |
+| | `1_kv_quant_4bit` | 4.9% | 8.8% | 6.8% |
+| | `3_snap_h2o_evict` | 3.6% | 7.6% | 5.6% |
+| | `5_question_aware_block` | 3.8% | 6.0% | 4.9% |
+| | `8_kivi4bit_paged_block_s1_s2` | 3.0% | 6.2% | 4.6% |
+
+---
+
+### 15.5 Core Scientific Insights from the Multi-Model LongBench Benchmark
 
 1. **Catastrophic Failure of Static Eviction on Goal Shift ($T_2$):**
    - On Meta-Llama-3.1-8B, static eviction (`3_snap_h2o_evict`) drops from $22.6\%$ to **$9.1\%$** on `qasper_e` and from $7.0\%$ to **$3.0\%$** on `lcc_e`.

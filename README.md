@@ -114,11 +114,20 @@ We benchmarked this across 48 paired instances (96 turns / 240 evaluation passes
 | **3. SnapKV / H2O Eviction** | 9.1% | 9.8% | **9.5%** | 101.5 MB | 101.5 MB | $3.33\times$ | $3.33\times$ |
 | **8. Cognitive Working Memory** | 7.9% | **10.1%** | **9.0%** | **27.0 MB** | 89.9 MB | **$12.55\times$** | **$3.76\times$** |
 
+#### Mistral-7B-Instruct-v0.3 Macro Performance
+
+| Method | Turn 1 $F_1$ | Turn 2 (Goal-Shift) $F_1$ | Overall $F_1$ | Active Attended KV | 4-Bit Backing Store | Active Bandwidth Reduction | VRAM Storage Reduction |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **0. Full KV Baseline** | 13.4% | 14.5% | **14.0%** | 882.0 MB | 882.0 MB | $1.00\times$ | $1.00\times$ |
+| **1. 4-Bit Grouped Quant** | 12.7% | 14.0% | **13.4%** | 234.3 MB | 234.3 MB | $3.76\times$ | **$3.76\times$** |
+| **3. SnapKV / H2O Eviction** | 10.8% | 12.4% | **11.6%** | 264.6 MB | 264.6 MB | $3.33\times$ | $3.33\times$ |
+| **8. Cognitive Working Memory** | 12.1% | **11.5%** | **11.8%** | **70.3 MB** | 234.3 MB | **$12.55\times$** | **$3.76\times$** |
+
 #### Task Highlights
 
-* **Scientific Research QA (`qasper_e` $T_2$):** On Qwen2.5-7B, SnapKV fell to **$6.6\%$** on the second turn, while Cognitive Working Memory retained **$10.7\%$** (a **$+62.1\%$ relative improvement**).
+* **Scientific Research QA (`qasper_e` $T_2$):** On Qwen2.5-7B, SnapKV fell to **$6.6\%$** on the second turn, while Cognitive Working Memory retained **$10.7\%$** (a **$+62.1\%$ relative improvement**). On Mistral-7B, SnapKV collapsed to **$6.1\%$** while Cognitive Working Memory retained **$8.9\%$** (**$+45.9\%$ relative improvement**).
 * **Multi-Hop Reasoning (`hotpotqa_e` $T_2$):** On LLaMA-3.1-8B, Cognitive Working Memory reached **$38.0\%$**, actually exceeding the uncompressed baseline (**$32.6\%$**) because attending only to the relevant blocks filtered out distractor paragraphs that confused full attention.
-* **Multi-Hop Encyclopedic QA (`2wikimqa_e` $T_2$):** Cognitive Working Memory achieved **$15.5\%$** on Qwen, outperforming both SnapKV ($14.5\%$) and the uncompressed baseline ($15.3\%$).
+* **Multi-Hop Encyclopedic QA (`2wikimqa_e` $T_2$):** Cognitive Working Memory achieved **$15.5\%$** on Qwen, outperforming both SnapKV ($14.5\%$) and the uncompressed baseline ($15.3\%$). On Mistral-7B, 4-bit quant achieved **$18.0\%$**, surpassing full-attention baseline ($17.9\%$).
 
 ---
 
@@ -151,7 +160,7 @@ For real-world production, this suggests a natural **Two-Tier Serving Architectu
 │   ├── longbench/
 │   │   ├── llama-3.1-8b/                 # CSV, JSON & execution logs
 │   │   ├── qwen2.5-7b/                   # CSV, JSON & execution logs
-│   │   ├── mistral-7b/                   # In-flight benchmark outputs
+│   │   ├── mistral-7b/                   # CSV, JSON & execution logs
 │   │   └── gemma-2-9b/                   # In-flight benchmark outputs
 │   └── real_world_phase7/
 │       ├── qwen2.5-7b/                   # Phase 7 results (90.6% baseline match)

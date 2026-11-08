@@ -1,0 +1,575 @@
+[{"stream_name":"stderr","time":7.644193105,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.64425356,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.644257884,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.644260758,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.253189926,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.253222215,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.253227492,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.253231684,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.398892311,"data":"Sun Nov  8 17:47:47 2026       \r\n"}
+,{"stream_name":"stdout","time":9.398940654,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":9.398949144,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\r\n"}
+,{"stream_name":"stdout","time":9.398953566,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":9.398957752,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n"}
+,{"stream_name":"stdout","time":9.398961958,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n"}
+,{"stream_name":"stdout","time":9.39896792,"data":"|                                         |                        |               MIG M. |\r\n"}
+,{"stream_name":"stdout","time":9.398976409,"data":"|=========================================+========================+======================|\r\n"}
+,{"stream_name":"stdout","time":9.449342721,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":9.44936097,"data":"| N/A   57C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":9.449366137,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":9.44936982,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":9.449374147,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":9.449378125,"data":"| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":9.449382052,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":9.449385384,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":9.44938913,"data":"\r\n"}
+,{"stream_name":"stdout","time":9.449393026,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":9.449396973,"data":"| Processes:                                                                              |\r\n"}
+,{"stream_name":"stdout","time":9.44941114,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n"}
+,{"stream_name":"stdout","time":9.449416474,"data":"|        ID   ID                                                               Usage      |\r\n"}
+,{"stream_name":"stdout","time":9.449424334,"data":"|=========================================================================================|\r\n"}
+,{"stream_name":"stdout","time":9.449426967,"data":"|  No running processes found                                                             |\r\n"}
+,{"stream_name":"stdout","time":9.449429271,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":25.598182301,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":25.598211831,"data":"litellm 1.93.2 requires tokenizers\u003c1.0,\u003e=0.21.0, but you have tokenizers 0.20.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.598216812,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.598220825,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.598224606,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":25.598228273,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":30.871282986,"data":"\u001b[0mtotal 358184\r\n"}
+,{"stream_name":"stdout","time":30.87131034,"data":"drwxr-xr-x 2 root root     4096 Aug 28  2023 .\r\n"}
+,{"stream_name":"stdout","time":30.871315642,"data":"drwxrwxrwt 1 root root     4096 Nov  8 17:48 ..\r\n"}
+,{"stream_name":"stdout","time":30.871319146,"data":"-rw-r--r-- 1 root root 11450883 Aug 28  2023 2wikimqa_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.87132267,"data":"-rw-r--r-- 1 root root  6052108 Aug 28  2023 2wikimqa.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871327632,"data":"-rw-r--r-- 1 root root  8248043 Aug 28  2023 dureader.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871334957,"data":"-rw-r--r-- 1 root root 14298882 Aug 28  2023 gov_report_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871337411,"data":"-rw-r--r-- 1 root root 11620138 Aug 28  2023 gov_report.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871339899,"data":"-rw-r--r-- 1 root root 12452228 Aug 28  2023 hotpotqa_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871342244,"data":"-rw-r--r-- 1 root root 11483614 Aug 28  2023 hotpotqa.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871344604,"data":"-rw-r--r-- 1 root root 18530744 Aug 28  2023 lcc_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871346857,"data":"-rw-r--r-- 1 root root  7248719 Aug 28  2023 lcc.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871349169,"data":"-rw-r--r-- 1 root root 13113486 Aug 28  2023 lsht.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871351447,"data":"-rw-r--r-- 1 root root  4484226 Aug 28  2023 multifieldqa_en_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871353802,"data":"-rw-r--r-- 1 root root  4483926 Aug 28  2023 multifieldqa_en.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.87135616,"data":"-rw-r--r-- 1 root root  3568420 Aug 28  2023 multifieldqa_zh.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871366207,"data":"-rw-r--r-- 1 root root 11356086 Aug 28  2023 multi_news_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871368695,"data":"-rw-r--r-- 1 root root  2741331 Aug 28  2023 multi_news.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871370983,"data":"-rw-r--r-- 1 root root 14085077 Aug 28  2023 musique.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871373323,"data":"-rw-r--r-- 1 root root 22715627 Aug 28  2023 narrativeqa.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871375615,"data":"-rw-r--r-- 1 root root 11181195 Aug 28  2023 passage_count_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871377898,"data":"-rw-r--r-- 1 root root 13474970 Aug 28  2023 passage_count.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871380168,"data":"-rw-r--r-- 1 root root 11166710 Aug 28  2023 passage_retrieval_en_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871382552,"data":"-rw-r--r-- 1 root root 11285362 Aug 28  2023 passage_retrieval_en.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871385365,"data":"-rw-r--r-- 1 root root  3707167 Aug 28  2023 passage_retrieval_zh.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871387833,"data":"-rw-r--r-- 1 root root  6899114 Aug 28  2023 qasper_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871390093,"data":"-rw-r--r-- 1 root root  4829368 Aug 28  2023 qasper.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871392415,"data":"-rw-r--r-- 1 root root 11750471 Aug 28  2023 qmsum.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871394671,"data":"-rw-r--r-- 1 root root 21431694 Aug 28  2023 repobench-p_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871397094,"data":"-rw-r--r-- 1 root root 25309838 Aug 28  2023 repobench-p.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871399356,"data":"-rw-r--r-- 1 root root 10671247 Aug 28  2023 samsum_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871401662,"data":"-rw-r--r-- 1 root root  7215647 Aug 28  2023 samsum.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871403913,"data":"-rw-r--r-- 1 root root 11466714 Aug 28  2023 trec_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871407754,"data":"-rw-r--r-- 1 root root  6360293 Aug 28  2023 trec.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871410088,"data":"-rw-r--r-- 1 root root 12797853 Aug 28  2023 triviaqa_e.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871412652,"data":"-rw-r--r-- 1 root root 10300790 Aug 28  2023 triviaqa.jsonl\r\n"}
+,{"stream_name":"stdout","time":30.871414919,"data":"-rw-r--r-- 1 root root  8923352 Aug 28  2023 vcsum.jsonl\r\n"}
+,{"stream_name":"stdout","time":31.566986824,"data":"#!/usr/bin/env python3\r\n"}
+,{"stream_name":"stdout","time":31.567014177,"data":"\"\"\"\r\n"}
+,{"stream_name":"stdout","time":31.567018534,"data":"longbench_cognitive_bench.py\r\n"}
+,{"stream_name":"stdout","time":31.567022149,"data":"============================\r\n"}
+,{"stream_name":"stdout","time":31.567025481,"data":"LongBench Dual-Process Cognitive Working Memory \u0026 Goal-Shift Benchmark\r\n"}
+,{"stream_name":"stdout","time":31.567029419,"data":"----------------------------------------------------------------------\r\n"}
+,{"stream_name":"stdout","time":31.567034316,"data":"Evaluates Cognitive Working Memory (KIVI 4-bit Backing Store + Synchronized\r\n"}
+,{"stream_name":"stdout","time":31.567041469,"data":"Question-Aware 32-Token Block Pooling + Subconscious Habit Drafting) against\r\n"}
+,{"stream_name":"stdout","time":31.567044047,"data":"Full KV Baseline, Quantization-Only, and SnapKV Static Eviction on standardized\r\n"}
+,{"stream_name":"stdout","time":31.567046371,"data":"LongBench tasks:\r\n"}
+,{"stream_name":"stdout","time":31.567048659,"data":"  - hotpotqa_e (Multi-document QA with distractors)\r\n"}
+,{"stream_name":"stdout","time":31.567058302,"data":"  - 2wikimqa_e (Multi-hop multi-document QA)\r\n"}
+,{"stream_name":"stdout","time":31.567060706,"data":"  - qasper_e   (Full academic paper QA)\r\n"}
+,{"stream_name":"stdout","time":31.567062942,"data":"  - lcc_e      (Repository-level code completion)\r\n"}
+,{"stream_name":"stdout","time":31.567065222,"data":"\r\n"}
+,{"stream_name":"stdout","time":31.567067437,"data":"Reviewer-Proof Paired 2-Turn Goal-Shift Protocol:\r\n"}
+,{"stream_name":"stdout","time":31.56706972,"data":"  - Groups official LongBench samples into pairs (D1, Q1, A1) and (D2, Q2, A2).\r\n"}
+,{"stream_name":"stdout","time":31.567072033,"data":"  - Merges contexts into a unified document:\r\n"}
+,{"stream_name":"stdout","time":31.567074264,"data":"      === DOCUMENT SECTION 1 ===\r\n"}
+,{"stream_name":"stdout","time":31.567076593,"data":"      {D1}\r\n"}
+,{"stream_name":"stdout","time":31.567078867,"data":"      === DOCUMENT SECTION 2 ===\r\n"}
+,{"stream_name":"stdout","time":31.567081111,"data":"      {D2}\r\n"}
+,{"stream_name":"stdout","time":31.567083373,"data":"  - Turn 1: Primary query regarding Section 1 (Q1, evaluated on official A1).\r\n"}
+,{"stream_name":"stdout","time":31.567085777,"data":"  - Turn 2: Goal-shift query regarding Section 2 (Q2, evaluated on official A2).\r\n"}
+,{"stream_name":"stdout","time":31.567088206,"data":"  - In Turn 1, static eviction methods (SnapKV/H2O) evict Section 2 permanently.\r\n"}
+,{"stream_name":"stdout","time":42.21945178,"data":"\r\n"}
+,{"stream_name":"stdout","time":42.219487372,"data":"================================================================================\r\n"}
+,{"stream_name":"stdout","time":42.219492993,"data":"LONGBENCH REVIEWER-PROOF COGNITIVE WORKING MEMORY BENCHMARK\r\n"}
+,{"stream_name":"stdout","time":42.219496845,"data":"Model: mistralai/Mistral-7B-Instruct-v0.3 | Device: cuda:0 | KV Budget: 30%\r\n"}
+,{"stream_name":"stdout","time":42.21950062,"data":"Tasks: ['hotpotqa_e', '2wikimqa_e', 'qasper_e', 'lcc_e'] | Pairs/Task: 12 (Total Instances: 48)\r\n"}
+,{"stream_name":"stdout","time":42.219504541,"data":"================================================================================\r\n"}
+,{"stream_name":"stdout","time":42.219508028,"data":"\r\n"}
+,{"stream_name":"stdout","time":42.421165802,"data":"\rtokenizer_config.json: 0.00B [00:00, ?B/s]\rtokenizer_config.json: 141kB [00:00, 180MB/s]\r\n"}
+,{"stream_name":"stdout","time":43.434197639,"data":"\rtokenizer.model:   0%|                               | 0.00/587k [00:00\u003c?, ?B/s]\rtokenizer.model:   0%|                               | 0.00/587k [00:00\u003c?, ?B/s]\rtokenizer.model: 100%|███████████████████████| 587k/587k [00:00\u003c00:00, 1.03MB/s]\rtokenizer.model: 100%|████████████████████████| 587k/587k [00:00\u003c00:00, 724kB/s]\r\n"}
+,{"stream_name":"stdout","time":43.585844697,"data":"\rtokenizer.json: 0.00B [00:00, ?B/s]\rtokenizer.json: 1.96MB [00:00, 58.7MB/s]\r\n"}
+,{"stream_name":"stdout","time":43.788580354,"data":"\rspecial_tokens_map.json:   0%|                        | 0.00/414 [00:00\u003c?, ?B/s]\rspecial_tokens_map.json: 100%|█████████████████| 414/414 [00:00\u003c00:00, 3.92MB/s]\r\n"}
+,{"stream_name":"stdout","time":44.346882559,"data":"Loading mistralai/Mistral-7B-Instruct-v0.3 in 4-bit NF4 pinned strictly to GPU 0...\r\n"}
+,{"stream_name":"stdout","time":44.447805852,"data":"\rconfig.json:   0%|                                    | 0.00/601 [00:00\u003c?, ?B/s]\rconfig.json: 100%|█████████████████████████████| 601/601 [00:00\u003c00:00, 6.93MB/s]\r\n"}
+,{"stream_name":"stdout","time":65.813788965,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\r\n"}
+,{"stream_name":"stdout","time":65.813819592,"data":"I0000 00:00:1794160123.688351      73 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\r\n"}
+,{"stream_name":"stdout","time":75.636392218,"data":"\rmodel.safetensors.index.json: 0.00B [00:00, ?B/s]\rmodel.safetensors.index.json: 23.9kB [00:00, 14.4MB/s]\r\n"}
+,{"stream_name":"stdout","time":75.787774108,"data":"\rDownloading shards:   0%|                                 | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":76.818762132,"data":"\rmodel-00001-of-00003.safetensors:   0%|             | 0.00/4.95G [00:00\u003c?, ?B/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":77.079244819,"data":"\rmodel-00001-of-00003.safetensors:   1%|    | 73.1M/4.95G [00:01\u003c01:07, 72.4MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":78.322473601,"data":"\rmodel-00001-of-00003.safetensors:   5%|▎     | 256M/4.95G [00:01\u003c00:19, 245MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":78.58039162,"data":"\rmodel-00001-of-00003.safetensors:   7%|▍     | 341M/4.95G [00:02\u003c00:35, 130MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":78.835789927,"data":"\rmodel-00001-of-00003.safetensors:  10%|▌     | 475M/4.95G [00:02\u003c00:23, 194MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":79.302985407,"data":"\rmodel-00001-of-00003.safetensors:  23%|█▏   | 1.15G/4.95G [00:03\u003c00:05, 645MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":80.078588588,"data":"\rmodel-00001-of-00003.safetensors:  26%|█▎   | 1.28G/4.95G [00:03\u003c00:07, 519MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":80.335335982,"data":"\rmodel-00001-of-00003.safetensors:  35%|█▊   | 1.75G/4.95G [00:04\u003c00:05, 564MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":80.541339026,"data":"\rmodel-00001-of-00003.safetensors:  39%|█▉   | 1.95G/4.95G [00:04\u003c00:04, 604MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":81.788316199,"data":"\rmodel-00001-of-00003.safetensors:  45%|██▏  | 2.22G/4.95G [00:04\u003c00:03, 696MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":82.297413109,"data":"\rmodel-00001-of-00003.safetensors:  56%|██▊  | 2.76G/4.95G [00:06\u003c00:04, 541MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":82.550287609,"data":"\rmodel-00001-of-00003.safetensors:  61%|███  | 3.02G/4.95G [00:06\u003c00:03, 539MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":89.075221004,"data":"\rmodel-00001-of-00003.safetensors:  67%|███▎ | 3.29G/4.95G [00:06\u003c00:02, 620MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":95.046067278,"data":"\rmodel-00001-of-00003.safetensors:  71%|███▌ | 3.49G/4.95G [00:13\u003c00:12, 120MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":97.375579136,"data":"\rmodel-00001-of-00003.safetensors: 100%|█████| 4.95G/4.95G [00:19\u003c00:00, 185MB/s]\u001b[A\rmodel-00001-of-00003.safetensors: 100%|█████| 4.95G/4.95G [00:21\u003c00:00, 229MB/s]\r\n"}
+,{"stream_name":"stdout","time":97.525450071,"data":"\rDownloading shards:  33%|████████▎                | 1/3 [00:21\u003c00:43, 21.73s/it]\r\n"}
+,{"stream_name":"stdout","time":99.546194288,"data":"\rmodel-00002-of-00003.safetensors:   0%|             | 0.00/5.00G [00:00\u003c?, ?B/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":102.292741975,"data":"\rmodel-00002-of-00003.safetensors:   3%|▏    | 134M/5.00G [00:02\u003c01:12, 66.7MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":103.071461811,"data":"\rmodel-00002-of-00003.safetensors:  23%|█▏   | 1.14G/5.00G [00:04\u003c00:14, 264MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":105.043885378,"data":"\rmodel-00002-of-00003.safetensors:  52%|██▌  | 2.62G/5.00G [00:05\u003c00:03, 612MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":105.820243192,"data":"\rmodel-00002-of-00003.safetensors:  56%|██▊  | 2.82G/5.00G [00:07\u003c00:05, 388MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":108.318045453,"data":"\rmodel-00002-of-00003.safetensors:  70%|███▍ | 3.49G/5.00G [00:08\u003c00:03, 483MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":115.813712466,"data":"\rmodel-00002-of-00003.safetensors:  72%|███▌ | 3.62G/5.00G [00:10\u003c00:04, 280MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":115.964952335,"data":"\rmodel-00002-of-00003.safetensors: 100%|█████| 5.00G/5.00G [00:18\u003c00:00, 216MB/s]\u001b[A\rmodel-00002-of-00003.safetensors: 100%|█████| 5.00G/5.00G [00:18\u003c00:00, 272MB/s]\r\n"}
+,{"stream_name":"stdout","time":116.116343401,"data":"\rDownloading shards:  67%|████████████████▋        | 2/3 [00:40\u003c00:19, 19.88s/it]\r\n"}
+,{"stream_name":"stdout","time":120.143282902,"data":"\rmodel-00003-of-00003.safetensors:   0%|             | 0.00/4.55G [00:00\u003c?, ?B/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":120.620230881,"data":"\rmodel-00003-of-00003.safetensors:   6%|▎    | 274M/4.55G [00:04\u003c01:02, 68.2MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":123.371065336,"data":"\rmodel-00003-of-00003.safetensors:  13%|▊     | 610M/4.55G [00:04\u003c00:24, 159MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":128.975015876,"data":"\rmodel-00003-of-00003.safetensors:  25%|█▎   | 1.15G/4.55G [00:07\u003c00:19, 179MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":133.626217913,"data":"\rmodel-00003-of-00003.safetensors:  61%|███  | 2.76G/4.55G [00:12\u003c00:07, 247MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":137.988884633,"data":"\rmodel-00003-of-00003.safetensors:  80%|███▉ | 3.63G/4.55G [00:17\u003c00:04, 221MB/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":138.229827825,"data":"\rmodel-00003-of-00003.safetensors: 100%|█████| 4.55G/4.55G [00:21\u003c00:00, 228MB/s]\u001b[A\rmodel-00003-of-00003.safetensors: 100%|█████| 4.55G/4.55G [00:22\u003c00:00, 205MB/s]\r\n"}
+,{"stream_name":"stdout","time":138.229858733,"data":"\rDownloading shards: 100%|█████████████████████████| 3/3 [01:02\u003c00:00, 20.98s/it]\rDownloading shards: 100%|█████████████████████████| 3/3 [01:02\u003c00:00, 20.87s/it]\r\n"}
+,{"stream_name":"stdout","time":165.535048384,"data":"\rLoading checkpoint shards:   0%|                          | 0/3 [00:00\u003c?, ?it/s]\rLoading checkpoint shards:  33%|██████            | 1/3 [00:06\u003c00:12,  6.38s/it]\rLoading checkpoint shards:  67%|████████████      | 2/3 [00:11\u003c00:05,  5.59s/it]\rLoading checkpoint shards: 100%|██████████████████| 3/3 [00:16\u003c00:00,  5.35s/it]\rLoading checkpoint shards: 100%|██████████████████| 3/3 [00:16\u003c00:00,  5.50s/it]\r\n"}
+,{"stream_name":"stdout","time":165.687626355,"data":"\rgeneration_config.json:   0%|                         | 0.00/116 [00:00\u003c?, ?B/s]\rgeneration_config.json: 100%|██████████████████| 116/116 [00:00\u003c00:00, 1.46MB/s]\r\n"}
+,{"stream_name":"stdout","time":165.839508034,"data":"Loaded 12 paired samples (24 turns) for task 'hotpotqa_e'.\r\n"}
+,{"stream_name":"stdout","time":165.991890266,"data":"Loaded 12 paired samples (24 turns) for task '2wikimqa_e'.\r\n"}
+,{"stream_name":"stdout","time":166.093601508,"data":"Loaded 12 paired samples (24 turns) for task 'qasper_e'.\r\n"}
+,{"stream_name":"stdout","time":166.296637218,"data":"Loaded 12 paired samples (24 turns) for task 'lcc_e'.\r\n"}
+,{"stream_name":"stdout","time":166.296670305,"data":"\r\n"}
+,{"stream_name":"stdout","time":166.296673895,"data":"[1/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_0\r\n"}
+,{"stream_name":"stdout","time":166.346999454,"data":"    Context Length: 7768 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":234.557771083,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:7.7% | T2 (Goal-Shift) F1:18.2% | Overall F1:12.9% | PageMs:  0.0ms | Spd: 6.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":251.370199082,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:7.7% | T2 (Goal-Shift) F1:13.3% | Overall F1:10.5% | PageMs:  0.0ms | Spd: 6.4tok/s (1.02x)\r\n"}
+,{"stream_name":"stdout","time":261.790751146,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:9.1% | T2 (Goal-Shift) F1:18.2% | Overall F1:13.6% | PageMs:662.1ms | Spd: 9.6tok/s (1.51x)\r\n"}
+,{"stream_name":"stdout","time":274.646073147,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:9.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:4.8% | PageMs:2078.6ms | Spd: 9.5tok/s (1.51x)\r\n"}
+,{"stream_name":"stdout","time":292.955871351,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:7.4% | T2 (Goal-Shift) F1:12.5% | Overall F1:10.0% | PageMs:2063.8ms | Spd: 7.1tok/s (1.13x)\r\n"}
+,{"stream_name":"stdout","time":293.769740754,"data":"\r\n"}
+,{"stream_name":"stdout","time":293.76979166,"data":"[2/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_1\r\n"}
+,{"stream_name":"stdout","time":293.820417807,"data":"    Context Length: 5107 tokens (~2934 words)\r\n"}
+,{"stream_name":"stdout","time":341.557565727,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:4.0% | PageMs:  0.0ms | Spd: 7.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":355.527822542,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:4.0% | PageMs:  0.0ms | Spd: 7.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":367.069041143,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:4.0% | PageMs:547.8ms | Spd:10.1tok/s (1.30x)\r\n"}
+,{"stream_name":"stdout","time":380.030288967,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:7.1% | T2 (Goal-Shift) F1:8.0% | Overall F1:7.6% | PageMs:2036.3ms | Spd:10.1tok/s (1.30x)\r\n"}
+,{"stream_name":"stdout","time":398.812415432,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.7% | T2 (Goal-Shift) F1:8.0% | Overall F1:7.3% | PageMs:2039.2ms | Spd: 6.6tok/s (0.85x)\r\n"}
+,{"stream_name":"stdout","time":399.623742917,"data":"\r\n"}
+,{"stream_name":"stdout","time":399.623779669,"data":"[3/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_2\r\n"}
+,{"stream_name":"stdout","time":399.623785732,"data":"    Context Length: 6100 tokens (~3461 words)\r\n"}
+,{"stream_name":"stdout","time":449.782746917,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:16.7% | T2 (Goal-Shift) F1:42.9% | Overall F1:29.8% | PageMs:  0.0ms | Spd: 7.5tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":460.952886622,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:13.3% | T2 (Goal-Shift) F1:40.0% | Overall F1:26.7% | PageMs:  0.0ms | Spd: 7.4tok/s (0.99x)\r\n"}
+,{"stream_name":"stdout","time":469.153092611,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:16.7% | T2 (Goal-Shift) F1:40.0% | Overall F1:28.3% | PageMs:545.4ms | Spd:10.0tok/s (1.33x)\r\n"}
+,{"stream_name":"stdout","time":478.829700115,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:16.7% | T2 (Goal-Shift) F1:40.0% | Overall F1:28.3% | PageMs:2035.1ms | Spd:10.0tok/s (1.34x)\r\n"}
+,{"stream_name":"stdout","time":491.649107402,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:13.3% | T2 (Goal-Shift) F1:40.0% | Overall F1:26.7% | PageMs:2039.7ms | Spd: 9.4tok/s (1.26x)\r\n"}
+,{"stream_name":"stdout","time":492.40686971,"data":"\r\n"}
+,{"stream_name":"stdout","time":492.40690362,"data":"[4/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_3\r\n"}
+,{"stream_name":"stdout","time":492.457533823,"data":"    Context Length: 7513 tokens (~4380 words)\r\n"}
+,{"stream_name":"stdout","time":557.506675881,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:16.7% | T2 (Goal-Shift) F1:15.4% | Overall F1:16.0% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":570.701570967,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:21.1% | T2 (Goal-Shift) F1:15.4% | Overall F1:18.2% | PageMs:  0.0ms | Spd: 6.7tok/s (1.01x)\r\n"}
+,{"stream_name":"stdout","time":582.882878035,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:12.5% | T2 (Goal-Shift) F1:14.8% | Overall F1:13.7% | PageMs:566.4ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":596.451023022,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:15.4% | Overall F1:7.7% | PageMs:2060.6ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":614.893408207,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:11.4% | T2 (Goal-Shift) F1:15.4% | Overall F1:13.4% | PageMs:2059.0ms | Spd: 6.8tok/s (1.02x)\r\n"}
+,{"stream_name":"stdout","time":615.653012547,"data":"\r\n"}
+,{"stream_name":"stdout","time":615.653044789,"data":"[5/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_4\r\n"}
+,{"stream_name":"stdout","time":615.704014393,"data":"    Context Length: 7304 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":678.467350705,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:30.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:15.0% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":692.282943436,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:30.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:15.0% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":702.823773039,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:30.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:15.0% | PageMs:574.7ms | Spd: 9.6tok/s (1.41x)\r\n"}
+,{"stream_name":"stdout","time":714.877613694,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:30.0% | T2 (Goal-Shift) F1:13.3% | Overall F1:21.7% | PageMs:2098.1ms | Spd: 9.6tok/s (1.42x)\r\n"}
+,{"stream_name":"stdout","time":727.670741172,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:30.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:15.0% | PageMs:2101.8ms | Spd: 9.3tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":728.432369911,"data":"\r\n"}
+,{"stream_name":"stdout","time":728.432403216,"data":"[6/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_5\r\n"}
+,{"stream_name":"stdout","time":728.482894332,"data":"    Context Length: 7108 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":789.771339002,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:14.3% | T2 (Goal-Shift) F1:18.2% | Overall F1:16.2% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":803.573064158,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:12.9% | T2 (Goal-Shift) F1:18.2% | Overall F1:15.5% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":815.619078324,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:14.8% | T2 (Goal-Shift) F1:13.8% | Overall F1:14.3% | PageMs:559.3ms | Spd: 9.5tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":827.364884817,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:18.8% | T2 (Goal-Shift) F1:21.1% | Overall F1:19.9% | PageMs:2084.9ms | Spd: 9.6tok/s (1.40x)\r\n"}
+,{"stream_name":"stdout","time":840.497575137,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:18.8% | T2 (Goal-Shift) F1:18.2% | Overall F1:18.5% | PageMs:2089.3ms | Spd: 9.0tok/s (1.31x)\r\n"}
+,{"stream_name":"stdout","time":841.308421725,"data":"\r\n"}
+,{"stream_name":"stdout","time":841.308464217,"data":"[7/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_6\r\n"}
+,{"stream_name":"stdout","time":841.308470217,"data":"    Context Length: 3947 tokens (~2290 words)\r\n"}
+,{"stream_name":"stdout","time":877.139533069,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:40.0% | T2 (Goal-Shift) F1:12.9% | Overall F1:26.5% | PageMs:  0.0ms | Spd: 8.5tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":887.358497868,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:40.0% | T2 (Goal-Shift) F1:14.8% | Overall F1:27.4% | PageMs:  0.0ms | Spd: 8.5tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":896.226942299,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:26.7% | T2 (Goal-Shift) F1:10.8% | Overall F1:18.7% | PageMs:533.6ms | Spd:10.5tok/s (1.23x)\r\n"}
+,{"stream_name":"stdout","time":906.509793561,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:26.7% | T2 (Goal-Shift) F1:11.1% | Overall F1:18.9% | PageMs:2023.0ms | Spd:10.5tok/s (1.24x)\r\n"}
+,{"stream_name":"stdout","time":919.89128228,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:26.7% | T2 (Goal-Shift) F1:10.3% | Overall F1:18.5% | PageMs:2014.7ms | Spd: 9.4tok/s (1.10x)\r\n"}
+,{"stream_name":"stdout","time":920.648337466,"data":"\r\n"}
+,{"stream_name":"stdout","time":920.648372442,"data":"[8/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_7\r\n"}
+,{"stream_name":"stdout","time":920.699162726,"data":"    Context Length: 9772 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":998.943085094,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:30.8% | T2 (Goal-Shift) F1:10.5% | Overall F1:20.6% | PageMs:  0.0ms | Spd: 5.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1010.697785326,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:30.8% | T2 (Goal-Shift) F1:10.5% | Overall F1:20.6% | PageMs:  0.0ms | Spd: 5.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1020.007738372,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:30.8% | T2 (Goal-Shift) F1:9.5% | Overall F1:20.1% | PageMs:587.0ms | Spd: 9.2tok/s (1.63x)\r\n"}
+,{"stream_name":"stdout","time":1029.570501191,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:30.8% | T2 (Goal-Shift) F1:10.5% | Overall F1:20.6% | PageMs:2090.5ms | Spd: 9.2tok/s (1.64x)\r\n"}
+,{"stream_name":"stdout","time":1041.311692549,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:30.8% | T2 (Goal-Shift) F1:10.5% | Overall F1:20.6% | PageMs:2096.4ms | Spd: 8.5tok/s (1.51x)\r\n"}
+,{"stream_name":"stdout","time":1042.123770894,"data":"\r\n"}
+,{"stream_name":"stdout","time":1042.123831232,"data":"[9/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_8\r\n"}
+,{"stream_name":"stdout","time":1042.174658032,"data":"    Context Length: 7554 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":1105.443595511,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:22.2% | Overall F1:11.1% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1118.384360333,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:30.0% | Overall F1:15.0% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1128.512817888,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:27.3% | Overall F1:13.6% | PageMs:559.5ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":1140.09430277,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:27.3% | Overall F1:13.6% | PageMs:2048.1ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":1154.04050724,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:27.3% | Overall F1:13.6% | PageMs:2047.1ms | Spd: 9.8tok/s (1.47x)\r\n"}
+,{"stream_name":"stdout","time":1154.851187133,"data":"\r\n"}
+,{"stream_name":"stdout","time":1154.85121999,"data":"[10/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_9\r\n"}
+,{"stream_name":"stdout","time":1154.901828506,"data":"    Context Length: 6750 tokens (~4098 words)\r\n"}
+,{"stream_name":"stdout","time":1215.181108338,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:5.9% | Overall F1:2.9% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1230.541669221,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:5.9% | Overall F1:2.9% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1239.9994251,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:14.3% | Overall F1:7.1% | PageMs:557.6ms | Spd: 9.8tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":1253.457080341,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2063.2ms | Spd: 9.7tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":1269.135836648,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:10.0% | Overall F1:5.0% | PageMs:2064.9ms | Spd: 6.7tok/s (0.94x)\r\n"}
+,{"stream_name":"stdout","time":1269.946729239,"data":"\r\n"}
+,{"stream_name":"stdout","time":1269.946760177,"data":"[11/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_10\r\n"}
+,{"stream_name":"stdout","time":1269.997494714,"data":"    Context Length: 7799 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":1339.055900166,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:6.7% | T2 (Goal-Shift) F1:33.3% | Overall F1:20.0% | PageMs:  0.0ms | Spd: 6.4tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1353.758516713,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:6.7% | T2 (Goal-Shift) F1:13.3% | Overall F1:10.0% | PageMs:  0.0ms | Spd: 6.4tok/s (1.01x)\r\n"}
+,{"stream_name":"stdout","time":1364.507025178,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:7.7% | T2 (Goal-Shift) F1:6.5% | Overall F1:7.1% | PageMs:565.1ms | Spd: 9.5tok/s (1.48x)\r\n"}
+,{"stream_name":"stdout","time":1377.099883554,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:6.7% | T2 (Goal-Shift) F1:6.5% | Overall F1:6.6% | PageMs:2049.9ms | Spd: 9.5tok/s (1.48x)\r\n"}
+,{"stream_name":"stdout","time":1393.177750107,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.7% | T2 (Goal-Shift) F1:6.5% | Overall F1:6.6% | PageMs:2055.9ms | Spd: 6.8tok/s (1.06x)\r\n"}
+,{"stream_name":"stdout","time":1393.989733908,"data":"\r\n"}
+,{"stream_name":"stdout","time":1393.989776798,"data":"[12/48] Task: hotpotqa_e | ID: hotpotqa_e_pair_11\r\n"}
+,{"stream_name":"stdout","time":1393.989781707,"data":"    Context Length: 7516 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":1460.033283516,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:29.6% | Overall F1:14.8% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1475.90487404,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:29.6% | Overall F1:14.8% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1488.042188224,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:20.0% | Overall F1:10.0% | PageMs:557.6ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":1501.658417967,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:21.4% | Overall F1:10.7% | PageMs:2054.8ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":1521.580104696,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2053.9ms | Spd: 6.1tok/s (0.92x)\r\n"}
+,{"stream_name":"stdout","time":1522.391095664,"data":"\r\n"}
+,{"stream_name":"stdout","time":1522.391134682,"data":"[13/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_0\r\n"}
+,{"stream_name":"stdout","time":1522.39114184,"data":"    Context Length: 6756 tokens (~3694 words)\r\n"}
+,{"stream_name":"stdout","time":1578.871335044,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:10.5% | T2 (Goal-Shift) F1:14.3% | Overall F1:12.4% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1591.315728246,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:7.4% | T2 (Goal-Shift) F1:14.3% | Overall F1:10.8% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1601.192146569,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:6.2% | T2 (Goal-Shift) F1:14.3% | Overall F1:10.3% | PageMs:559.9ms | Spd: 9.7tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":1614.560957232,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2035.7ms | Spd: 9.7tok/s (1.36x)\r\n"}
+,{"stream_name":"stdout","time":1632.304413009,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:9.5% | Overall F1:4.8% | PageMs:2035.6ms | Spd: 7.0tok/s (0.98x)\r\n"}
+,{"stream_name":"stdout","time":1633.115018103,"data":"\r\n"}
+,{"stream_name":"stdout","time":1633.115053698,"data":"[14/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_1\r\n"}
+,{"stream_name":"stdout","time":1633.115060029,"data":"    Context Length: 7539 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":1699.786433772,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:6.5% | T2 (Goal-Shift) F1:29.6% | Overall F1:18.0% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1716.131129234,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:29.6% | Overall F1:14.8% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1728.214952621,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:25.0% | Overall F1:12.5% | PageMs:555.4ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":1741.788766881,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:29.6% | Overall F1:14.8% | PageMs:2055.2ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":1760.051018427,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:29.6% | Overall F1:14.8% | PageMs:2057.7ms | Spd: 7.1tok/s (1.08x)\r\n"}
+,{"stream_name":"stdout","time":1760.861521839,"data":"\r\n"}
+,{"stream_name":"stdout","time":1760.86154953,"data":"[15/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_2\r\n"}
+,{"stream_name":"stdout","time":1760.91329969,"data":"    Context Length: 8006 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":1830.847235591,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:16.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:8.0% | PageMs:  0.0ms | Spd: 6.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1847.786408272,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:13.8% | T2 (Goal-Shift) F1:0.0% | Overall F1:6.9% | PageMs:  0.0ms | Spd: 6.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1859.431749782,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:16.0% | T2 (Goal-Shift) F1:7.4% | Overall F1:11.7% | PageMs:558.3ms | Spd: 9.4tok/s (1.50x)\r\n"}
+,{"stream_name":"stdout","time":1871.530720527,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:20.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:10.0% | PageMs:2065.0ms | Spd: 9.5tok/s (1.51x)\r\n"}
+,{"stream_name":"stdout","time":1890.377056792,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:16.7% | T2 (Goal-Shift) F1:0.0% | Overall F1:8.3% | PageMs:2077.9ms | Spd: 6.0tok/s (0.96x)\r\n"}
+,{"stream_name":"stdout","time":1891.189732027,"data":"\r\n"}
+,{"stream_name":"stdout","time":1891.189755479,"data":"[16/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_3\r\n"}
+,{"stream_name":"stdout","time":1891.240234387,"data":"    Context Length: 6046 tokens (~3431 words)\r\n"}
+,{"stream_name":"stdout","time":1942.7083964,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:22.2% | T2 (Goal-Shift) F1:14.3% | Overall F1:18.3% | PageMs:  0.0ms | Spd: 7.5tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1954.239844155,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:21.6% | T2 (Goal-Shift) F1:14.3% | Overall F1:18.0% | PageMs:  0.0ms | Spd: 7.4tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":1963.653074151,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:22.9% | T2 (Goal-Shift) F1:14.3% | Overall F1:18.6% | PageMs:558.2ms | Spd: 9.9tok/s (1.33x)\r\n"}
+,{"stream_name":"stdout","time":1974.442182838,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:21.1% | T2 (Goal-Shift) F1:14.3% | Overall F1:17.7% | PageMs:2059.8ms | Spd: 9.9tok/s (1.34x)\r\n"}
+,{"stream_name":"stdout","time":1991.69420827,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:21.6% | T2 (Goal-Shift) F1:14.3% | Overall F1:18.0% | PageMs:2066.9ms | Spd: 5.7tok/s (0.76x)\r\n"}
+,{"stream_name":"stdout","time":1992.456141526,"data":"\r\n"}
+,{"stream_name":"stdout","time":1992.456172314,"data":"[17/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_4\r\n"}
+,{"stream_name":"stdout","time":1992.506568342,"data":"    Context Length: 7127 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2053.957228493,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:12.5% | T2 (Goal-Shift) F1:19.0% | Overall F1:15.8% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2064.877591499,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:25.0% | T2 (Goal-Shift) F1:19.0% | Overall F1:22.0% | PageMs:  0.0ms | Spd: 7.0tok/s (1.01x)\r\n"}
+,{"stream_name":"stdout","time":2076.007781499,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:12.5% | T2 (Goal-Shift) F1:16.7% | Overall F1:14.6% | PageMs:558.4ms | Spd: 9.6tok/s (1.40x)\r\n"}
+,{"stream_name":"stdout","time":2086.04069293,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:25.0% | T2 (Goal-Shift) F1:19.0% | Overall F1:22.0% | PageMs:2029.1ms | Spd: 9.7tok/s (1.42x)\r\n"}
+,{"stream_name":"stdout","time":2099.792935148,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:25.0% | T2 (Goal-Shift) F1:19.0% | Overall F1:22.0% | PageMs:2029.6ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2100.604290064,"data":"\r\n"}
+,{"stream_name":"stdout","time":2100.604324694,"data":"[18/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_5\r\n"}
+,{"stream_name":"stdout","time":2100.604330077,"data":"    Context Length: 7666 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2165.019684079,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:8.7% | T2 (Goal-Shift) F1:30.8% | Overall F1:19.7% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2178.227359719,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:8.7% | T2 (Goal-Shift) F1:30.8% | Overall F1:19.7% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2187.638896126,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:9.5% | T2 (Goal-Shift) F1:30.8% | Overall F1:20.1% | PageMs:560.2ms | Spd: 9.5tok/s (1.45x)\r\n"}
+,{"stream_name":"stdout","time":2198.232563037,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:6.9% | T2 (Goal-Shift) F1:18.2% | Overall F1:12.5% | PageMs:2037.0ms | Spd: 9.6tok/s (1.47x)\r\n"}
+,{"stream_name":"stdout","time":2213.669942879,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.7% | T2 (Goal-Shift) F1:18.2% | Overall F1:12.4% | PageMs:2048.1ms | Spd: 6.3tok/s (0.96x)\r\n"}
+,{"stream_name":"stdout","time":2214.533374253,"data":"\r\n"}
+,{"stream_name":"stdout","time":2214.533413728,"data":"[19/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_6\r\n"}
+,{"stream_name":"stdout","time":2214.53341968,"data":"    Context Length: 7241 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2278.9958411,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:13.8% | T2 (Goal-Shift) F1:22.2% | Overall F1:18.0% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2294.707934085,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:15.4% | T2 (Goal-Shift) F1:22.2% | Overall F1:18.8% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2306.386978987,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:16.0% | T2 (Goal-Shift) F1:24.0% | Overall F1:20.0% | PageMs:556.7ms | Spd: 9.6tok/s (1.41x)\r\n"}
+,{"stream_name":"stdout","time":2319.904005518,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:13.8% | T2 (Goal-Shift) F1:22.2% | Overall F1:18.0% | PageMs:2031.9ms | Spd: 9.6tok/s (1.41x)\r\n"}
+,{"stream_name":"stdout","time":2338.732818827,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:13.8% | T2 (Goal-Shift) F1:22.2% | Overall F1:18.0% | PageMs:2039.8ms | Spd: 6.4tok/s (0.94x)\r\n"}
+,{"stream_name":"stdout","time":2339.492770438,"data":"\r\n"}
+,{"stream_name":"stdout","time":2339.49280346,"data":"[20/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_7\r\n"}
+,{"stream_name":"stdout","time":2339.543277916,"data":"    Context Length: 7391 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2405.082761426,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:16.0% | T2 (Goal-Shift) F1:43.8% | Overall F1:29.9% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2421.213641548,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:16.0% | T2 (Goal-Shift) F1:43.8% | Overall F1:29.9% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2433.346728878,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:16.0% | T2 (Goal-Shift) F1:40.0% | Overall F1:28.0% | PageMs:557.9ms | Spd: 9.5tok/s (1.42x)\r\n"}
+,{"stream_name":"stdout","time":2446.960247133,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:13.3% | T2 (Goal-Shift) F1:40.0% | Overall F1:26.7% | PageMs:2075.3ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":2465.862222651,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:18.2% | T2 (Goal-Shift) F1:40.0% | Overall F1:29.1% | PageMs:2083.6ms | Spd: 6.5tok/s (0.97x)\r\n"}
+,{"stream_name":"stdout","time":2466.674427186,"data":"\r\n"}
+,{"stream_name":"stdout","time":2466.674464204,"data":"[21/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_8\r\n"}
+,{"stream_name":"stdout","time":2466.674482161,"data":"    Context Length: 7535 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2528.743415072,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:37.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.8% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2540.413058586,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:37.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.8% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2550.184270768,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:37.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.8% | PageMs:558.5ms | Spd: 9.6tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":2560.371510259,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:37.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.8% | PageMs:2047.7ms | Spd: 9.6tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":2574.118112551,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:37.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.8% | PageMs:2039.1ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2574.928703727,"data":"\r\n"}
+,{"stream_name":"stdout","time":2574.928759018,"data":"[22/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_9\r\n"}
+,{"stream_name":"stdout","time":2574.928799857,"data":"    Context Length: 7354 tokens (~4136 words)\r\n"}
+,{"stream_name":"stdout","time":2634.06467536,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:15.4% | T2 (Goal-Shift) F1:25.0% | Overall F1:20.2% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2644.029043572,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:15.4% | T2 (Goal-Shift) F1:25.0% | Overall F1:20.2% | PageMs:  0.0ms | Spd: 6.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2656.168106632,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:15.4% | Overall F1:7.7% | PageMs:555.1ms | Spd: 9.5tok/s (1.40x)\r\n"}
+,{"stream_name":"stdout","time":2669.689271343,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:6.1% | Overall F1:3.0% | PageMs:2044.2ms | Spd: 9.5tok/s (1.40x)\r\n"}
+,{"stream_name":"stdout","time":2687.344616138,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:6.5% | Overall F1:3.2% | PageMs:2040.5ms | Spd: 7.0tok/s (1.03x)\r\n"}
+,{"stream_name":"stdout","time":2688.155986913,"data":"\r\n"}
+,{"stream_name":"stdout","time":2688.156020109,"data":"[23/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_10\r\n"}
+,{"stream_name":"stdout","time":2688.156025437,"data":"    Context Length: 6900 tokens (~3453 words)\r\n"}
+,{"stream_name":"stdout","time":2749.642729793,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:25.8% | Overall F1:12.9% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2763.099853782,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:25.8% | Overall F1:12.9% | PageMs:  0.0ms | Spd: 7.0tok/s (1.01x)\r\n"}
+,{"stream_name":"stdout","time":2775.133343392,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:24.2% | Overall F1:12.1% | PageMs:563.3ms | Spd: 9.6tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":2788.203832185,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:8.7% | T2 (Goal-Shift) F1:25.8% | Overall F1:17.3% | PageMs:2065.2ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":2807.564394136,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:9.1% | T2 (Goal-Shift) F1:25.0% | Overall F1:17.0% | PageMs:2070.5ms | Spd: 6.1tok/s (0.87x)\r\n"}
+,{"stream_name":"stdout","time":2808.374883909,"data":"\r\n"}
+,{"stream_name":"stdout","time":2808.374934575,"data":"[24/48] Task: 2wikimqa_e | ID: 2wikimqa_e_pair_11\r\n"}
+,{"stream_name":"stdout","time":2808.374943744,"data":"    Context Length: 7844 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2877.789365041,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:15.4% | T2 (Goal-Shift) F1:30.3% | Overall F1:22.8% | PageMs:  0.0ms | Spd: 6.4tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2894.615805261,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:15.4% | T2 (Goal-Shift) F1:30.3% | Overall F1:22.8% | PageMs:  0.0ms | Spd: 6.4tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":2906.864065322,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:15.4% | T2 (Goal-Shift) F1:34.5% | Overall F1:24.9% | PageMs:557.2ms | Spd: 9.4tok/s (1.48x)\r\n"}
+,{"stream_name":"stdout","time":2920.473557444,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:15.4% | T2 (Goal-Shift) F1:30.3% | Overall F1:22.8% | PageMs:2038.2ms | Spd: 9.5tok/s (1.49x)\r\n"}
+,{"stream_name":"stdout","time":2939.94784074,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:15.4% | T2 (Goal-Shift) F1:30.3% | Overall F1:22.8% | PageMs:2040.0ms | Spd: 6.2tok/s (0.97x)\r\n"}
+,{"stream_name":"stdout","time":2940.759975779,"data":"\r\n"}
+,{"stream_name":"stdout","time":2940.760014558,"data":"[25/48] Task: qasper_e | ID: qasper_e_pair_0\r\n"}
+,{"stream_name":"stdout","time":2940.760018243,"data":"    Context Length: 6193 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":2996.737475307,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:67.9% | T2 (Goal-Shift) F1:29.3% | Overall F1:48.6% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3011.544183444,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:67.9% | T2 (Goal-Shift) F1:10.5% | Overall F1:39.2% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3023.277496322,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:46.2% | T2 (Goal-Shift) F1:15.0% | Overall F1:30.6% | PageMs:537.4ms | Spd: 9.8tok/s (1.34x)\r\n"}
+,{"stream_name":"stdout","time":3036.446231038,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:67.9% | T2 (Goal-Shift) F1:21.1% | Overall F1:44.5% | PageMs:1997.3ms | Spd: 9.9tok/s (1.35x)\r\n"}
+,{"stream_name":"stdout","time":3054.389963634,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:67.9% | T2 (Goal-Shift) F1:28.6% | Overall F1:48.2% | PageMs:2004.7ms | Spd: 7.8tok/s (1.06x)\r\n"}
+,{"stream_name":"stdout","time":3055.199898887,"data":"\r\n"}
+,{"stream_name":"stdout","time":3055.199958445,"data":"[26/48] Task: qasper_e | ID: qasper_e_pair_1\r\n"}
+,{"stream_name":"stdout","time":3055.250514107,"data":"    Context Length: 6834 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3116.169448989,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:4.1% | Overall F1:2.0% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3131.551602259,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:3.6% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3143.453766633,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:540.0ms | Spd: 9.7tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":3156.716570238,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:5.9% | T2 (Goal-Shift) F1:7.4% | Overall F1:6.6% | PageMs:2014.8ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":3177.596936289,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.3% | Overall F1:3.6% | PageMs:2003.1ms | Spd: 5.6tok/s (0.80x)\r\n"}
+,{"stream_name":"stdout","time":3178.409151006,"data":"\r\n"}
+,{"stream_name":"stdout","time":3178.409214059,"data":"[27/48] Task: qasper_e | ID: qasper_e_pair_2\r\n"}
+,{"stream_name":"stdout","time":3178.460016495,"data":"    Context Length: 6864 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3239.705567456,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3255.08895487,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3267.034862824,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:545.9ms | Spd: 9.7tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":3280.360130029,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2002.2ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":3301.664628269,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2012.8ms | Spd: 5.5tok/s (0.78x)\r\n"}
+,{"stream_name":"stdout","time":3302.525909026,"data":"\r\n"}
+,{"stream_name":"stdout","time":3302.52595897,"data":"[28/48] Task: qasper_e | ID: qasper_e_pair_3\r\n"}
+,{"stream_name":"stdout","time":3302.525965685,"data":"    Context Length: 6900 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3363.790935745,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:17.4% | Overall F1:8.7% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3379.264370323,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:17.4% | Overall F1:8.7% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3391.15553339,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.5% | Overall F1:4.3% | PageMs:546.1ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":3404.53004759,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:4.8% | Overall F1:2.4% | PageMs:2000.6ms | Spd: 9.7tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":3424.498613944,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:4.3% | Overall F1:2.2% | PageMs:2006.6ms | Spd: 6.1tok/s (0.87x)\r\n"}
+,{"stream_name":"stdout","time":3425.311448666,"data":"\r\n"}
+,{"stream_name":"stdout","time":3425.311485374,"data":"[29/48] Task: qasper_e | ID: qasper_e_pair_4\r\n"}
+,{"stream_name":"stdout","time":3425.311491583,"data":"    Context Length: 6549 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3483.977437293,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:11.5% | T2 (Goal-Shift) F1:5.3% | Overall F1:8.4% | PageMs:  0.0ms | Spd: 7.2tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3499.136903764,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:11.3% | T2 (Goal-Shift) F1:5.3% | Overall F1:8.3% | PageMs:  0.0ms | Spd: 7.2tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3510.977376169,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:11.8% | T2 (Goal-Shift) F1:5.6% | Overall F1:8.7% | PageMs:547.7ms | Spd: 9.7tok/s (1.36x)\r\n"}
+,{"stream_name":"stdout","time":3524.35178874,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:5.1% | T2 (Goal-Shift) F1:17.1% | Overall F1:11.1% | PageMs:2027.8ms | Spd: 9.8tok/s (1.36x)\r\n"}
+,{"stream_name":"stdout","time":3542.858199985,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:3.8% | T2 (Goal-Shift) F1:15.0% | Overall F1:9.4% | PageMs:2033.6ms | Spd: 6.7tok/s (0.94x)\r\n"}
+,{"stream_name":"stdout","time":3543.670448401,"data":"\r\n"}
+,{"stream_name":"stdout","time":3543.670486422,"data":"[30/48] Task: qasper_e | ID: qasper_e_pair_5\r\n"}
+,{"stream_name":"stdout","time":3543.670508398,"data":"    Context Length: 6617 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3602.729667672,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:48.8% | T2 (Goal-Shift) F1:5.7% | Overall F1:27.2% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3617.885998728,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:14.0% | T2 (Goal-Shift) F1:6.5% | Overall F1:10.2% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3629.721544451,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:5.6% | T2 (Goal-Shift) F1:6.5% | Overall F1:6.0% | PageMs:538.6ms | Spd: 9.7tok/s (1.36x)\r\n"}
+,{"stream_name":"stdout","time":3642.989589459,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:46.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:23.3% | PageMs:1989.6ms | Spd: 9.7tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":3665.12827833,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:46.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:23.3% | PageMs:1991.1ms | Spd: 5.3tok/s (0.75x)\r\n"}
+,{"stream_name":"stdout","time":3665.940989611,"data":"\r\n"}
+,{"stream_name":"stdout","time":3665.941025755,"data":"[31/48] Task: qasper_e | ID: qasper_e_pair_6\r\n"}
+,{"stream_name":"stdout","time":3665.941031682,"data":"    Context Length: 6625 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3725.090807685,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:31.1% | T2 (Goal-Shift) F1:11.8% | Overall F1:21.4% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3740.210590186,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:30.4% | T2 (Goal-Shift) F1:12.5% | Overall F1:21.5% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3752.039564847,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:21.7% | T2 (Goal-Shift) F1:11.8% | Overall F1:16.8% | PageMs:540.4ms | Spd: 9.8tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":3765.245496508,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:30.4% | T2 (Goal-Shift) F1:12.9% | Overall F1:21.7% | PageMs:1992.1ms | Spd: 9.8tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":3787.459415977,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:33.3% | T2 (Goal-Shift) F1:12.5% | Overall F1:22.9% | PageMs:2001.9ms | Spd: 5.2tok/s (0.73x)\r\n"}
+,{"stream_name":"stdout","time":3788.270841301,"data":"\r\n"}
+,{"stream_name":"stdout","time":3788.270878904,"data":"[32/48] Task: qasper_e | ID: qasper_e_pair_7\r\n"}
+,{"stream_name":"stdout","time":3788.270884585,"data":"    Context Length: 6587 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3846.963050996,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:24.3% | T2 (Goal-Shift) F1:32.9% | Overall F1:28.6% | PageMs:  0.0ms | Spd: 7.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3862.073031913,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:27.3% | T2 (Goal-Shift) F1:32.6% | Overall F1:29.9% | PageMs:  0.0ms | Spd: 7.2tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3873.909055789,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:11.3% | T2 (Goal-Shift) F1:16.9% | Overall F1:14.1% | PageMs:538.9ms | Spd: 9.7tok/s (1.36x)\r\n"}
+,{"stream_name":"stdout","time":3887.142740629,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:13.2% | T2 (Goal-Shift) F1:18.8% | Overall F1:16.0% | PageMs:2000.1ms | Spd: 9.8tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":3908.23317943,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:13.2% | T2 (Goal-Shift) F1:18.8% | Overall F1:16.0% | PageMs:2007.9ms | Spd: 5.5tok/s (0.77x)\r\n"}
+,{"stream_name":"stdout","time":3909.045056661,"data":"\r\n"}
+,{"stream_name":"stdout","time":3909.045085591,"data":"[33/48] Task: qasper_e | ID: qasper_e_pair_8\r\n"}
+,{"stream_name":"stdout","time":3909.045090356,"data":"    Context Length: 7033 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":3971.357474759,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:14.3% | T2 (Goal-Shift) F1:7.5% | Overall F1:10.9% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3986.908322294,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:13.3% | T2 (Goal-Shift) F1:7.8% | Overall F1:10.6% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":3998.888324646,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:19.5% | T2 (Goal-Shift) F1:8.5% | Overall F1:14.0% | PageMs:549.7ms | Spd: 9.6tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":4012.308504553,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:16.2% | T2 (Goal-Shift) F1:12.2% | Overall F1:14.2% | PageMs:2017.4ms | Spd: 9.7tok/s (1.40x)\r\n"}
+,{"stream_name":"stdout","time":4033.489572916,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:16.2% | T2 (Goal-Shift) F1:16.0% | Overall F1:16.1% | PageMs:2009.1ms | Spd: 5.5tok/s (0.79x)\r\n"}
+,{"stream_name":"stdout","time":4034.301790364,"data":"\r\n"}
+,{"stream_name":"stdout","time":4034.301823141,"data":"[34/48] Task: qasper_e | ID: qasper_e_pair_9\r\n"}
+,{"stream_name":"stdout","time":4034.301830134,"data":"    Context Length: 6186 tokens (~3844 words)\r\n"}
+,{"stream_name":"stdout","time":4090.223214374,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:5.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:2.9% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4105.004440582,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:5.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:2.9% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4116.750877282,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:22.2% | T2 (Goal-Shift) F1:0.0% | Overall F1:11.1% | PageMs:543.7ms | Spd: 9.8tok/s (1.35x)\r\n"}
+,{"stream_name":"stdout","time":4129.831403821,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:16.7% | T2 (Goal-Shift) F1:4.2% | Overall F1:10.4% | PageMs:2003.9ms | Spd: 9.9tok/s (1.35x)\r\n"}
+,{"stream_name":"stdout","time":4149.453354967,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:22.2% | T2 (Goal-Shift) F1:4.1% | Overall F1:13.2% | PageMs:2012.7ms | Spd: 6.2tok/s (0.85x)\r\n"}
+,{"stream_name":"stdout","time":4150.266023246,"data":"\r\n"}
+,{"stream_name":"stdout","time":4150.266060546,"data":"[35/48] Task: qasper_e | ID: qasper_e_pair_10\r\n"}
+,{"stream_name":"stdout","time":4150.266066932,"data":"    Context Length: 6801 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":4210.938377134,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:5.7% | Overall F1:2.9% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4226.300271463,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:5.4% | Overall F1:2.7% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4238.28543428,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:551.9ms | Spd: 9.7tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":4251.651958894,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2014.7ms | Spd: 9.7tok/s (1.37x)\r\n"}
+,{"stream_name":"stdout","time":4272.082598681,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2028.7ms | Spd: 5.8tok/s (0.82x)\r\n"}
+,{"stream_name":"stdout","time":4272.842877653,"data":"\r\n"}
+,{"stream_name":"stdout","time":4272.842909837,"data":"[36/48] Task: qasper_e | ID: qasper_e_pair_11\r\n"}
+,{"stream_name":"stdout","time":4272.893447591,"data":"    Context Length: 7004 tokens (~4410 words)\r\n"}
+,{"stream_name":"stdout","time":4335.024066391,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:44.4% | T2 (Goal-Shift) F1:6.1% | Overall F1:25.3% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4350.540843954,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:44.4% | T2 (Goal-Shift) F1:5.7% | Overall F1:25.1% | PageMs:  0.0ms | Spd: 6.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4362.539386678,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:37.8% | T2 (Goal-Shift) F1:0.0% | Overall F1:18.9% | PageMs:546.4ms | Spd: 9.6tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":4375.908775872,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:27.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:14.0% | PageMs:2002.3ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":4394.410988571,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:24.5% | T2 (Goal-Shift) F1:0.0% | Overall F1:12.2% | PageMs:1999.2ms | Spd: 6.4tok/s (0.93x)\r\n"}
+,{"stream_name":"stdout","time":4395.223040812,"data":"\r\n"}
+,{"stream_name":"stdout","time":4395.223076784,"data":"[37/48] Task: lcc_e | ID: lcc_e_pair_0\r\n"}
+,{"stream_name":"stdout","time":4395.22308095,"data":"    Context Length: 4495 tokens (~928 words)\r\n"}
+,{"stream_name":"stdout","time":4438.024822251,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.7% | Overall F1:3.8% | PageMs:  0.0ms | Spd: 8.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4451.465914358,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.7% | Overall F1:3.8% | PageMs:  0.0ms | Spd: 8.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4462.850362658,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:533.7ms | Spd:10.2tok/s (1.26x)\r\n"}
+,{"stream_name":"stdout","time":4475.617421216,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2020.9ms | Spd:10.3tok/s (1.26x)\r\n"}
+,{"stream_name":"stdout","time":4495.990458776,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2019.3ms | Spd: 5.7tok/s (0.70x)\r\n"}
+,{"stream_name":"stdout","time":4496.80151589,"data":"\r\n"}
+,{"stream_name":"stdout","time":4496.801548765,"data":"[38/48] Task: lcc_e | ID: lcc_e_pair_1\r\n"}
+,{"stream_name":"stdout","time":4496.801569408,"data":"    Context Length: 6779 tokens (~1397 words)\r\n"}
+,{"stream_name":"stdout","time":4557.189335742,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:7.1% | T2 (Goal-Shift) F1:15.4% | Overall F1:11.3% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4572.534533418,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:7.4% | T2 (Goal-Shift) F1:16.7% | Overall F1:12.0% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4584.477628218,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:16.7% | Overall F1:8.3% | PageMs:555.0ms | Spd: 9.7tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":4597.847214525,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:15.4% | Overall F1:7.7% | PageMs:2030.4ms | Spd: 9.7tok/s (1.38x)\r\n"}
+,{"stream_name":"stdout","time":4614.53602734,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:7.4% | T2 (Goal-Shift) F1:16.7% | Overall F1:12.0% | PageMs:2032.7ms | Spd: 7.7tok/s (1.10x)\r\n"}
+,{"stream_name":"stdout","time":4615.346696068,"data":"\r\n"}
+,{"stream_name":"stdout","time":4615.346735008,"data":"[39/48] Task: lcc_e | ID: lcc_e_pair_2\r\n"}
+,{"stream_name":"stdout","time":4615.346739068,"data":"    Context Length: 6219 tokens (~1262 words)\r\n"}
+,{"stream_name":"stdout","time":4671.697830192,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4686.516930573,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.3tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4698.354988405,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:545.1ms | Spd: 9.8tok/s (1.34x)\r\n"}
+,{"stream_name":"stdout","time":4711.560632214,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2032.9ms | Spd: 9.8tok/s (1.35x)\r\n"}
+,{"stream_name":"stdout","time":4732.286548313,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2026.1ms | Spd: 5.7tok/s (0.78x)\r\n"}
+,{"stream_name":"stdout","time":4733.047350695,"data":"\r\n"}
+,{"stream_name":"stdout","time":4733.047382118,"data":"[40/48] Task: lcc_e | ID: lcc_e_pair_3\r\n"}
+,{"stream_name":"stdout","time":4733.097947456,"data":"    Context Length: 9038 tokens (~2311 words)\r\n"}
+,{"stream_name":"stdout","time":4812.732231607,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:7.7% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.8% | PageMs:  0.0ms | Spd: 5.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4831.178223413,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 5.8tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4843.67769856,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:6.7% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.3% | PageMs:569.1ms | Spd: 9.2tok/s (1.60x)\r\n"}
+,{"stream_name":"stdout","time":4857.62728853,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.7% | Overall F1:3.8% | PageMs:2055.6ms | Spd: 9.2tok/s (1.60x)\r\n"}
+,{"stream_name":"stdout","time":4876.217343581,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.4% | Overall F1:3.7% | PageMs:2050.0ms | Spd: 6.7tok/s (1.16x)\r\n"}
+,{"stream_name":"stdout","time":4877.012479881,"data":"\r\n"}
+,{"stream_name":"stdout","time":4877.01251211,"data":"[41/48] Task: lcc_e | ID: lcc_e_pair_4\r\n"}
+,{"stream_name":"stdout","time":4877.01251763,"data":"    Context Length: 6904 tokens (~1747 words)\r\n"}
+,{"stream_name":"stdout","time":4938.396760333,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:44.4% | Overall F1:22.2% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4953.855989316,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:37.0% | Overall F1:18.5% | PageMs:  0.0ms | Spd: 7.0tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":4965.840397514,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:44.4% | Overall F1:22.2% | PageMs:553.5ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":4979.159552698,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:6.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.4% | PageMs:2029.5ms | Spd: 9.7tok/s (1.39x)\r\n"}
+,{"stream_name":"stdout","time":4997.356681648,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.4% | PageMs:2033.9ms | Spd: 6.7tok/s (0.96x)\r\n"}
+,{"stream_name":"stdout","time":4998.168354788,"data":"\r\n"}
+,{"stream_name":"stdout","time":4998.168388748,"data":"[42/48] Task: lcc_e | ID: lcc_e_pair_5\r\n"}
+,{"stream_name":"stdout","time":4998.168394143,"data":"    Context Length: 7409 tokens (~2083 words)\r\n"}
+,{"stream_name":"stdout","time":5063.862257505,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:4.0% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5079.891601338,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.7% | Overall F1:4.3% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5091.928733651,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:4.0% | PageMs:553.4ms | Spd: 9.6tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":5105.492635464,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:6.9% | Overall F1:3.4% | PageMs:2036.4ms | Spd: 9.6tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":5125.547189875,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:3.6% | PageMs:2046.1ms | Spd: 6.0tok/s (0.89x)\r\n"}
+,{"stream_name":"stdout","time":5126.357412205,"data":"\r\n"}
+,{"stream_name":"stdout","time":5126.357445789,"data":"[43/48] Task: lcc_e | ID: lcc_e_pair_6\r\n"}
+,{"stream_name":"stdout","time":5126.357451075,"data":"    Context Length: 7431 tokens (~2885 words)\r\n"}
+,{"stream_name":"stdout","time":5192.271098438,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:3.6% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5208.388908876,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:3.6% | PageMs:  0.0ms | Spd: 6.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5219.77422812,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:8.0% | T2 (Goal-Shift) F1:8.0% | Overall F1:8.0% | PageMs:554.5ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":5233.285481663,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:8.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:7.6% | PageMs:2045.7ms | Spd: 9.5tok/s (1.43x)\r\n"}
+,{"stream_name":"stdout","time":5253.299212034,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:8.0% | T2 (Goal-Shift) F1:7.1% | Overall F1:7.6% | PageMs:2044.2ms | Spd: 5.9tok/s (0.88x)\r\n"}
+,{"stream_name":"stdout","time":5254.110191485,"data":"\r\n"}
+,{"stream_name":"stdout","time":5254.110228281,"data":"[44/48] Task: lcc_e | ID: lcc_e_pair_7\r\n"}
+,{"stream_name":"stdout","time":5254.11023263,"data":"    Context Length: 11363 tokens (~2652 words)\r\n"}
+,{"stream_name":"stdout","time":5353.21496934,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:37.5% | T2 (Goal-Shift) F1:15.4% | Overall F1:26.4% | PageMs:  0.0ms | Spd: 5.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5374.028218589,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:45.2% | T2 (Goal-Shift) F1:15.4% | Overall F1:30.3% | PageMs:  0.0ms | Spd: 5.1tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5387.143729763,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:22.9% | T2 (Goal-Shift) F1:0.0% | Overall F1:11.4% | PageMs:587.4ms | Spd: 8.8tok/s (1.72x)\r\n"}
+,{"stream_name":"stdout","time":5401.682466157,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:25.0% | T2 (Goal-Shift) F1:14.8% | Overall F1:19.9% | PageMs:2076.3ms | Spd: 8.8tok/s (1.72x)\r\n"}
+,{"stream_name":"stdout","time":5421.267541148,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.9% | T2 (Goal-Shift) F1:8.7% | Overall F1:7.8% | PageMs:2083.4ms | Spd: 6.1tok/s (1.21x)\r\n"}
+,{"stream_name":"stdout","time":5422.116585215,"data":"\r\n"}
+,{"stream_name":"stdout","time":5422.116627203,"data":"[45/48] Task: lcc_e | ID: lcc_e_pair_8\r\n"}
+,{"stream_name":"stdout","time":5422.116634083,"data":"    Context Length: 9259 tokens (~2654 words)\r\n"}
+,{"stream_name":"stdout","time":5503.594173882,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 5.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5522.323691731,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 5.7tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5534.933545878,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:6.9% | Overall F1:3.4% | PageMs:572.1ms | Spd: 9.2tok/s (1.61x)\r\n"}
+,{"stream_name":"stdout","time":5548.905532892,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:20.0% | Overall F1:10.0% | PageMs:2054.7ms | Spd: 9.2tok/s (1.61x)\r\n"}
+,{"stream_name":"stdout","time":5567.277066688,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:6.7% | Overall F1:3.3% | PageMs:2063.3ms | Spd: 6.6tok/s (1.17x)\r\n"}
+,{"stream_name":"stdout","time":5568.078821537,"data":"\r\n"}
+,{"stream_name":"stdout","time":5568.078854009,"data":"[46/48] Task: lcc_e | ID: lcc_e_pair_9\r\n"}
+,{"stream_name":"stdout","time":5568.07889979,"data":"    Context Length: 7574 tokens (~2226 words)\r\n"}
+,{"stream_name":"stdout","time":5635.165059894,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5651.553465284,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:12.9% | Overall F1:6.5% | PageMs:  0.0ms | Spd: 6.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5663.713540557,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:558.5ms | Spd: 9.5tok/s (1.44x)\r\n"}
+,{"stream_name":"stdout","time":5677.280039931,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2038.0ms | Spd: 9.5tok/s (1.45x)\r\n"}
+,{"stream_name":"stdout","time":5693.929967293,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2042.2ms | Spd: 7.6tok/s (1.15x)\r\n"}
+,{"stream_name":"stdout","time":5694.742306636,"data":"\r\n"}
+,{"stream_name":"stdout","time":5694.742344747,"data":"[47/48] Task: lcc_e | ID: lcc_e_pair_10\r\n"}
+,{"stream_name":"stdout","time":5694.793063802,"data":"    Context Length: 4919 tokens (~1434 words)\r\n"}
+,{"stream_name":"stdout","time":5740.666962,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:6.2% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.1% | PageMs:  0.0ms | Spd: 7.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5754.469307082,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:6.1% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.0% | PageMs:  0.0ms | Spd: 7.9tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5765.904680238,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:6.2% | T2 (Goal-Shift) F1:6.9% | Overall F1:6.6% | PageMs:535.9ms | Spd:10.1tok/s (1.28x)\r\n"}
+,{"stream_name":"stdout","time":5778.810321465,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:6.2% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.1% | PageMs:2022.5ms | Spd:10.2tok/s (1.29x)\r\n"}
+,{"stream_name":"stdout","time":5797.599864463,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:6.2% | T2 (Goal-Shift) F1:0.0% | Overall F1:3.1% | PageMs:2020.8ms | Spd: 6.3tok/s (0.80x)\r\n"}
+,{"stream_name":"stdout","time":5798.46302085,"data":"\r\n"}
+,{"stream_name":"stdout","time":5798.463055184,"data":"[48/48] Task: lcc_e | ID: lcc_e_pair_11\r\n"}
+,{"stream_name":"stdout","time":5798.463061046,"data":"    Context Length: 5447 tokens (~1540 words)\r\n"}
+,{"stream_name":"stdout","time":5848.688533424,"data":"  [0_full_kv_baseline           ] AttnBandwidth: 1.00x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5862.877185054,"data":"  [1_kv_quant_4bit              ] AttnBandwidth: 3.76x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:  0.0ms | Spd: 7.6tok/s (1.00x)\r\n"}
+,{"stream_name":"stdout","time":5874.507594803,"data":"  [3_snap_h2o_evict             ] AttnBandwidth: 3.33x | VRAM Store:3.33x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:542.5ms | Spd:10.0tok/s (1.31x)\r\n"}
+,{"stream_name":"stdout","time":5887.554140723,"data":"  [5_question_aware_block       ] AttnBandwidth: 3.33x | VRAM Store:1.00x | T1 F1:0.0% | T2 (Goal-Shift) F1:0.0% | Overall F1:0.0% | PageMs:2024.6ms | Spd:10.0tok/s (1.32x)\r\n"}
+,{"stream_name":"stdout","time":5906.773116885,"data":"  [8_kivi4bit_paged_block_s1_s2 ] AttnBandwidth:12.55x | VRAM Store:3.76x | T1 F1:0.0% | T2 (Goal-Shift) F1:20.7% | Overall F1:10.3% | PageMs:2031.3ms | Spd: 6.2tok/s (0.82x)\r\n"}
+,{"stream_name":"stdout","time":5907.637636887,"data":"\r\n"}
+,{"stream_name":"stdout","time":5907.637664298,"data":"Writing results to /kaggle/working/mistral_longbench_results.csv and /kaggle/working/mistral_longbench_results.json...\r\n"}
+,{"stream_name":"stdout","time":5907.637669457,"data":"LongBench benchmark run completed successfully!\r\n"}
+,{"stream_name":"stdout","time":5914.19463721,"data":"=== Mistral-7B-v0.3 LONGBENCH SUMMARY ===\n"}
+,{"stream_name":"stdout","time":5914.194666034,"data":"                                         active_bandwidth_compression  storage_compression  turn1_f1  turn2_goal_shift_f1  overall_f1  paging_time_ms  decode_tokens_per_sec  speedup_vs_baseline\n"}
+,{"stream_name":"stdout","time":5914.194672075,"data":"task_name  method                                                                                                                                                                                \n"}
+,{"stream_name":"stdout","time":5914.194676121,"data":"2wikimqa_e 0_full_kv_baseline                                1.000000             1.000000  0.145382             0.212583    0.178982        0.000000               6.766192             1.000000\n"}
+,{"stream_name":"stdout","time":5914.194681525,"data":"           1_kv_quant_4bit                                   3.764706             3.764706  0.146810             0.212583    0.179696        0.000000               6.781321             1.002254\n"}
+,{"stream_name":"stdout","time":5914.194688837,"data":"           3_snap_h2o_evict                                  3.333333             3.333333  0.126680             0.205437    0.166058      558.266183               9.572149             1.416750\n"}
+,{"stream_name":"stdout","time":5914.194691395,"data":"           5_question_aware_block                            3.333333             1.000000  0.134713             0.171281    0.152997     2048.692669               9.616408             1.423390\n"}
+,{"stream_name":"stdout","time":5914.194694027,"data":"           8_kivi4bit_paged_block_s1_s2                     12.549020             3.764706  0.136588             0.178871    0.157730     2052.441458               6.480971             0.959908\n"}
+,{"stream_name":"stdout","time":5914.194696668,"data":"hotpotqa_e 0_full_kv_baseline                                1.000000             1.000000  0.135623             0.180919    0.158271        0.000000               6.896734             1.000000\n"}
+,{"stream_name":"stdout","time":5914.194699276,"data":"           1_kv_quant_4bit                                   3.764706             3.764706  0.135348             0.165905    0.150627        0.000000               6.907833             1.001900\n"}
+,{"stream_name":"stdout","time":5914.194701733,"data":"           3_snap_h2o_evict                                  3.333333             3.333333  0.123500             0.152612    0.138056      568.008918               9.681325             1.413715\n"}
+,{"stream_name":"stdout","time":5914.19470539,"data":"           5_question_aware_block                            3.333333             1.000000  0.121822             0.145467    0.133645     2060.273337               9.697214             1.416039\n"}
+,{"stream_name":"stdout","time":5914.194707909,"data":"           8_kivi4bit_paged_block_s1_s2                     12.549020             3.764706  0.126407             0.132145    0.129276     2060.480455               7.946947             1.160812\n"}
+,{"stream_name":"stdout","time":5914.194710353,"data":"lcc_e      0_full_kv_baseline                                1.000000             1.000000  0.048821             0.081707    0.065264        0.000000               6.786404             1.000000\n"}
+,{"stream_name":"stdout","time":5914.194721704,"data":"           1_kv_quant_4bit                                   3.764706             3.764706  0.048858             0.087935    0.068397        0.000000               6.793327             1.001091\n"}
+,{"stream_name":"stdout","time":5914.194724457,"data":"           3_snap_h2o_evict                                  3.333333             3.333333  0.036478             0.075754    0.056116      555.055085               9.597194             1.431586\n"}
+,{"stream_name":"stdout","time":5914.19472693,"data":"           5_question_aware_block                            3.333333             1.000000  0.038455             0.059943    0.049199     2038.942438               9.624839             1.435503\n"}
+,{"stream_name":"stdout","time":5914.194729368,"data":"           8_kivi4bit_paged_block_s1_s2                     12.549020             3.764706  0.029542             0.062010    0.045776     2041.097921               6.441856             0.968468\n"}
+,{"stream_name":"stdout","time":5914.194731806,"data":"qasper_e   0_full_kv_baseline                                1.000000             1.000000  0.206888             0.104789    0.155839        0.000000               7.090777             1.000000\n"}
+,{"stream_name":"stdout","time":5914.19473431,"data":"           1_kv_quant_4bit                                   3.764706             3.764706  0.178805             0.092330    0.135568        0.000000               7.094988             1.000588\n"}
+,{"stream_name":"stdout","time":5914.194736752,"data":"           3_snap_h2o_evict                                  3.333333             3.333333  0.146755             0.060551    0.103653      543.885945               9.710615             1.369741\n"}
+,{"stream_name":"stdout","time":5914.194739468,"data":"           5_question_aware_block                            3.333333             1.000000  0.191566             0.082086    0.136826     2005.233032               9.746173             1.374739\n"}
+,{"stream_name":"stdout","time":5914.194741962,"data":"           8_kivi4bit_paged_block_s1_s2                     12.549020             3.764706  0.189732             0.088831    0.139282     2009.290992               5.966991             0.840986\n"}
+,{"stream_name":"stderr","time":5916.875122457,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5916.875148002,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5917.054064774,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5917.054090314,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5917.826942969,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5917.955229061,"data":"[NbConvertApp] Writing 73082 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5920.416033705,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5920.953277191,"data":"[NbConvertApp] Writing 340728 bytes to __results__.html\n"}
+]

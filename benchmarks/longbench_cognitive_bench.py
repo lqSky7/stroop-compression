@@ -137,7 +137,7 @@ class LongBenchBenchmarkResult:
 # ==============================================================================
 
 def get_layer_k(cache: Any, layer_idx: int) -> torch.Tensor:
-    if isinstance(cache, DynamicCache):
+    if hasattr(cache, "key_cache") and len(cache.key_cache) > layer_idx:
         return cache.key_cache[layer_idx]
     elif isinstance(cache, (list, tuple)):
         return cache[layer_idx][0]
@@ -145,7 +145,7 @@ def get_layer_k(cache: Any, layer_idx: int) -> torch.Tensor:
 
 
 def get_layer_v(cache: Any, layer_idx: int) -> torch.Tensor:
-    if isinstance(cache, DynamicCache):
+    if hasattr(cache, "value_cache") and len(cache.value_cache) > layer_idx:
         return cache.value_cache[layer_idx]
     elif isinstance(cache, (list, tuple)):
         return cache[layer_idx][1]
@@ -154,7 +154,7 @@ def get_layer_v(cache: Any, layer_idx: int) -> torch.Tensor:
 
 def clone_kv_cache(past_key_values: Any) -> DynamicCache:
     new_cache = DynamicCache()
-    if isinstance(past_key_values, DynamicCache):
+    if hasattr(past_key_values, "key_cache") and hasattr(past_key_values, "value_cache"):
         for k, v in zip(past_key_values.key_cache, past_key_values.value_cache):
             new_cache.key_cache.append(k.clone())
             new_cache.value_cache.append(v.clone())
@@ -166,16 +166,16 @@ def clone_kv_cache(past_key_values: Any) -> DynamicCache:
 
 
 def get_kv_cache_seq_len(cache: Any) -> int:
-    if isinstance(cache, DynamicCache) and len(cache.key_cache) > 0:
-        return int(cache.key_cache[0].shape[-2])
+    if hasattr(cache, "key_cache") and len(cache.key_cache) > 0:
+        return max(int(k.shape[-2]) for k in cache.key_cache)
     if isinstance(cache, (list, tuple)) and len(cache) > 0:
-        return int(cache[0][0].shape[-2])
+        return max(int(layer[0].shape[-2]) for layer in cache)
     return 0
 
 
 def compute_kv_cache_mb(cache: Any, simulated_bits: int = 16) -> float:
     total_elements = 0
-    if isinstance(cache, DynamicCache):
+    if hasattr(cache, "key_cache") and hasattr(cache, "value_cache"):
         for k, v in zip(cache.key_cache, cache.value_cache):
             total_elements += k.numel() + v.numel()
     elif isinstance(cache, (list, tuple)):
@@ -200,20 +200,33 @@ def chunked_prefill(
     input_ids: torch.Tensor,
     chunk_size: int = 512,
 ) -> DynamicCache:
-    """Prefills long context in small bounded chunks to prevent peak activation OOM."""
+    """
+    Prefills long context. Uses direct prefill with DynamicCache for Gemma2 architectures
+    to prevent sliding-window causal mask dimension mismatches in Hugging Face.
+    """
     device = input_ids.device
     seq_len = input_ids.shape[1]
+
+    # Gemma 2 uses alternating sliding-window layers requiring full attention mask
+    is_gemma2 = "gemma2" in getattr(model.config, "model_type", "").lower()
+    if is_gemma2 or seq_len <= chunk_size:
+        dyn_cache = DynamicCache()
+        out = model(input_ids=input_ids, past_key_values=dyn_cache, use_cache=True)
+        return out.past_key_values
+
     working_cache = DynamicCache()
 
     for start_idx in range(0, seq_len, chunk_size):
         end_idx = min(seq_len, start_idx + chunk_size)
         chunk_ids = input_ids[:, start_idx:end_idx]
         pos_ids = torch.arange(start_idx, end_idx, device=device).unsqueeze(0)
+        cache_pos = torch.arange(start_idx, end_idx, device=device)
 
         out = model(
             input_ids=chunk_ids,
             past_key_values=working_cache,
             position_ids=pos_ids,
+            cache_position=cache_pos,
             use_cache=True,
         )
         working_cache = out.past_key_values
@@ -246,7 +259,7 @@ def quantize_kivi_tensor(tensor: torch.Tensor, bits: int = 4, is_key: bool = Tru
 def quantize_kv_cache(cache: Any, bits: int = 4) -> DynamicCache:
     """Simulates 4-bit compressed backing store."""
     q_cache = DynamicCache()
-    if isinstance(cache, DynamicCache):
+    if hasattr(cache, "key_cache") and hasattr(cache, "value_cache"):
         for layer_idx in range(len(cache.key_cache)):
             k_q = quantize_kivi_tensor(cache.key_cache[layer_idx], bits=bits, is_key=True)
             v_q = quantize_kivi_tensor(cache.value_cache[layer_idx], bits=bits, is_key=False)
@@ -313,14 +326,17 @@ def compress_snap_h2o_static(
 ) -> DynamicCache:
     """Simulates SnapKV static prompt eviction. Permanently evicts 70% of context."""
     compressed = DynamicCache()
-    seq_len = get_kv_cache_seq_len(full_cache)
-    target_len = max(obs_window + 8, int(seq_len * budget_ratio))
-    if target_len >= seq_len:
-        return clone_kv_cache(full_cache)
+    full_seq_len = get_kv_cache_seq_len(full_cache)
 
     for layer_idx in range(len(full_cache.key_cache)):
         k = get_layer_k(full_cache, layer_idx)
         v = get_layer_v(full_cache, layer_idx)
+        cur_layer_len = k.shape[-2]
+        target_len = max(obs_window + 8, int(cur_layer_len * budget_ratio))
+        if target_len >= cur_layer_len:
+            compressed.update(k.clone(), v.clone(), layer_idx)
+            continue
+
         q_end = get_layer_k(query_cache, layer_idx) if query_cache is not None else None
         scores = compute_mean_centered_salience(k, v, obs_window=obs_window, query_k_end=q_end)
         topk_indices = torch.topk(scores, k=target_len, dim=-1).indices
@@ -350,7 +366,7 @@ def compress_question_aware_block_pooling(
     t0 = time.perf_counter()
     compressed = DynamicCache()
     num_layers = len(full_cache.key_cache)
-    seq_len = full_cache.key_cache[0].shape[-2]
+    seq_len = get_kv_cache_seq_len(full_cache)
     target_tokens = max(sink_len + tail_len, int(seq_len * budget_ratio))
     if target_tokens >= seq_len:
         return clone_kv_cache(full_cache), 0.0
@@ -375,10 +391,15 @@ def compress_question_aware_block_pooling(
     for layer_idx in sample_layers:
         k = get_layer_k(full_cache, layer_idx)
         v = get_layer_v(full_cache, layer_idx)
+        cur_l = k.shape[-2]
         q_end = get_layer_k(query_cache_end, layer_idx)
         q_start = get_layer_k(query_cache_start, layer_idx)
         s = compute_mean_centered_salience(k, v, obs_window=tail_len, query_k_end=q_end, query_k_start=q_start)
-        global_token_scores += s.to(root_device)
+        if cur_l == seq_len:
+            global_token_scores += s.to(root_device)
+        else:
+            offset = seq_len - cur_l
+            global_token_scores[offset : offset + cur_l] += s.to(root_device)
 
     mid_scores = global_token_scores[mid_start:mid_end_aligned]
     mid_matrix = mid_scores.view(num_full_blocks, block_size)
@@ -399,12 +420,27 @@ def compress_question_aware_block_pooling(
     for layer_idx in range(num_layers):
         k = get_layer_k(full_cache, layer_idx)
         v = get_layer_v(full_cache, layer_idx)
-        idx_dev = master_idx.to(k.device)
+        cur_l = k.shape[-2]
+        if cur_l == seq_len:
+            idx_dev = master_idx.to(k.device)
+        else:
+            offset = seq_len - cur_l
+            valid_mask = master_idx >= offset
+            if valid_mask.any():
+                layer_indices = master_idx[valid_mask] - offset
+            else:
+                layer_indices = torch.arange(min(cur_l, target_tokens), device=root_device)
+            idx_dev = layer_indices.to(k.device)
         compressed.update(
             k.index_select(dim=-2, index=idx_dev),
             v.index_select(dim=-2, index=idx_dev),
             layer_idx,
         )
+
+    if torch.cuda.is_available():
+        torch.cuda.synchronize()
+    paging_ms = (time.perf_counter() - t0) * 1000.0
+    return compressed, paging_ms
 
     if torch.cuda.is_available():
         torch.cuda.synchronize()
@@ -915,7 +951,7 @@ def run_longbench_benchmark(
                     if turn_idx == 0:
                         t0_snap = time.perf_counter()
                         q_pos_end = torch.arange(context_tokens, context_tokens + t_ids.shape[1], device=target_device).unsqueeze(0)
-                        q_kv_end = model(input_ids=t_ids, position_ids=q_pos_end, use_cache=True).past_key_values
+                        q_kv_end = model(input_ids=t_ids, position_ids=q_pos_end, past_key_values=DynamicCache(), use_cache=True).past_key_values
                         snap_static_kv = compress_snap_h2o_static(full_kv, budget_ratio=budget_ratio, query_cache=q_kv_end)
                         if torch.cuda.is_available():
                             torch.cuda.synchronize()
@@ -929,8 +965,8 @@ def run_longbench_benchmark(
                     t0_q = time.perf_counter()
                     q_pos_end = torch.arange(context_tokens, context_tokens + t_ids.shape[1], device=target_device).unsqueeze(0)
                     q_pos_start = torch.arange(64, 64 + t_ids.shape[1], device=target_device).unsqueeze(0)
-                    q_kv_end = model(input_ids=t_ids, position_ids=q_pos_end, use_cache=True).past_key_values
-                    q_kv_start = model(input_ids=t_ids, position_ids=q_pos_start, use_cache=True).past_key_values
+                    q_kv_end = model(input_ids=t_ids, position_ids=q_pos_end, past_key_values=DynamicCache(), use_cache=True).past_key_values
+                    q_kv_start = model(input_ids=t_ids, position_ids=q_pos_start, past_key_values=DynamicCache(), use_cache=True).past_key_values
                     if torch.cuda.is_available():
                         torch.cuda.synchronize()
                     q_encode_ms = (time.perf_counter() - t0_q) * 1000.0

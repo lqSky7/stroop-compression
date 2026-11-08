@@ -1,0 +1,905 @@
+task_name,sample_id,method,context_tokens,storage_compression,active_bandwidth_compression,effective_kv_mb,backing_store_mb,turn1_f1,turn1_em,turn2_goal_shift_f1,turn2_goal_shift_em,overall_f1,overall_em,habit_acceptance_rate,paging_time_ms,decode_tokens_per_sec,speedup_vs_baseline,turn1_pred,turn2_pred
+hotpotqa_e,hotpotqa_e_pair_0,0_full_kv_baseline,7768,1.0,1.0,971.0,971.0,0.07692307692307693,0.0,0.18181818181818182,0.0,0.12937062937062938,0.0,0.0,0.0,6.327521412820602,1.0,"Jining, Kaiyuan, Liaoning is not mentioned in Document Section 1. Yanzhou District is a district in the prefecture-level city of Jining, in the southwest of Shandong province","The electoral district of Mawson includes the wine region surrounding the town of McLaren Vale, which is approximately 38 kilometers south of Adelaide."
+hotpotqa_e,hotpotqa_e_pair_0,1_kv_quant_4bit,7768,3.764705882352941,3.764705882352941,257.921875,257.921875,0.07692307692307693,0.0,0.13333333333333333,0.0,0.10512820512820513,0.0,0.0,0.0,6.449661612183226,1.0193030084600185,"Jining, Kaiyuan, Liaoning is not mentioned in Document Section 1. Yanzhou District is a district in the prefecture-level city of Jining, in the southwest of Shandong province","The electoral district of Mawson includes the town of McLaren Vale, which is located 38 kilometers south of Adelaide. McLaren Vale is a wine region in the Australian state of South Australia"
+hotpotqa_e,hotpotqa_e_pair_0,3_snap_h2o_evict,7768,3.3333333333333335,3.3333333333333335,291.3,291.3,0.0909090909090909,0.0,0.18181818181818182,0.0,0.13636363636363635,0.0,0.0,662.0984150000027,9.565299990083826,1.5116977669491487,"Jining, Kaiyuan, Liaoning is not mentioned in Document Section 1. Yanzhou District is a district in Jining, Shandong Province, not Liaoning Province.","The electoral district of Mawson includes the wine region around the town of McLaren Vale, which is approximately 35 km south of Adelaide."
+hotpotqa_e,hotpotqa_e_pair_0,5_question_aware_block,7768,1.0,3.3333333333333335,291.3,971.0,0.09523809523809523,0.0,0.0,0.0,0.047619047619047616,0.0,0.0,2078.6384410000096,9.53023558101701,1.5061561959643757,"Jining, Kaiyuan, Liaoning is not mentioned in Document Section 1. Yanzhou District is in Jining, Shandong Province, not Liaoning Province.","The electoral district of Mawson is located in the Adelaide metropolitan area, but the specific town or city within the district is not mentioned in the provided passage. However, it does mention that the district stretches east toward"
+hotpotqa_e,hotpotqa_e_pair_0,8_kivi4bit_paged_block_s1_s2,7768,3.764705882352941,12.549019607843139,77.37656249999999,257.921875,0.07407407407407407,0.0,0.125,0.0,0.09953703703703703,0.0,0.5349881796690308,2063.7622640000473,7.125365008787243,1.1260910147771415,"Jining, Kaiyuan, Liaoning is a city in Liaoning Province, People's Republic of China, while Yanzhou District is a district in the prefecture-level city of Jining, in the south","The electoral district of Mawson does not specifically mention a wine region or a town. However, it is located in the Adelaide metropolitan area, which includes the wine region of McLaren Vale. McLaren Vale is"
+hotpotqa_e,hotpotqa_e_pair_1,0_full_kv_baseline,5107,1.0,1.0,638.375,638.375,0.0,0.0,0.07999999999999999,0.0,0.039999999999999994,0.0,0.0,0.0,7.78044383563083,1.0,"The Rowing Championships mentioned in the document are not specified to be held in a particular German city. However, Reima Karppinen's silver medal was won at the 1981 World Rowing Championships, which were held","Yes, both Dictyosperma and Huernia are described as a genus. Dictyosperma is a monotypic genus, meaning it contains only one species, while Huernia is a genus with"
+hotpotqa_e,hotpotqa_e_pair_1,1_kv_quant_4bit,5107,3.764705882352941,3.764705882352941,169.568359375,169.568359375,0.0,0.0,0.07999999999999999,0.0,0.039999999999999994,0.0,0.0,0.0,7.793560936833203,1.0016859065471693,"The Rowing Championships mentioned in the document are not specified to be held in a particular city. However, it is mentioned that Reima Karppinen won a silver medal in the double sculls at the 1981 World","Yes, both Dictyosperma and Huernia are described as a genus. Dictyosperma is a monotypic genus, meaning it contains only one species, while Huernia is a genus with"
+hotpotqa_e,hotpotqa_e_pair_1,3_snap_h2o_evict,5107,3.3333333333333335,3.3333333333333335,191.5125,191.5125,0.0,0.0,0.07999999999999999,0.0,0.039999999999999994,0.0,0.0,547.7768279999964,10.088665222983646,1.2966696291517754,"The Rowing Championships mentioned in the document are not specified to be held in a particular German city. However, the 1981 World Rowing Championships were held in Munich, West Germany. Reima Karppinen won a","Yes, both Dictyosperma and Huernia are described as a genus. Dictyosperma is a monotypic genus, meaning it contains only one species, while Huernia is a genus with"
+hotpotqa_e,hotpotqa_e_pair_1,5_question_aware_block,5107,1.0,3.3333333333333335,191.5125,638.375,0.07142857142857142,0.0,0.07999999999999999,0.0,0.0757142857142857,0.0,0.0,2036.315669999908,10.115023799217008,1.3000574276874646,"The Rowing Championships mentioned in the document do not specify the location, but it is stated that they were held in 1981. The 1981 World Rowing Championships were held in Oberschleißheim","Yes, both Dictyosperma and Huernia are described as a genus. Dictyosperma is a monotypic genus, meaning it contains only one species, while Huernia is a genus with"
+hotpotqa_e,hotpotqa_e_pair_1,8_kivi4bit_paged_block_s1_s2,5107,3.764705882352941,12.549019607843137,50.8705078125,169.568359375,0.06666666666666667,0.0,0.07999999999999999,0.0,0.07333333333333333,0.0,0.47619047619047616,2039.248638999993,6.595131717798287,0.8476549483714074,"The Rowing Championships mentioned in the document do not specify the location, but it is stated that they were held in 1981. The 1981 World Rowing Championships were held in Oberschleißheim outside Mun","Yes, both Dictyosperma and Huernia are described as a genus. Dictyosperma is a monotypic genus, meaning it contains only one species, while Huernia is a genus that"
+hotpotqa_e,hotpotqa_e_pair_2,0_full_kv_baseline,6100,1.0,1.0,762.5,762.5,0.16666666666666669,0.0,0.42857142857142855,0.0,0.2976190476190476,0.0,0.0,0.0,7.475639321600643,1.0,Sinclair Hill is older than Robert Z. Leonard. Sinclair Hill was born in 1896 and Robert Z. Leonard was born in 1889.,"Willsmere was a railway station located in the suburb of Kew, Melbourne, Australia."
+hotpotqa_e,hotpotqa_e_pair_2,1_kv_quant_4bit,6100,3.764705882352941,3.764705882352941,202.5390625,202.5390625,0.13333333333333333,0.0,0.4,0.0,0.26666666666666666,0.0,0.0,0.0,7.4292223026928115,0.9937908964155465,"Sinclair Hill is older than Robert Z. Leonard. Sinclair Hill was born in 1894 and died in 1945, while Robert Z. Leonard was born in 1889 and died","Willsmere was a railway station located in the inner suburb of Kew, Melbourne, Australia."
+hotpotqa_e,hotpotqa_e_pair_2,3_snap_h2o_evict,6100,3.3333333333333335,3.3333333333333335,228.75,228.75,0.16666666666666669,0.0,0.4,0.0,0.2833333333333333,0.0,0.0,545.3907129999607,9.951599584432337,1.3312038149937864,Sinclair Hill is older than Robert Z. Leonard. Sinclair Hill was born in 1896 and Robert Z. Leonard was born in 1889.,"Willsmere was a railway station located in the inner suburb of Kew, Melbourne, Australia."
+hotpotqa_e,hotpotqa_e_pair_2,5_question_aware_block,6100,1.0,3.3333333333333335,228.75,762.5,0.16666666666666669,0.0,0.4,0.0,0.2833333333333333,0.0,0.0,2035.1432889999614,9.986302326331336,1.335845925240963,"Sinclair Hill is younger than Robert Z. Leonard. Sinclair Hill was born in 1896, while Robert Z. Leonard was born in 1889.","Willsmere was a railway station located in the inner suburb of Kew, Melbourne, Australia."
+hotpotqa_e,hotpotqa_e_pair_2,8_kivi4bit_paged_block_s1_s2,6100,3.764705882352941,12.549019607843137,60.76171875,202.5390625,0.13333333333333333,0.0,0.4,0.0,0.26666666666666666,0.0,0.6280701754385964,2039.7475999999415,9.411326955517366,1.2589327214227162,"Sinclair Hill is older than Robert Z. Leonard. Sinclair Hill was born in 1894 and died in 1945, while Robert Z. Leonard was born in 1889 and died","Willsmere was a railway station located in the inner suburb of Kew, Melbourne, Australia."
+hotpotqa_e,hotpotqa_e_pair_3,0_full_kv_baseline,7513,1.0,1.0,939.125,939.125,0.16666666666666669,0.0,0.15384615384615385,0.0,0.16025641025641027,0.0,0.0,0.0,6.623684998416188,1.0,"The third solo album by David Gates of Bread shares a name with a 1977 film directed by Herbert Ross. The film is titled ""The Goodbye Girl.""","Emilio Sánchez is older than Andrei Olhovskiy. Emilio Sánchez was born on May 29, 1965, while Andrei Olhovskiy was born on April"
+hotpotqa_e,hotpotqa_e_pair_3,1_kv_quant_4bit,7513,3.764705882352941,3.764705882352941,249.455078125,249.455078125,0.21052631578947367,0.0,0.15384615384615385,0.0,0.18218623481781376,0.0,0.0,0.0,6.67423169278544,1.0076312044400269,The third solo album by David Gates of Bread shares a name with a 1977 film directed by Herbert Ross.,"Emilio Sánchez is older than Andrei Olhovskiy. Emilio Sánchez was born on May 29, 1965, while Andrei Olhovskiy was born on April"
+hotpotqa_e,hotpotqa_e_pair_3,3_snap_h2o_evict,7513,3.3333333333333335,3.3333333333333335,281.7375,281.7375,0.125,0.0,0.14814814814814817,0.0,0.13657407407407407,0.0,0.0,566.4406920000147,9.506796714278419,1.4352730717948727,"The third solo album by David Gates of Bread shares a name with a 1977 film directed by Herbert Ross. The film is titled ""The David Gates Songbook,"" and the album is also named after it.","Emilio Sánchez is older than Andrei Olhovskiy. Emilio Sánchez was born on May 6, 1965, while Andrei Olhovskiy was born on August 1"
+hotpotqa_e,hotpotqa_e_pair_3,5_question_aware_block,7513,1.0,3.3333333333333335,281.7375,939.125,0.0,0.0,0.15384615384615385,0.0,0.07692307692307693,0.0,0.0,2060.6439379999983,9.548757573387032,1.4416080438110008,"The third solo album by David Gates of Bread does not share a name with a 1977 film directed by anyone mentioned in the provided document. The film mentioned in the document is ""The Goodbye Girl,"" directed by","Emilio Sánchez is older than Andrei Olhovskiy. Emilio Sánchez was born on May 29, 1965, while Andrei Olhovskiy was born on an unknown"
+hotpotqa_e,hotpotqa_e_pair_3,8_kivi4bit_paged_block_s1_s2,7513,3.764705882352941,12.549019607843139,74.83652343749999,249.455078125,0.1142857142857143,0.0,0.15384615384615385,0.0,0.1340659340659341,0.0,0.5182926829268293,2058.9764040000773,6.76771634201517,1.021744896327863,"The third solo album by David Gates of Bread does not share a name with a 1977 film directed by anyone mentioned in the provided document. The film mentioned in the document is ""The Goodbye Girl,"" directed by Herbert Ross.","Emilio Sánchez is older than Andrei Olhovskiy. Emilio Sánchez was born on May 29, 1965, while Andrei Olhovskiy's birth date is"
+hotpotqa_e,hotpotqa_e_pair_4,0_full_kv_baseline,7304,1.0,1.0,913.0,913.0,0.3,0.0,0.0,0.0,0.15,0.0,0.0,0.0,6.768086696346521,1.0,Oldham County is the county in the commonwealth of Kentucky where Kentucky Route 393 (KY 393) is a state highway.,"The Document Section 2 does not provide specific information about the elevation at the site of the 1999 FIA GT Hockenheim 500km race. However, it does mention that the Hocken"
+hotpotqa_e,hotpotqa_e_pair_4,1_kv_quant_4bit,7304,3.764705882352941,3.764705882352941,242.515625,242.515625,0.3,0.0,0.0,0.0,0.15,0.0,0.0,0.0,6.778145721308547,1.0014862435150922,Oldham County is the county where Kentucky Route 393 (KY 393) is a state highway in the commonwealth of Kentucky.,The text does not provide specific information about the elevation at the site of the 1999 FIA GT Hockenheim 500km race. The passage only mentions that the Hockenheimring has
+hotpotqa_e,hotpotqa_e_pair_4,3_snap_h2o_evict,7304,3.3333333333333335,3.3333333333333335,273.9,273.9,0.3,0.0,0.0,0.0,0.15,0.0,0.0,574.7104780000427,9.560017901111884,1.4125141018469036,Oldham County is the county in the commonwealth of Kentucky where Kentucky Route 393 (KY 393) is a state highway.,"The document does not provide specific information about the change in elevation at the site of the 1999 FIA GT Hockenheim 500km race. However, it is mentioned that the Hockenheim"
+hotpotqa_e,hotpotqa_e_pair_4,5_question_aware_block,7304,1.0,3.3333333333333335,273.9,913.0,0.3,0.0,0.13333333333333333,0.0,0.21666666666666667,0.0,0.0,2098.120525000013,9.588367612182722,1.4167028352870563,Oldham County is the county in the commonwealth of Kentucky where Kentucky Route 393 (KY 393) is a state highway.,"The text does not provide specific information about the change in elevation at the site of the 1999 FIA GT Hockenheim 500km race. However, it is mentioned that the circuit has very little"
+hotpotqa_e,hotpotqa_e_pair_4,8_kivi4bit_paged_block_s1_s2,7304,3.764705882352941,12.549019607843137,72.7546875,242.515625,0.3,0.0,0.0,0.0,0.15,0.0,0.6637096774193548,2101.7560960001447,9.305407474910938,1.3748948399159968,Oldham County is the county where Kentucky Route 393 (KY 393) is a state highway in the commonwealth of Kentucky.,"The text in Document Section 2 does not provide specific information about the elevation change at the Hockenheimring where the 1999 FIA GT Hockenheim 500km took place. However, it"
+hotpotqa_e,hotpotqa_e_pair_5,0_full_kv_baseline,7108,1.0,1.0,888.5,888.5,0.14285714285714285,0.0,0.18181818181818182,0.0,0.16233766233766234,0.0,0.0,0.0,6.893785964694048,1.0,Uruguayan professional footballer Danilo Suárez is best known as a goalkeeper who currently plays for Deportivo Marquense in the Liga Nacional de Fútbol de Guatemala. Lutz Pfannenst,The coastal chain of castles in Scotland that includes Cowie Castle at Stonehaven and Allardice Castle near Inverbervie overlooks the North Sea.
+hotpotqa_e,hotpotqa_e_pair_5,1_kv_quant_4bit,7108,3.764705882352941,3.764705882352941,236.0078125,236.0078125,0.12903225806451613,0.0,0.18181818181818182,0.0,0.15542521994134897,0.0,0.0,0.0,6.897691876696555,1.0005665844606304,"Uruguayan professional footballer Diego Luz is best known for his playmaking skills, range of passing, crossing ability, bending free-kicks with both legs, and head goals. Lutz Pfannenstiel,",The coastal chain of castles in Scotland that includes Cowie Castle at Stonehaven and Allardice Castle near Inverbervie overlooks the North Sea.
+hotpotqa_e,hotpotqa_e_pair_5,3_snap_h2o_evict,7108,3.3333333333333335,3.3333333333333335,266.55,266.55,0.14814814814814814,0.0,0.13793103448275862,0.0,0.14303959131545338,0.0,0.0,559.293020000041,9.533134524164055,1.3828590810604233,Uruguayan professional footballer Danilo Suárez is best known for playing as a goalkeeper for Deportivo Marquense in the Liga Nacional de Fútbol de Guatemala. Lutz Pfannenstiel,"The castles mentioned in Document Section 2, Cowie Castle at Stonehaven and Allardice Castle near Inverbervie, are part of a coastal chain of castles in Scotland overlooking the North Sea."
+hotpotqa_e,hotpotqa_e_pair_5,5_question_aware_block,7108,1.0,3.3333333333333335,266.55,888.5,0.1875,0.0,0.21052631578947367,0.0,0.19901315789473684,0.0,0.0,2084.8809389999587,9.632115393714013,1.397217065201051,Lutz Pfannenstiel and Cristian Jeandet are best known as globetrotters among Uruguayan professional footballers. This is because they have played in the top-leagues of eight different countries throughout their,The coastline where Cowie Castle at Stonehaven and Allardice Castle near Inverbervie are located is along the North Sea.
+hotpotqa_e,hotpotqa_e_pair_5,8_kivi4bit_paged_block_s1_s2,7108,3.764705882352941,12.549019607843139,70.80234374999999,236.0078125,0.1875,0.0,0.18181818181818182,0.0,0.1846590909090909,0.0,0.6462865716429107,2089.274789000001,9.004849266313965,1.3062269865109757,"Uruguayan professional footballer Cristian Jeandet is best known for his extensive career playing in top-leagues of eight different countries, and Lutz Pfannenstiel is among the best known globetrotters. However",The coastal chain of castles in Scotland that includes Cowie Castle at Stonehaven and Allardice Castle near Inverbervie overlooks the North Sea.
+hotpotqa_e,hotpotqa_e_pair_6,0_full_kv_baseline,3947,1.0,1.0,493.375,493.375,0.39999999999999997,0.0,0.12903225806451613,0.0,0.2645161290322581,0.0,0.0,0.0,8.505338101523302,1.0,The genus Sinofranchetia and Stauntonia belong to the family Lardizabalaceae.,"Gareth Evans and Pierre Chenal had different careers, as they worked in different eras and industries.
+
+Pierre Chenal was a French director and screenwriter who flourished in the 1930s and"
+hotpotqa_e,hotpotqa_e_pair_6,1_kv_quant_4bit,3947,3.764705882352941,3.764705882352941,131.052734375,131.052734375,0.39999999999999997,0.0,0.14814814814814814,0.0,0.274074074074074,0.0,0.0,0.0,8.476437262845387,0.9966020352944301,The genus Sinofranchetia and Stauntonia belong to the family Lardizabalaceae.,"Gareth Evans is a Welsh film director, screenwriter, editor, and action choreographer who is best known for the Indonesian action crime films Merantau (2009), The Raid (201"
+hotpotqa_e,hotpotqa_e_pair_6,3_snap_h2o_evict,3947,3.3333333333333335,3.3333333333333335,148.0125,148.0125,0.26666666666666666,0.0,0.10810810810810811,0.0,0.1873873873873874,0.0,0.0,533.5875999999189,10.4719837622077,1.2312248657501543,Both Sinofranchetia and Stauntonia belong to the family Lardizabalaceae.,"Gareth Evans and Pierre Chenal are two different individuals, so it is not appropriate to compare their careers directly.
+
+Gareth Evans is a Welsh film director, writer, and editor, best known for his action films"
+hotpotqa_e,hotpotqa_e_pair_6,5_question_aware_block,3947,1.0,3.3333333333333335,148.0125,493.375,0.26666666666666666,0.0,0.1111111111111111,0.0,0.18888888888888888,0.0,0.0,2023.0133939999178,10.509594780198977,1.2356469142968831,Both Sinofranchetia and Stauntonia belong to the family Lardizabalaceae.,"Gareth Evans and Pierre Chenal are both film directors, but they worked in different eras and geographical regions. Gareth Evans is a Welsh filmmaker who is known for his action films such as ""Merantau"
+hotpotqa_e,hotpotqa_e_pair_6,8_kivi4bit_paged_block_s1_s2,3947,3.764705882352941,12.549019607843137,39.3158203125,131.052734375,0.26666666666666666,0.0,0.10256410256410256,0.0,0.18461538461538463,0.0,0.5998650472334683,2014.7181459997228,9.366650515430349,1.1012672751660262,Both Sinofranchetia and Stauntonia belong to the family Lardizabalaceae.,"Gareth Evans and Pierre Chenal are from different eras, so it's difficult to compare their careers directly. However, if we focus on the information provided in the documents, Pierre Chenal was a French director and screenwriter who was"
+hotpotqa_e,hotpotqa_e_pair_7,0_full_kv_baseline,9772,1.0,1.0,1221.5,1221.5,0.30769230769230765,0.0,0.10526315789473684,0.0,0.20647773279352225,0.0,0.0,0.0,5.644122746552577,1.0,The Russian route M9 forms a part of the European route E22.,"The 1986 drama film that was directed by Lee Doo-yong and starred Lee Mi-sook is ""Mulberry"" (Ppong)."
+hotpotqa_e,hotpotqa_e_pair_7,1_kv_quant_4bit,9772,3.764705882352941,3.764705882352941,324.4609375,324.4609375,0.30769230769230765,0.0,0.10526315789473684,0.0,0.20647773279352225,0.0,0.0,0.0,5.6436762568417445,0.999920892983572,The Russian route M9 forms a part of the European route E22.,"The 1986 drama film that was directed by Lee Doo-yong and starred Lee Mi-sook is ""Mulberry"" (Ppong)."
+hotpotqa_e,hotpotqa_e_pair_7,3_snap_h2o_evict,9772,3.3333333333333335,3.3333333333333335,366.45,366.45,0.30769230769230765,0.0,0.09523809523809523,0.0,0.20146520146520144,0.0,0.0,586.9771389998277,9.196096375651164,1.6293225340055064,The Russian route M9 forms a part of the European route E22.,"The 1986 drama that was directed by Lee Doo-yong and starred Lee Mi-sook is ""Mulberry"" (Korean: 뽕; Hanja: 桑"
+hotpotqa_e,hotpotqa_e_pair_7,5_question_aware_block,9772,1.0,3.3333333333333335,366.45,1221.5,0.30769230769230765,0.0,0.10526315789473684,0.0,0.20647773279352225,0.0,0.0,2090.53552499995,9.242837089991706,1.6376038412058311,The Russian route M9 forms a part of the European route E22.,"The 1986 drama film that was directed by Lee Doo-yong and starred Lee Mi-sook is ""Mulberry"" (Ppong)."
+hotpotqa_e,hotpotqa_e_pair_7,8_kivi4bit_paged_block_s1_s2,9772,3.764705882352941,12.549019607843139,97.33828125,324.4609375,0.30769230769230765,0.0,0.10526315789473684,0.0,0.20647773279352225,0.0,0.5952380952380952,2096.4187699999,8.49674652638517,1.5054149082025141,The Russian route M9 forms a part of the European route E22.,"The 1986 drama film that was directed by Lee Doo-yong and starred Lee Mi-sook is ""Mulberry"" (Ppong)."
+hotpotqa_e,hotpotqa_e_pair_8,0_full_kv_baseline,7554,1.0,1.0,944.25,944.25,0.0,0.0,0.2222222222222222,0.0,0.1111111111111111,0.0,0.0,0.0,6.663554088800918,1.0,"Yes, Wolfgang Becker is a German film director, as he directed the film ""I Was All His I Was All His (German: Ich war ihm hörig)"" in 1958. However, Jacques",Robin Pingeton replaced Cindy Stein as head coach of the Missouri Tigers women's basketball team.
+hotpotqa_e,hotpotqa_e_pair_8,1_kv_quant_4bit,7554,3.764705882352941,3.764705882352941,250.81640625,250.81640625,0.0,0.0,0.3,0.0,0.15,0.0,0.0,0.0,6.644247693594062,0.9971026880025926,"Yes, Wolfgang Becker is a German film director, as he directed the film ""I Was All His I Was All His (German: Ich war ihm hörig)"" in 1958. However, Jacques",Robin Pingeton replaced Cindy Stein as head coach of the University of Missouri's women's basketball team.
+hotpotqa_e,hotpotqa_e_pair_8,3_snap_h2o_evict,7554,3.3333333333333335,3.3333333333333335,283.275,283.275,0.0,0.0,0.2727272727272727,0.0,0.13636363636363635,0.0,0.0,559.4668339999771,9.540181565767206,1.4316956745051237,"Yes, Wolfgang Becker is a German film director, as he directed the films mentioned in Document Section 1, such as ""I Was All His"" and ""Child's Play."" However, Jacques Audiard is French",Robin Pingeton replaced Cindy Stein as head coach of the Missouri Tigers women's basketball team at the University of Missouri.
+hotpotqa_e,hotpotqa_e_pair_8,5_question_aware_block,7554,1.0,3.3333333333333335,283.275,944.25,0.0,0.0,0.2727272727272727,0.0,0.13636363636363635,0.0,0.0,2048.121440999921,9.545938677076165,1.4325596445775863,"Yes, Wolfgang Becker is a German film director, as he directed the films mentioned in Document Section 1, such as ""I Was All His"" and ""Child's Play."" However, Jacques Audiard is French",Robin Pingeton replaced Cindy Stein as head coach of the Missouri Tigers women's basketball team at the University of Missouri.
+hotpotqa_e,hotpotqa_e_pair_8,8_kivi4bit_paged_block_s1_s2,7554,3.764705882352941,12.549019607843137,75.244921875,250.81640625,0.0,0.0,0.2727272727272727,0.0,0.13636363636363635,0.0,0.5912698412698413,2047.131213000057,9.80861226147753,1.4719790866502223,"Yes, Wolfgang Becker is a German film director, as he directed the films mentioned in Document Section 1, such as ""I Was All His"" and ""Child's Play."" However, Jacques Audiard is French",Robin Pingeton replaced Cindy Stein as head coach of the Missouri Tigers women's basketball team at the University of Missouri.
+hotpotqa_e,hotpotqa_e_pair_9,0_full_kv_baseline,6750,1.0,1.0,843.75,843.75,0.0,0.0,0.058823529411764705,0.0,0.029411764705882353,0.0,0.0,0.0,7.060048303336914,1.0,"The radio station serving the area comprising all of Belknap County, among others, is not explicitly mentioned in the provided document. However, the document does not provide information about radio stations in the Lakes Region of New Hampshire.","The county of the city where Casey Jr. Splash 'n' Soak Station is located is not specified in the provided document. However, it is mentioned that the attraction is located at La Ronde, which is a theme"
+hotpotqa_e,hotpotqa_e_pair_9,1_kv_quant_4bit,6750,3.764705882352941,3.764705882352941,224.12109375,224.12109375,0.0,0.0,0.058823529411764705,0.0,0.029411764705882353,0.0,0.0,0.0,7.041778561214139,0.9974122355346862,"The radio station serving the area comprising all of Belknap County, among others, is not explicitly mentioned in Document Section 1. However, the document does not provide information about radio stations in the Lakes Region of New Hampshire.","The county of the city where Casey Jr. Splash 'n' Soak Station is located is not specified in the provided document. However, it is mentioned that the attraction is located at La Ronde, which is a theme"
+hotpotqa_e,hotpotqa_e_pair_9,3_snap_h2o_evict,6750,3.3333333333333335,3.3333333333333335,253.125,253.125,0.0,0.0,0.14285714285714285,0.0,0.07142857142857142,0.0,0.0,557.6428399999713,9.791680713161984,1.3869141247282928,"The radio station serving the area comprising all of Belknap County, among others, is not explicitly mentioned in Document Section 1. However, the document does not provide information about radio stations in the Lakes Region of New Hampshire.","The Casey Jr. Splash 'n' Soak Station is located in Highlands County, Florida."
+hotpotqa_e,hotpotqa_e_pair_9,5_question_aware_block,6750,1.0,3.3333333333333335,253.125,843.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2063.2174640002177,9.656270217207048,1.3677342990193193,"The radio station serving the area comprising all of Belknap County, among others, is not explicitly mentioned in Document Section 1. However, the document only discusses radio stations in California, so it is not one of the stations","The location of Casey Jr. Splash 'n' Soak Station is not specified in the provided document. However, it is mentioned that the attraction is located at La Ronde, which is a theme park in Montreal, Quebec"
+hotpotqa_e,hotpotqa_e_pair_9,8_kivi4bit_paged_block_s1_s2,6750,3.764705882352941,12.549019607843137,67.236328125,224.12109375,0.0,0.0,0.09999999999999999,0.0,0.049999999999999996,0.0,0.4625,2064.866517999917,6.652492969429543,0.942273010552245,"The radio station serving the area comprising all of Belknap County, among others, is not explicitly mentioned in Document Section 1. However, the document only discusses radio stations in Chico, California, and does not mention any",The county of the city where Casey Jr. Splash 'n' Soak Station is located is not specified in the provided document.
+hotpotqa_e,hotpotqa_e_pair_10,0_full_kv_baseline,7799,1.0,1.0,974.875,974.875,0.06666666666666667,0.0,0.33333333333333337,0.0,0.2,0.0,0.0,0.0,6.399929054668575,1.0,"Crocosmia is found in a more southern environment compared to Cimicifuga. Crocosmia is native to southern and eastern Africa, ranging from South Africa to Sudan, while Cimicifuga is native to","The Devonshire Club was not mentioned in Document Section 2. The document discusses several British landowners and politicians, including William Cavendish, 7th Duke of Devonshire, but it does not mention a club named"
+hotpotqa_e,hotpotqa_e_pair_10,1_kv_quant_4bit,7799,3.764705882352941,3.764705882352941,258.951171875,258.951171875,0.06666666666666667,0.0,0.13333333333333333,0.0,0.1,0.0,0.0,0.0,6.445006824738536,1.0070434796518688,"Crocosmia is found in a more southern environment compared to Cimicifuga. Crocosmia is native to southern and eastern Africa, ranging from South Africa to Sudan, while Cimicifuga is native to","The Devonshire Club was not mentioned in Document Section 2. The document discusses various individuals, but it does not mention a club named after any of them."
+hotpotqa_e,hotpotqa_e_pair_10,3_snap_h2o_evict,7799,3.3333333333333335,3.3333333333333335,292.4625,292.4625,0.07692307692307693,0.0,0.06451612903225806,0.0,0.0707196029776675,0.0,0.0,565.1108800000202,9.488094446458287,1.482531191425783,"Crocosmia is found in an environment further south than Cimicifuga. Crocosmia is native to southern and eastern Africa, while Cimicifuga is native to eastern North America.","The Devonshire Club was not mentioned in Document Section 2. The document provided information about various British landowners and politicians, but it did not mention the Devonshire Club."
+hotpotqa_e,hotpotqa_e_pair_10,5_question_aware_block,7799,1.0,3.3333333333333335,292.4625,974.875,0.06666666666666667,0.0,0.06451612903225806,0.0,0.06559139784946236,0.0,0.0,2049.898263000159,9.4863755717905,1.4822626142817077,"Crocosmia is found in a more southern environment compared to Cimicifuga. Crocosmia is native to southern and eastern Africa, ranging from South Africa to Sudan, while Cimicifuga is native to","The Devonshire Club was not mentioned in Document Section 2. The document provided information about several British landowners and politicians, but it did not mention the Devonshire Club."
+hotpotqa_e,hotpotqa_e_pair_10,8_kivi4bit_paged_block_s1_s2,7799,3.764705882352941,12.549019607843137,77.6853515625,258.951171875,0.06666666666666667,0.0,0.06451612903225806,0.0,0.06559139784946236,0.0,0.41980676328502414,2055.9313680003015,6.768758403537419,1.0576302246037856,"Crocosmia is found in an environment further south than Cimicifuga. Crocosmia is native to southern and eastern Africa, ranging from South Africa to Sudan, while Cimicifuga is native to eastern","The Devonshire Club was not mentioned in Document Section 2. The document provided information about various individuals, but it did not mention any club named after them."
+hotpotqa_e,hotpotqa_e_pair_11,0_full_kv_baseline,7516,1.0,1.0,939.5,939.5,0.0,0.0,0.29629629629629634,0.0,0.14814814814814817,0.0,0.0,0.0,6.618654839847688,1.0,"The document does not provide information about a district that includes the village of Shienga. The documents provided only discuss various historical sites and districts in different locations, such as Benicia Capitol State Historic Park, Fruita Rural","Kim Dong-won's directorial debut film was a sequel to the 2001 film ""My Boss, My Hero"". The film is called ""My Boss, My Teacher""."
+hotpotqa_e,hotpotqa_e_pair_11,1_kv_quant_4bit,7516,3.764705882352941,3.764705882352941,249.5546875,249.5546875,0.0,0.0,0.29629629629629634,0.0,0.14814814814814817,0.0,0.0,0.0,6.62033091377671,1.0002532348293693,"The document does not provide information about a district that includes the village of Shienga. The documents provided in the context only discuss historical sites, parks, and districts in California, Utah, Ghana, Rhode Island, South Carolina","Kim Dong-won's directorial debut film was a sequel to the 2001 film ""My Boss, My Hero"". The film is called ""My Boss, My Teacher""."
+hotpotqa_e,hotpotqa_e_pair_11,3_snap_h2o_evict,7516,3.3333333333333335,3.3333333333333335,281.84999999999997,281.84999999999997,0.0,0.0,0.19999999999999998,0.0,0.09999999999999999,0.0,0.0,557.6115759999993,9.48235305480867,1.432670729061146,"The document does not provide information about a district that includes the village of Shienga. The documents provided only discuss various historical sites and districts in different locations, but none of them are related to the village of Shienga.","Kim Dong-won's directorial debut film was a sequel to the 2001 film ""My Boss, My Teacher."" The original film was released in 2001 and was titled ""My"
+hotpotqa_e,hotpotqa_e_pair_11,5_question_aware_block,7516,1.0,3.3333333333333335,281.84999999999997,939.5,0.0,0.0,0.21428571428571427,0.0,0.10714285714285714,0.0,0.0,2054.751156999828,9.524751240510925,1.4390765904828653,"The document does not provide information about a district that includes the village of Shienga. The documents provided only discuss various historical sites and districts in California, Utah, Ghana, and Korea, but none of them mention a district that","Kim Dong-won's directorial debut film was a remake of the 2001 film ""My Boss, My Teacher"" (2001). The original film was not a sequel to any"
+hotpotqa_e,hotpotqa_e_pair_11,8_kivi4bit_paged_block_s1_s2,7516,3.764705882352941,12.549019607843137,74.86640625,249.5546875,0.0,0.0,0.0,0.0,0.0,0.0,0.3930930930930931,2053.9336589997674,6.0603053698052385,0.9156400381115359,"The document does not provide information about a district that includes the village of Shienga. The documents provided only discuss various historical sites and districts in California, Utah, Ghana, and South Korea, but none of them mention a district","Kim Dong-won's directorial debut film was not a sequel to any specific 2001 film. However, his debut film was a remake of the 1990 film ""Agneepath."""
+2wikimqa_e,2wikimqa_e_pair_0,0_full_kv_baseline,6756,1.0,1.0,844.5,844.5,0.10526315789473684,0.0,0.14285714285714288,0.0,0.12406015037593986,0.0,0.0,0.0,7.125440040210834,1.0,"Hermann Ii, Count Palatine of Lotharingia's paternal grandfather is Hermann I ""Pusillus"", count palatine of Lotharingia.","The director of the film Requiem For Dominic, Robert Dornhelm, was born in Temesvár, Romania."
+2wikimqa_e,2wikimqa_e_pair_0,1_kv_quant_4bit,6756,3.764705882352941,3.764705882352941,224.3203125,224.3203125,0.07407407407407407,0.0,0.14285714285714288,0.0,0.10846560846560847,0.0,0.0,0.0,7.099390724488373,0.9963441814715361,"Hermann II, Count Palatine of Lotharingia's paternal grandfather is Henry I of Lotharingia, who was also Count Palatine of Lotharingia. According to the text, Hermann","The director of the film Requiem For Dominic, Robert Dornhelm, was born in Temesvár, Romania."
+2wikimqa_e,2wikimqa_e_pair_0,3_snap_h2o_evict,6756,3.3333333333333335,3.3333333333333335,253.35,253.35,0.0625,0.0,0.14285714285714288,0.0,0.10267857142857144,0.0,0.0,559.918388999904,9.732750278335013,1.3659156800717436,"Based on the information provided in Document Section 1, Hermann II, Count Palatine of Lotharingia's paternal grandfather is not explicitly mentioned. However, his father is Henry I, Count Palatine of","The director of the film Requiem For Dominic, Robert Dornhelm, was born in Temesvár, Romania."
+2wikimqa_e,2wikimqa_e_pair_0,5_question_aware_block,6756,1.0,3.3333333333333335,253.35,844.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2035.6853060000049,9.693115963797089,1.3603533127913712,"Based on the information provided in Document Section 1, Hermann II, Count Palatine of Lotharingia's paternal grandfather is not explicitly mentioned. However, it can be inferred that his paternal grandfather","The director of the film Requiem For Dominic, whose name is not explicitly mentioned in the document, was born in Norway, as indicated by the mention of the director Olav Aaraas, who is a Norwegian historian and museum"
+2wikimqa_e,2wikimqa_e_pair_0,8_kivi4bit_paged_block_s1_s2,6756,3.764705882352941,12.549019607843137,67.29609375,224.3203125,0.0,0.0,0.09523809523809523,0.0,0.047619047619047616,0.0,0.5191241685144125,2035.631768000485,6.984287778699624,0.980190379721863,"According to the information provided in Document Section 1, Hermann II, Count Palatine of Lotharingia's paternal grandfather is not explicitly mentioned. However, it can be inferred that his paternal grandfather is","The director of the film Requiem For Dominic, Robert Dornhelm, was born in Temesvár, Hungary (now Timișoara, Romania) on December 17, 1947."
+2wikimqa_e,2wikimqa_e_pair_1,0_full_kv_baseline,7539,1.0,1.0,942.375,942.375,0.06451612903225806,0.0,0.29629629629629634,0.0,0.1804062126642772,0.0,0.0,0.0,6.5867655329527235,1.0,"According to Document Section 1, Ibrahim Ibn Muhammad's mother, Maria al-Qibtiyya, was an Egyptian woman. However, it is not explicitly stated where in Egypt she was born. The text ment","The director of Mickey's Tent Show, Jesse Duffy, passed away in 1952, while the director of Kadamba, P. N. Menon, passed away in 2008."
+2wikimqa_e,2wikimqa_e_pair_1,1_kv_quant_4bit,7539,3.764705882352941,3.764705882352941,250.318359375,250.318359375,0.0,0.0,0.29629629629629634,0.0,0.14814814814814817,0.0,0.0,0.0,6.60257566463881,1.0024002876080818,"According to Document Section 1, Ibrahim Ibn Muhammad's mother, Maria al-Qibtiyya, was from Hebenu (Coptic: �����������","The director of Mickey's Tent Show, Jesse Duffy, passed away in 1952, while the director of Kadamba, P. N. Menon, passed away in 2008."
+2wikimqa_e,2wikimqa_e_pair_1,3_snap_h2o_evict,7539,3.3333333333333335,3.3333333333333335,282.7125,282.7125,0.0,0.0,0.25,0.0,0.125,0.0,0.0,555.4334340001787,9.465318116377732,1.4370206543748958,"According to Document Section 1, Ibrahim Ibn Muhammad's mother, Maria al-Qibtiyya, was an Egyptian woman. However, the exact place of her birth is not specified in the document.","The director of Kadamba (1983 Film) is P. N. Menon, and he did not die earlier than Jesse Duffy, the director of Mickey's Tent Show. Jesse Duffy died in"
+2wikimqa_e,2wikimqa_e_pair_1,5_question_aware_block,7539,1.0,3.3333333333333335,282.7125,942.375,0.0,0.0,0.29629629629629634,0.0,0.14814814814814817,0.0,0.0,2055.207904999861,9.497753799962785,1.441945026348178,"According to Document Section 1, Ibrahim ibn Muhammad's mother, Maria al-Qibtiyya, was a Coptic woman from Hebenu, a village located near Antinoöpolis.","The director of Mickey's Tent Show, Jesse Duffy, died in 1952, while the director of Kadamba (1983 Film), P.N. Menon, died in 2"
+2wikimqa_e,2wikimqa_e_pair_1,8_kivi4bit_paged_block_s1_s2,7539,3.764705882352941,12.549019607843137,75.0955078125,250.318359375,0.0,0.0,0.29629629629629634,0.0,0.14814814814814817,0.0,0.5193452380952381,2057.6781200002188,7.10988887628697,1.0794203681180283,"According to Document Section 1, Ibrahim Ibn Muhammad's mother, Maria al-Qibtiyya, was a native of Hebenu, a village located near Antinoöpolis.","The director of Mickey's Tent Show, Jesse Duffy, died in 1952, while the director of Kadamba (1983 Film), P.N. Menon, died in 2008"
+2wikimqa_e,2wikimqa_e_pair_2,0_full_kv_baseline,8006,1.0,1.0,1000.75,1000.75,0.16,0.0,0.0,0.0,0.08,0.0,0.0,0.0,6.28260311786116,1.0,"Matan Cohen was born first, as he is a contemporary musician and was active in the early 2000s, while Damien Hétu was born in 1926.","Based on the information provided in Document Section 2, it is not specified which nationality the director of the 1929 film Happy Days is. However, the director of the 1982 film Hero, Barney"
+2wikimqa_e,2wikimqa_e_pair_2,1_kv_quant_4bit,8006,3.764705882352941,3.764705882352941,265.82421875,265.82421875,0.13793103448275862,0.0,0.0,0.0,0.06896551724137931,0.0,0.0,0.0,6.291794372852175,1.0014629692212906,"Matan Cohen was born first, as he is a contemporary musician and was active in the early 2000s, while Damien Hétu was a politician who lived in the mid-20th century.","Based on the information provided in Document Section 2, the director of the film Happy Days (1929) is not specified, so it is not possible to determine their nationality. However, the director of the film Hero ("
+2wikimqa_e,2wikimqa_e_pair_2,3_snap_h2o_evict,8006,3.3333333333333335,3.3333333333333335,300.22499999999997,300.22499999999997,0.16,0.0,0.07407407407407407,0.0,0.11703703703703704,0.0,0.0,558.3019460000287,9.408531324753266,1.4975530282989278,"Matan Cohen was born first, as he is a contemporary musician and was active in the early 2000s, while Damien Hétu was born in 1926.","No, the director of the film Happy Days (1929 Film) is not specified in the provided document, while the director of the film Hero (1982 Film) is Barney Platts-Mills, who"
+2wikimqa_e,2wikimqa_e_pair_2,5_question_aware_block,8006,1.0,3.3333333333333335,300.22499999999997,1000.75,0.19999999999999998,0.0,0.0,0.0,0.09999999999999999,0.0,0.0,2064.9664809998285,9.4948581552346,1.5112936432736204,"Matan Cohen was born first, as he was born in 1984 and Damien Hétu was born in 1926.","The documents provided do not contain information about the nationality of the directors of the films Happy Days (1929 Film) and Hero (1982 Film). Therefore, it is not possible to determine if they share the same"
+2wikimqa_e,2wikimqa_e_pair_2,8_kivi4bit_paged_block_s1_s2,8006,3.764705882352941,12.549019607843137,79.747265625,265.82421875,0.16666666666666669,0.0,0.0,0.0,0.08333333333333334,0.0,0.412781954887218,2077.908744000297,6.0040826285192965,0.955667979638879,"Matan Cohen was born first, as he is a contemporary musician and was born in 1983, while Damien Hétu was born in 1926.","The documents provided do not contain information about the nationality of the directors of the films Happy Days (1929 Film) and Hero (1982 Film). Therefore, it is not possible to determine if they share the same nationality based"
+2wikimqa_e,2wikimqa_e_pair_3,0_full_kv_baseline,6046,1.0,1.0,755.75,755.75,0.2222222222222222,0.0,0.14285714285714288,0.0,0.18253968253968256,0.0,0.0,0.0,7.450312899810683,1.0,"The information provided does not mention a film titled ""A Hungarian Fairy Tale"" in Document Section 1. Therefore, it is not possible to determine if it is older or newer than ""The Hero Of My Dreams.""","No, Flying Fifty-Five is a British film, while Approaching Midnight is an American film."
+2wikimqa_e,2wikimqa_e_pair_3,1_kv_quant_4bit,6046,3.764705882352941,3.764705882352941,200.74609375,200.74609375,0.21621621621621626,0.0,0.14285714285714288,0.0,0.17953667953667957,0.0,0.0,0.0,7.44631489155024,0.9994633771340604,"The information provided does not mention any films named ""A Hungarian Fairy Tale"" or ""The Hero Of My Dreams"" in Document Section 1. Therefore, it is not possible to determine which film is older between the two","No, Flying Fifty-Five is a British film, while Approaching Midnight is an American film."
+2wikimqa_e,2wikimqa_e_pair_3,3_snap_h2o_evict,6046,3.3333333333333335,3.3333333333333335,226.725,226.725,0.2285714285714286,0.0,0.14285714285714288,0.0,0.18571428571428572,0.0,0.0,558.2207050001671,9.906222832415166,1.3296384951384912,"The document does not provide information about the director of the film ""A Hungarian Fairy Tale,"" so it is not possible to compare the director's age to that of the director of ""The Hero Of My Dreams.""","No, Flying Fifty-Five is a British film, while Approaching Midnight is an American film."
+2wikimqa_e,2wikimqa_e_pair_3,5_question_aware_block,6046,1.0,3.3333333333333335,226.725,755.75,0.21052631578947367,0.0,0.14285714285714288,0.0,0.1766917293233083,0.0,0.0,2059.837886999958,9.949907961580394,1.3355020245972793,"The information provided does not include details about the director of A Hungarian Fairy Tale or The Hero Of My Dreams, so it is not possible to determine which film's director is older based on the given documents.","No, Flying Fifty-Five is a British film, while Approaching Midnight is an American film."
+2wikimqa_e,2wikimqa_e_pair_3,8_kivi4bit_paged_block_s1_s2,6046,3.764705882352941,12.549019607843137,60.223828125,200.74609375,0.21621621621621626,0.0,0.14285714285714288,0.0,0.17953667953667957,0.0,0.36477272727272725,2066.8737070000134,5.6504679634874435,0.7584202220058469,"The information provided does not include details about the directors of the films ""A Hungarian Fairy Tale"" or ""The Hero Of My Dreams"", so it is not possible to determine which film's director is older based on the","No, Flying Fifty-Five is a British film, while Approaching Midnight is an American film."
+2wikimqa_e,2wikimqa_e_pair_4,0_full_kv_baseline,7127,1.0,1.0,890.875,890.875,0.125,0.0,0.1904761904761905,0.0,0.15773809523809523,0.0,0.0,0.0,6.8759346861069135,1.0,"The place of birth of Anne Elizabeth Rector's husband, Edmund Duffy, is not specified in the provided documents. However, it is mentioned that he grew up in Jersey City, New Jersey.","Carlo Delle Piane was born first, on May 2, 1936, while Bronisław Dembowski was born on October 2, 1927."
+2wikimqa_e,2wikimqa_e_pair_4,1_kv_quant_4bit,7127,3.764705882352941,3.764705882352941,236.638671875,236.638671875,0.25,0.0,0.1904761904761905,0.0,0.22023809523809523,0.0,0.0,0.0,6.95999467612836,1.0122252455642566,"Anne Elizabeth Rector's husband, Edmund Duffy, was born in Jersey City, New Jersey.","Carlo Delle Piane was born first, on May 2, 1964, while Bronisław Dembowski was born on October 2, 1927."
+2wikimqa_e,2wikimqa_e_pair_4,3_snap_h2o_evict,7127,3.3333333333333335,3.3333333333333335,267.2625,267.2625,0.125,0.0,0.16666666666666669,0.0,0.14583333333333334,0.0,0.0,558.3855119998589,9.597722282029483,1.395842561073485,"The place of birth of Anne Elizabeth Rector's husband, Edmund Duffy, is not specified in the provided documents. However, it is mentioned that he grew up in Jersey City, New Jersey.","Carlo Delle Piane was born first. He was born on May 2, 1936, while Bronisław Dembowski was born on August 1, 1936."
+2wikimqa_e,2wikimqa_e_pair_4,5_question_aware_block,7127,1.0,3.3333333333333335,267.2625,890.875,0.25,0.0,0.1904761904761905,0.0,0.22023809523809523,0.0,0.0,2029.0595890000986,9.74640664333489,1.4174664374034665,"Anne Elizabeth Rector's husband, Edmund Duffy, was born in Jersey City, New Jersey.","Carlo Delle Piane was born first, on May 2, 1964, while Bronisław Dembowski was born on October 2, 1927."
+2wikimqa_e,2wikimqa_e_pair_4,8_kivi4bit_paged_block_s1_s2,7127,3.764705882352941,12.549019607843139,70.9916015625,236.638671875,0.25,0.0,0.1904761904761905,0.0,0.22023809523809523,0.0,0.4908424908424908,2029.575291999663,6.882333831987589,1.0009306583283295,"Anne Elizabeth Rector's husband, Edmund Duffy, was born in Jersey City, New Jersey.","Carlo Delle Piane was born first, on May 2, 1964, while Bronisław Dembowski was born on October 2, 1927."
+2wikimqa_e,2wikimqa_e_pair_5,0_full_kv_baseline,7666,1.0,1.0,958.25,958.25,0.08695652173913045,0.0,0.3076923076923077,0.0,0.19732441471571907,0.0,0.0,0.0,6.569278297034031,1.0,"The director of The Laughing Woman is Piero Schivazappa, and he was born in 1935. Alludugaru is a film directed by K. Raghavendra Rao, and the","The father of the director of the film Kajraare, Pooja Bhatt, is Mahesh Bhatt."
+2wikimqa_e,2wikimqa_e_pair_5,1_kv_quant_4bit,7666,3.764705882352941,3.764705882352941,254.53515625,254.53515625,0.08695652173913045,0.0,0.3076923076923077,0.0,0.19732441471571907,0.0,0.0,0.0,6.580925545717779,1.0017729875577057,"The director of the film Alludugaru is K. Raghavendra Rao, and the director of The Laughing Woman is Piero Schivazappa. Therefore, Piero Schivazappa was born later","The father of the director of the film Kajraare, Pooja Bhatt, is Mahesh Bhatt."
+2wikimqa_e,2wikimqa_e_pair_5,3_snap_h2o_evict,7666,3.3333333333333335,3.3333333333333335,287.47499999999997,287.47499999999997,0.09523809523809523,0.0,0.3076923076923077,0.0,0.20146520146520147,0.0,0.0,560.1763029999347,9.542442454688697,1.4525861172599466,"The director of Alludugaru is K. Raghavendra Rao, not mentioned in the provided document. The Laughing Woman is a film directed by Piero Schivazappa.","The father of the director of the film Kajraare, Pooja Bhatt, is Mahesh Bhatt."
+2wikimqa_e,2wikimqa_e_pair_5,5_question_aware_block,7666,1.0,3.3333333333333335,287.47499999999997,958.25,0.0689655172413793,0.0,0.1818181818181818,0.0,0.12539184952978055,0.0,0.0,2036.9796219997625,9.624838891520241,1.465128809638917,"The director of Alludugaru is K. Raghavendra Rao, and he was born in an unknown year. The director of The Laughing Woman is not specified in the provided document. Therefore, it is not",The father of the director of the film Kajraare is Pooja Bhatt.
+2wikimqa_e,2wikimqa_e_pair_5,8_kivi4bit_paged_block_s1_s2,7666,3.764705882352941,12.549019607843137,76.360546875,254.53515625,0.06666666666666667,0.0,0.1818181818181818,0.0,0.12424242424242424,0.0,0.43388960205391525,2048.0547669999396,6.335615154349808,0.964430926485529,"The director of Alludugaru is K. Raghavendra Rao, and there is no information provided about the birth date of the director of The Laughing Woman in the given documents. Therefore, it is not possible",The father of the director of the film Kajraare is Pooja Bhatt.
+2wikimqa_e,2wikimqa_e_pair_6,0_full_kv_baseline,7241,1.0,1.0,905.125,905.125,0.13793103448275862,0.0,0.2222222222222222,0.0,0.18007662835249041,0.0,0.0,0.0,6.790723700981282,1.0,"The director of The Coca-Cola Kid, Dušan Makavejev, is still alive as of the provided information. Ayul Kaithi is a film about a prisoner, not a director, so it does not have","Ole Arntzen lived longer than Harry Albert Willis. Ole Arntzen died on August 7, 1973, while Harry Albert Willis died on March 23, 1972."
+2wikimqa_e,2wikimqa_e_pair_6,1_kv_quant_4bit,7241,3.764705882352941,3.764705882352941,240.423828125,240.423828125,0.15384615384615385,0.0,0.2222222222222222,0.0,0.18803418803418803,0.0,0.0,0.0,6.798687442335217,1.0011727382388984,"The director of The Coca-Cola Kid, Dušan Makavejev, is still alive as of the provided information. Ayul Kaithi is a 1991 Indian film, and the director's death","Ole Arntzen lived shorter than Harry Albert Willis. Ole Arntzen died on 7 August 1973, while Harry Albert Willis died on 23 March 1972."
+2wikimqa_e,2wikimqa_e_pair_6,3_snap_h2o_evict,7241,3.3333333333333335,3.3333333333333335,271.53749999999997,271.53749999999997,0.16,0.0,0.24000000000000002,0.0,0.2,0.0,0.0,556.6867659999843,9.553085764474119,1.4067846352066522,"The director of The Coca-Cola Kid, Dušan Makavejev, is still alive, so Ayul Kaithi, which is a film, does not have a director who has died.","Ole Arntzen lived longer than Harry Albert Willis. Ole Arntzen lived from 1801-1871, while Harry Albert Willis lived from 1910-1973"
+2wikimqa_e,2wikimqa_e_pair_6,5_question_aware_block,7241,1.0,3.3333333333333335,271.53749999999997,905.125,0.13793103448275862,0.0,0.2222222222222222,0.0,0.18007662835249041,0.0,0.0,2031.8822079998426,9.581319967141937,1.4109423956915528,"The director of The Coca-Cola Kid, Dušan Makavejev, is still alive as of the provided information. Ayul Kaithi is a fictional character from a movie, so it does not have a director","Harry Albert Willis lived longer than Ole Arntzen. Harry Albert Willis died on March 23, 1972, while Ole Arntzen died on August 7, 1973."
+2wikimqa_e,2wikimqa_e_pair_6,8_kivi4bit_paged_block_s1_s2,7241,3.764705882352941,12.549019607843137,72.1271484375,240.423828125,0.13793103448275862,0.0,0.2222222222222222,0.0,0.18007662835249041,0.0,0.47619047619047616,2039.827827999943,6.371216133925067,0.9382234375114401,"The director of The Coca-Cola Kid, Dušan Makavejev, is still alive as of the provided information. Ayul Kaithi is a fictional character from a film, so it does not have a director","Harry Albert Willis lived longer than Ole Arntzen. Harry Albert Willis died on March 23, 1972, while Ole Arntzen died on August 7, 1973."
+2wikimqa_e,2wikimqa_e_pair_7,0_full_kv_baseline,7391,1.0,1.0,923.875,923.875,0.16,0.0,0.43750000000000006,0.0,0.29875,0.0,0.0,0.0,6.6919064425072055,1.0,"Olavina Udugore was released earlier than A Pearl In The Forest. Olavina Udugore was released in 1987, while A Pearl In The Forest was released in 2008.","L'Histoire D'Une Fée, C'Est... was released first, on February 27, 2001. I Can Change (LCD Soundsystem Song) was released on May 29,"
+2wikimqa_e,2wikimqa_e_pair_7,1_kv_quant_4bit,7391,3.764705882352941,3.764705882352941,245.404296875,245.404296875,0.16,0.0,0.43750000000000006,0.0,0.29875,0.0,0.0,0.0,6.704172758149676,1.0018330076410744,"Olavina Udugore was released earlier than A Pearl In The Forest. Olavina Udugore was released in 1987, while A Pearl In The Forest was released in 2008.","L'Histoire D'Une Fée, C'Est... was released first, on February 27, 2001. I Can Change (LCD Soundsystem Song) was released on May 29,"
+2wikimqa_e,2wikimqa_e_pair_7,3_snap_h2o_evict,7391,3.3333333333333335,3.3333333333333335,277.16249999999997,277.16249999999997,0.16,0.0,0.4,0.0,0.28,0.0,0.0,557.9046809998545,9.503070776749723,1.420084225383952,"Olavina Udugore was released earlier than A Pearl in the Forest. Olavina Udugore was released in 1987, while A Pearl in the Forest was released in 2005.","L'Histoire D'Une Fée, C'Est... was released first. It was released on October 23, 2001, while I Can Change (LCD Soundsystem Song) was released on May"
+2wikimqa_e,2wikimqa_e_pair_7,5_question_aware_block,7391,1.0,3.3333333333333335,277.16249999999997,923.875,0.13333333333333333,0.0,0.4,0.0,0.26666666666666666,0.0,0.0,2075.337402000514,9.54124461062246,1.4257887035025125,"Based on the information provided in Document Section 1, Olavina Udugore was released before A Pearl In The Forest as it is an Indian film from the 1980s, while A Pearl In The Forest is","L'Histoire D'Une Fée, C'Est... was released first. It was released on February 27, 2001, while I Can Change (LCD Soundsystem Song) was released on May"
+2wikimqa_e,2wikimqa_e_pair_7,8_kivi4bit_paged_block_s1_s2,7391,3.764705882352941,12.549019607843137,73.6212890625,245.404296875,0.18181818181818182,0.0,0.4,0.0,0.2909090909090909,0.0,0.4507575757575758,2083.594304000144,6.523010513995798,0.9747611641073499,"The film ""A Pearl In The Forest"" was released earlier than ""Olavina Udugore"". ""A Pearl In The Forest"" was released in 2007, while ""Olavina Udugore""","L'Histoire D'Une Fée, C'Est... was released first. It was released on February 27, 2001, while I Can Change (LCD Soundsystem Song) was released on May"
+2wikimqa_e,2wikimqa_e_pair_8,0_full_kv_baseline,7535,1.0,1.0,941.875,941.875,0.375,0.0,0.0,0.0,0.1875,0.0,0.0,0.0,6.661691398376995,1.0,"The director of the film Sweepstakes, Albert S. Rogell, was born in Oklahoma City, Oklahoma.","The director of the film En Aasai Rasave, Kasthuri Raja, was born in India. However, specific information about his birthplace is not provided in the document."
+2wikimqa_e,2wikimqa_e_pair_8,1_kv_quant_4bit,7535,3.764705882352941,3.764705882352941,250.185546875,250.185546875,0.375,0.0,0.0,0.0,0.1875,0.0,0.0,0.0,6.66864476319348,1.0010437836880555,"The director of the film Sweepstakes, Albert S. Rogell, was born in Oklahoma City, Oklahoma.","The director of the film En Aasai Rasave, Kasthuri Raja, was born in India. However, specific information about his birthplace is not provided in the document."
+2wikimqa_e,2wikimqa_e_pair_8,3_snap_h2o_evict,7535,3.3333333333333335,3.3333333333333335,282.5625,282.5625,0.375,0.0,0.0,0.0,0.1875,0.0,0.0,558.4882100001778,9.559177180331515,1.4349474643422304,"The director of the film Sweepstakes, Albert S. Rogell, was born in Oklahoma City, Oklahoma.","The director of the film En Aasai Rasave, Kasthuri Raja, was born in Chennai, India. However, the question asked about the birthplace of the director of the film En Aasai Un"
+2wikimqa_e,2wikimqa_e_pair_8,5_question_aware_block,7535,1.0,3.3333333333333335,282.5625,941.875,0.375,0.0,0.0,0.0,0.1875,0.0,0.0,2047.7457399997547,9.593303793919171,1.4400702794873406,"The director of the film Sweepstakes, Albert S. Rogell, was born in Oklahoma City, Oklahoma.","The director of the film En Aasai Rasave, Kasthuri Raja, was born in India. However, the exact birthplace is not specified in the document."
+2wikimqa_e,2wikimqa_e_pair_8,8_kivi4bit_paged_block_s1_s2,7535,3.764705882352941,12.549019607843137,75.0556640625,250.185546875,0.375,0.0,0.0,0.0,0.1875,0.0,0.46967741935483875,2039.1237920002823,6.638092160316642,0.9964574705357708,"The director of the film Sweepstakes, Albert S. Rogell, was born in Oklahoma City, Oklahoma.","The director of the film En Aasai Rasave, Kasthuri Raja, was born in India. However, the exact birthplace is not specified in the provided document."
+2wikimqa_e,2wikimqa_e_pair_9,0_full_kv_baseline,7354,1.0,1.0,919.25,919.25,0.15384615384615385,0.0,0.25,0.0,0.20192307692307693,0.0,0.0,0.0,6.8297974130419385,1.0,"The director of the film The Eagle's Eye, George Lessey, graduated from Amherst College.","Stephen, Count Palatine of Simmern-Zweibrücken's maternal grandmother is Elisabeth of Nuremberg."
+2wikimqa_e,2wikimqa_e_pair_9,1_kv_quant_4bit,7354,3.764705882352941,3.764705882352941,244.17578125,244.17578125,0.15384615384615385,0.0,0.25,0.0,0.20192307692307693,0.0,0.0,0.0,6.827883341929608,0.9997197470149444,"The director of the film The Eagle's Eye, George Lessey, graduated from Amherst College.","Stephen, Count Palatine of Simmern-Zweibrücken's maternal grandmother is Elisabeth of Nuremberg."
+2wikimqa_e,2wikimqa_e_pair_9,3_snap_h2o_evict,7354,3.3333333333333335,3.3333333333333335,275.775,275.775,0.0,0.0,0.15384615384615383,0.0,0.07692307692307691,0.0,0.0,555.1012370001445,9.532761635262636,1.3957605268143405,"The director of the film The Eagle's Eye, George Lessey, did not have specific information provided in the document. However, it is mentioned that he was an actor and director of films in the silent era, so it can","Stephen, Count Palatine of Simmern-Zweibrücken's maternal grandmother is Elisabeth of Nuremberg. She was the daughter of Frederick V, Margrave of Brandenburg-Ansb"
+2wikimqa_e,2wikimqa_e_pair_9,5_question_aware_block,7354,1.0,3.3333333333333335,275.775,919.25,0.0,0.0,0.0606060606060606,0.0,0.0303030303030303,0.0,0.0,2044.186006000018,9.535106562964216,1.3961038646265431,"The director of the film The Eagle's Eye, George Lessey, is not mentioned in the provided document. However, the document does mention Dana Blankstein, the executive director of the Sam Spiegel Film and Television","In Document Section 2, the maternal grandmother of Stephen, Count Palatine of Simmern-Zweibrücken is not mentioned. The document only provides information about his parents and ancestors on his father's side."
+2wikimqa_e,2wikimqa_e_pair_9,8_kivi4bit_paged_block_s1_s2,7354,3.764705882352941,12.549019607843137,73.252734375,244.17578125,0.0,0.0,0.06451612903225806,0.0,0.03225806451612903,0.0,0.5214669051878354,2040.4922779994195,7.014775165194333,1.0270839295758858,"The director of the film The Eagle's Eye, George Lessey, is not mentioned in the provided document. However, the document does mention Dana Blankstein, the executive director of the Sam Spiegel Film and Television School,","In Document Section 2, the maternal grandmother of Stephen, Count Palatine of Simmern-Zweibrücken is not mentioned. The document only provides information about his ancestors on his father's side."
+2wikimqa_e,2wikimqa_e_pair_10,0_full_kv_baseline,6900,1.0,1.0,862.5,862.5,0.0,0.0,0.25806451612903225,0.0,0.12903225806451613,0.0,0.0,0.0,6.960657908551623,1.0,"The place of birth of the composer of the film Yandé Codou, La Griotte De Senghor is not provided in the documents. However, it is mentioned that she was born in 1932 at","The director of The Man With The Glass Eye, Alfred Vohrer, was born in 1914 and passed away in 1986. The director of The Pom Pom Girls, Joseph Ruben, was born in"
+2wikimqa_e,2wikimqa_e_pair_10,1_kv_quant_4bit,6900,3.764705882352941,3.764705882352941,229.1015625,229.1015625,0.0,0.0,0.25806451612903225,0.0,0.12903225806451613,0.0,0.0,0.0,7.012492709545648,1.0074468249517539,"The place of birth of the composer of the film Yandé Codou, La Griotte De Senghor is not mentioned in the provided documents.","The director of The Man With The Glass Eye, Alfred Vohrer, was born in 1914 and passed away in 1986. The director of The Pom Pom Girls, Joseph Ruben, was born in"
+2wikimqa_e,2wikimqa_e_pair_10,3_snap_h2o_evict,6900,3.3333333333333335,3.3333333333333335,258.75,258.75,0.0,0.0,0.2424242424242424,0.0,0.1212121212121212,0.0,0.0,563.336729999719,9.624466375858127,1.3826949265864426,"The place of birth of the composer of the film Yandé Codou, La Griotte De Senghor is not mentioned in the provided documents. However, it is mentioned that she was born in 1932","The director of The Man With The Glass Eye, Alfred Vohrer, was born in 1914 and passed away in 1986. The Pom Pom Girls was directed by Joseph Ruben, who was born in"
+2wikimqa_e,2wikimqa_e_pair_10,5_question_aware_block,6900,1.0,3.3333333333333335,258.75,862.5,0.08695652173913045,0.0,0.25806451612903225,0.0,0.17251051893408134,0.0,0.0,2065.1960979998876,9.658100721728314,1.387526990783832,"The composer of the film Yandé Codou, La Griotte De Senghor was born in Somb, which is located in the Sine-Saloum delta in Senegal.","The director of The Man With The Glass Eye, Alfred Vohrer, was born in 1914 and passed away in 1986. The director of The Pom Pom Girls, Joseph Ruben, was born in"
+2wikimqa_e,2wikimqa_e_pair_10,8_kivi4bit_paged_block_s1_s2,6900,3.764705882352941,12.549019607843137,68.73046875,229.1015625,0.0909090909090909,0.0,0.25,0.0,0.17045454545454544,0.0,0.4519230769230769,2070.491509000476,6.090065548962691,0.8749267136775459,"The composer of the film Yandé Codou, La Griotte De Senghor was born in Somb, which is located in the Sine-Saloum delta, Senegal.","The director of The Man With The Glass Eye, Alfred Vohrer, was born in 1914 and passed away in 1986. The director of The Pom Pom Girls, Joseph Ruben, was born in 19"
+2wikimqa_e,2wikimqa_e_pair_11,0_full_kv_baseline,7844,1.0,1.0,980.5,980.5,0.15384615384615385,0.0,0.30303030303030304,0.0,0.22843822843822845,0.0,0.0,0.0,6.369193282976235,1.0,"Maksim Kedrin is older than Peggy Pettitt. Maksim Kedrin was born on September 21, 1982, while Peggy Pettitt was born on February 8, 1","The film Free China: The Courage to Believe was released more recently than The Rebel Set. Free China: The Courage to Believe was released in 2012, while The Rebel Set was released in"
+2wikimqa_e,2wikimqa_e_pair_11,1_kv_quant_4bit,7844,3.764705882352941,3.764705882352941,260.4453125,260.4453125,0.15384615384615385,0.0,0.30303030303030304,0.0,0.22843822843822845,0.0,0.0,0.0,6.3829698456865795,1.0021629996293513,"Maksim Kedrin is older than Peggy Pettitt. Maksim Kedrin was born on September 21, 1982, while Peggy Pettitt was born on February 8, 1","The film Free China: The Courage to Believe was released more recently than The Rebel Set. Free China: The Courage to Believe was released in 2012, while The Rebel Set was released in"
+2wikimqa_e,2wikimqa_e_pair_11,3_snap_h2o_evict,7844,3.3333333333333335,3.3333333333333335,294.15,294.15,0.15384615384615385,0.0,0.3448275862068966,0.0,0.24933687002652521,0.0,0.0,557.2402799998599,9.440236379026613,1.4821714398680208,"Maksim Kedrin is older than Peggy Pettitt. Maksim Kedrin was born on September 21, 1982, while Peggy Pettitt was born on February 8, 1","The film ""Free China: The Courage To Believe"" was released more recently than ""The Rebel Set"". ""Free China: The Courage To Believe"" was released in 2012, while ""The Reb"
+2wikimqa_e,2wikimqa_e_pair_11,5_question_aware_block,7844,1.0,3.3333333333333335,294.15,980.5,0.15384615384615385,0.0,0.30303030303030304,0.0,0.22843822843822845,0.0,0.0,2038.2277859998794,9.480939108481603,1.488562002635802,"Maksim Kedrin is older than Peggy Pettitt. Maksim Kedrin was born on September 21, 1982, while Peggy Pettitt was born on February 8, 1","The film Free China: The Courage to Believe was released more recently than The Rebel Set. Free China: The Courage to Believe was released in 2012, while The Rebel Set was released in"
+2wikimqa_e,2wikimqa_e_pair_11,8_kivi4bit_paged_block_s1_s2,7844,3.764705882352941,12.549019607843137,78.13359375,260.4453125,0.15384615384615385,0.0,0.30303030303030304,0.0,0.22843822843822845,0.0,0.46253469010175763,2040.0453880001805,6.167817415338202,0.9683828298669667,"Maksim Kedrin is older than Peggy Pettitt. Maksim Kedrin was born on September 21, 1982, while Peggy Pettitt was born on February 8, 19","The film Free China: The Courage To Believe was released more recently than The Rebel Set. Free China: The Courage To Believe was released in 2012, while The Rebel Set was released in"
+qasper_e,qasper_e_pair_0,0_full_kv_baseline,6193,1.0,1.0,774.125,774.125,0.6792452830188679,0.0,0.2926829268292683,0.0,0.48596410492406805,0.0,0.0,0.0,7.306406030160399,1.0,"The Facebook pages they looked at for their experiments include: FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cook","In Document Section 2, the latent context used to predict instructor intervention is inferred using attention models. The models infer the series of posts that trigger an intervention, which is referred to as the context. The context is not explicitly set"
+qasper_e,qasper_e_pair_0,1_kv_quant_4bit,6193,3.764705882352941,3.764705882352941,205.626953125,205.626953125,0.6792452830188679,0.0,0.10526315789473684,0.0,0.39225422045680236,0.0,0.0,0.0,7.318800665799307,1.0016964066310774,"The Facebook pages they looked at for their experiments are: FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cook","In Document Section 2, the latent context used to predict instructor intervention is inferred using a hierarchical model that encodes the layout hierarchy between a post and a thread, as well as infers the reply structure using an attention"
+qasper_e,qasper_e_pair_0,3_snap_h2o_evict,6193,3.3333333333333335,3.3333333333333335,232.23749999999998,232.23749999999998,0.4615384615384615,0.0,0.15,0.0,0.30576923076923074,0.0,0.0,537.3503269997855,9.803831136022112,1.3418130741095546,"The Facebook pages they looked at for their experiments are:
+
+1. FoxNews
+2. CNN
+3. ESPN
+4. New York Times
+5. Time magazine
+6. Huffington Post Weird News","In Document Section 2, the latent context used to predict instructor intervention is the sequence of posts in a thread on a MOOC discussion forum. The model proposed in the paper uses a neural network to learn the features of the sequence of"
+qasper_e,qasper_e_pair_0,5_question_aware_block,6193,1.0,3.3333333333333335,232.23749999999998,774.125,0.6792452830188679,0.0,0.21052631578947367,0.0,0.4448857994041708,0.0,0.0,1997.3233850005272,9.87045758503982,1.3509319827416069,"The Facebook pages they looked at for their experiments are: FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cook","In Document Section 2, the latent context used to predict instructor intervention is the thread structure and sequence in a Massive Open Online Course (MOOC) forum. The context includes the series of posts in a thread, and the model"
+qasper_e,qasper_e_pair_0,8_kivi4bit_paged_block_s1_s2,6193,3.764705882352941,12.549019607843137,61.6880859375,205.626953125,0.6792452830188679,0.0,0.2857142857142857,0.0,0.4824797843665768,0.0,0.536436170212766,2004.6833170003993,7.7687966540093605,1.0632856457662279,"The Facebook pages they looked at for their experiments are: FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cook","In Document Section 2, the latent context used to predict instructor intervention is the series of posts in a thread that trigger the instructor's intervention. The authors propose a neural model that models the thread structure and sequence to predict whether an instructor"
+qasper_e,qasper_e_pair_1,0_full_kv_baseline,6834,1.0,1.0,854.25,854.25,0.0,0.0,0.04081632653061224,0.0,0.02040816326530612,0.0,0.0,0.0,7.0192449514013076,1.0,"In Document Section 1, the evaluation metric for sarcasm detection is binary classification accuracy. The goal is to correctly classify sarcastic and non-sarcastic texts. However, it's important to note that other","In the experiments for the Natural Language Inference (NLI) task, the baselines used were:
+
+1. LSTM: A standard LSTM model without the cell-aware stacking mechanism.
+2. Bi-L"
+qasper_e,qasper_e_pair_1,1_kv_quant_4bit,6834,3.764705882352941,3.764705882352941,226.91015625,226.91015625,0.0,0.0,0.07142857142857142,0.0,0.03571428571428571,0.0,0.0,0.0,7.028231058630144,1.0012802099500806,"In Document Section 1, the evaluation metric for sarcasm detection is binary classification accuracy. The authors use a dataset with binary labels indicating the polarity (i.e., positive/negative) of the sentences, and the goal is","In the experiments for Document Section 2, the baselines for the Natural Language Inference (NLI) task were various models that have been previously proposed for this task. For the Quora Question Pairs dataset in the Paraphr"
+qasper_e,qasper_e_pair_1,3_snap_h2o_evict,6834,3.3333333333333335,3.3333333333333335,256.275,256.275,0.0,0.0,0.0,0.0,0.0,0.0,0.0,539.9696889999177,9.68904136982567,1.3803537897464841,"In Document Section 1, the evaluation metric for sarcasm detection is not explicitly mentioned. However, it is mentioned that the experiments show significant improvement in classification accuracy over the state of the art. The accuracy is the most common evaluation metric","In the experiments for the Natural Language Inference (NLI) task, the baselines used were:
+
+1. LSTM: A standard LSTM model for NLI tasks.
+2. BiLSTM: A bidirection"
+qasper_e,qasper_e_pair_1,5_question_aware_block,6834,1.0,3.3333333333333335,256.275,854.25,0.0588235294117647,0.0,0.07407407407407408,0.0,0.0664488017429194,0.0,0.0,2014.8108079993108,9.726671909481203,1.385714842098421,"In Document Section 1, the evaluation metric specifically mentioned for sarcasm detection is classification accuracy. However, other evaluation metrics such as precision, recall, F1-score, and area under the ROC curve (AUC-RO","In the Natural Language Inference (NLI) experiments, the baselines mentioned in Document Section 2 are not explicitly stated. However, the results are compared with the state-of-the-art models on the SNLI and Multi"
+qasper_e,qasper_e_pair_1,8_kivi4bit_paged_block_s1_s2,6834,3.764705882352941,12.549019607843137,68.073046875,226.91015625,0.0,0.0,0.07272727272727272,0.0,0.03636363636363636,0.0,0.3630820399113082,2003.118015999462,5.583381351404007,0.795439023721398,"In Document Section 1, the evaluation metric mentioned is the accuracy of the classification of sarcasm in text. The accuracy is calculated by comparing the predicted labels with the actual labels in the dataset. However, other evaluation metrics such as precision","In Document Section 2, the baselines for the Natural Language Inference (NLI) task are not explicitly mentioned in the provided text. However, the results are compared with the state-of-the-art models in both SN"
+qasper_e,qasper_e_pair_2,0_full_kv_baseline,6864,1.0,1.0,858.0,858.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.993931371871845,1.0,"No, jiant is specifically designed to work with models implemented using the PyTorch and AllenNLP libraries, which are primarily written in Python. However, the models themselves can be trained using other languages, and the results can be used","The experts in the study are not necessarily comparable to real-world users, as they have legal training and are not representative of the general public. The goal of using experts was to provide legally sound answers to the questions posed by the crowd"
+qasper_e,qasper_e_pair_2,1_kv_quant_4bit,6864,3.764705882352941,3.764705882352941,227.90625,227.90625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0032808092896515,1.0013367928452097,"No, jiant is specifically designed to work with models implemented using PyTorch and HuggingFace's Transformers, as well as some non-Transformer models such as BiLSTMs. It requires Python 3.","The experts in the study are not necessarily comparable to real-world users, as they have legal training and are not representative of the general public. The goal of using experts was to provide legally sound answers to the questions posed by the crowd"
+qasper_e,qasper_e_pair_2,3_snap_h2o_evict,6864,3.3333333333333335,3.3333333333333335,257.4,257.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,545.9225060003519,9.665948199044152,1.3820479048334116,"No, jiant is specifically designed to work with models implemented using the PyTorch and AllenNLP libraries, which are primarily written in Python. However, the models themselves can be trained using any language, as long as they are compatible",The experts who annotated the questions in the PrivacyQA dataset are not necessarily comparable to real-world users. They are likely to have a higher level of expertise in understanding and interpreting privacy policies compared to the average user.
+qasper_e,qasper_e_pair_2,5_question_aware_block,6864,1.0,3.3333333333333335,257.4,858.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2002.1519249999074,9.732485066368618,1.391561419305696,"No, jiant is specifically designed to work with models implemented using Python and the PyTorch library. It supports models that are part of HuggingFace's Transformers package, as well as non-Transformer models such as","In Document Section 2, the authors mention the use of experts to annotate the dataset for the PrivacyQA task. However, it is not explicitly stated that these experts are comparable to real-world users. The authors do not"
+qasper_e,qasper_e_pair_2,8_kivi4bit_paged_block_s1_s2,6864,3.764705882352941,12.549019607843137,68.371875,227.90625,0.0,0.0,0.0,0.0,0.0,0.0,0.33935128518971847,2012.8149129996018,5.4785830065807755,0.7833338240370088,"No, jiant is specifically designed to work with models implemented using Python and the PyTorch library. It supports models that are available through HuggingFace's Transformers package, as well as non-Transformer models such as","In Document Section 2, the authors mention the use of crowdsourced workers to elicit questions about privacy policies, but it is not explicitly stated that these workers are representative of real-world users. The authors do not provide any information"
+qasper_e,qasper_e_pair_3,0_full_kv_baseline,6900,1.0,1.0,862.5,862.5,0.0,0.0,0.1739130434782609,0.0,0.08695652173913045,0.0,0.0,0.0,6.980382239776424,1.0,"In Document Section 1, the authors investigate the role of shallow syntax in the context of contextual word representations (cwrs) derived from pretraining language models on large corpora. They find that shallow syntax, either through new c","In Document Section 2, the datasets used for evaluation are as follows:
+
+1. Amazon reviews dataset: This dataset contains product reviews from several different categories, including book reviews, electronics products reviews, and application reviews.
+2"
+qasper_e,qasper_e_pair_3,1_kv_quant_4bit,6900,3.764705882352941,3.764705882352941,229.1015625,229.1015625,0.0,0.0,0.1739130434782609,0.0,0.08695652173913045,0.0,0.0,0.0,6.9799064736600425,0.9999318423977314,"In Document Section 1, the focus is on the role of shallow syntax in the context of contextual word representations (cwrs) derived from pretraining language models on large corpora. The paper investigates the role of shallow syntax","In Document Section 2, the datasets used for evaluation of the multilingual sentiment analysis approach are as follows:
+
+1. Amazon reviews dataset: This dataset contains product reviews from several different categories, including book reviews, electronics products"
+qasper_e,qasper_e_pair_3,3_snap_h2o_evict,6900,3.3333333333333335,3.3333333333333335,258.75,258.75,0.0,0.0,0.0851063829787234,0.0,0.0425531914893617,0.0,0.0,546.124578999752,9.67438341679615,1.3859389191709954,"In Document Section 1, the authors investigate the role of shallow syntax in the context of contextual word representations (cwrs) for various downstream tasks, including sentiment classification. They find that while shallow syntax can be somewhat useful,","In Document Section 2, the datasets used for evaluation in the multilingual sentiment analysis task are not explicitly mentioned in the text. However, it is mentioned that the corpora used for the study are publicly available and are restaurant reviews."
+qasper_e,qasper_e_pair_3,5_question_aware_block,6900,1.0,3.3333333333333335,258.75,862.5,0.0,0.0,0.04761904761904761,0.0,0.023809523809523805,0.0,0.0,2000.5729489998885,9.667318215172603,1.3849267680622372,"The document discusses a method for pretraining language models using shallow syntactic annotations, but it does not specifically mention the sentiment classification task. The focus of the document is on the role of shallow syntax in applications and the impact of incorpor","In Document Section 2, the datasets used for evaluation in the multilingual sentiment analysis task are not explicitly mentioned in the text. However, it is stated that the experiments were conducted on test corpora for each language, and the number"
+qasper_e,qasper_e_pair_3,8_kivi4bit_paged_block_s1_s2,6900,3.764705882352941,12.549019607843137,68.73046875,229.1015625,0.0,0.0,0.043478260869565216,0.0,0.021739130434782608,0.0,0.4565217391304348,2006.6181549996145,6.092343192852081,0.8727807423117868,"In Document Section 1, the focus is on the role of shallow syntax in applications of contextual word representations (cwrs) derived from pretraining language models on large corpora, rather than specifically on sentiment classification. The paper investig","In Document Section 2, the datasets used for evaluation in the multilingual sentiment analysis task are not explicitly mentioned. However, it is stated that the experiments were conducted on test corpora for each language, and the number of observations in each test cor"
+qasper_e,qasper_e_pair_4,0_full_kv_baseline,6549,1.0,1.0,818.625,818.625,0.11538461538461538,0.0,0.05263157894736842,0.0,0.08400809716599189,0.0,0.0,0.0,7.158582977211664,1.0,"In Document Section 1, the proposed topic-attention model is applied to a small-scale, unbalanced dataset for the medical abbreviation disambiguation task. The model uses both context-aware sentence representation and topic","In Document Section 2, it is mentioned that they assume that speech transcripts can be extracted from audio signals with high accuracy, given the advancement of ASR technologies. However, the specific method for extracting transcripts from"
+qasper_e,qasper_e_pair_4,1_kv_quant_4bit,6549,3.764705882352941,3.764705882352941,217.447265625,217.447265625,0.11320754716981132,0.0,0.05263157894736842,0.0,0.08291956305858987,0.0,0.0,0.0,7.1570743665547365,0.9997892584801029,"In Document Section 1, the proposed topic-attention model is applied to a small-scale, unbalanced dataset for the medical abbreviation disambiguation task. The improvements in performance when sentence representation is enhanced with topic","In Document Section 2, it is mentioned that they assume that speech transcripts can be extracted from audio signals with high accuracy, given the advancement of ASR technologies. However, the specific method for extracting transcripts from"
+qasper_e,qasper_e_pair_4,3_snap_h2o_evict,6549,3.3333333333333335,3.3333333333333335,245.58749999999998,245.58749999999998,0.11764705882352941,0.0,0.05555555555555556,0.0,0.08660130718954248,0.0,0.0,547.7370480002719,9.734947002600986,1.3598986047365538,"In Document Section 1, the proposed topic-attention model was evaluated on a small-scale, unbalanced dataset for the medical abbreviation disambiguation task. The model was compared to several baseline models, and the","In Document Section 2, the authors propose a model that utilizes both audio and text data for speech emotion recognition. However, the text data is not explicitly stated as being transcribed from the audio. Instead, it is assumed that the"
+qasper_e,qasper_e_pair_4,5_question_aware_block,6549,1.0,3.3333333333333335,245.58749999999998,818.625,0.05128205128205129,0.0,0.1714285714285714,0.0,0.11135531135531135,0.0,0.0,2027.8351959996144,9.770952560418763,1.3649283093488207,"In Document Section 1, the proposed neural topic-attention model was evaluated on a small-scale, unbalanced dataset for the medical abbreviation disambiguation task. The model was compared with several baseline models, including","In Document Section 2, the authors use transcribed text from the audio files. They extract MFCC and prosodic features from the audio files using the OpenSMILE toolkit, but they do not mention any method for"
+qasper_e,qasper_e_pair_4,8_kivi4bit_paged_block_s1_s2,6549,3.764705882352941,12.549019607843137,65.2341796875,217.447265625,0.03773584905660378,0.0,0.15,0.0,0.0938679245283019,0.0,0.49685686653771766,2033.6040170004708,6.717749825269676,0.938418936632387,"In Document Section 1, the authors propose a neural topic-attention model for medical abbreviation disambiguation task. They compare their proposed model with several baseline models, including LSTM with self-attention (LSTM","In Document Section 2, the authors propose a method that utilizes both audio and transcribed text data for emotion recognition from speech. They extract speech information from audio signals using the OpenSMILE toolkit and then use the transcribed text of"
+qasper_e,qasper_e_pair_5,0_full_kv_baseline,6617,1.0,1.0,827.125,827.125,0.4878048780487805,0.0,0.05714285714285715,0.0,0.2724738675958188,0.0,0.0,0.0,7.13690239443476,1.0,"In Document Section 1, the authors mention that they used a simple clustering algorithm which uses the cosine similarity between word embeddings of nouns to cluster nouns that indicate the actual strength or weakness. However,","In Document Section 2, the neural model used is a BERT model. The authors fine-tune BERT-base on the binary answerability identification task and also use it for evidence identification in the answer sentence selection task. They"
+qasper_e,qasper_e_pair_5,1_kv_quant_4bit,6617,3.764705882352941,3.764705882352941,219.705078125,219.705078125,0.13953488372093023,0.0,0.06451612903225806,0.0,0.10202550637659415,0.0,0.0,0.0,7.145932318635261,1.001265244177578,"In Document Section 1, the authors mention that they used a simple clustering algorithm for discovering clusters within sentence classes. However, they do not specify the exact clustering algorithm they used. They compare the results of clust","In Document Section 2, the neural model used for the answerability identification task is a BERT model. The authors fine-tune BERT-base on the binary answerability identification task with a learning rate of 2e-"
+qasper_e,qasper_e_pair_5,3_snap_h2o_evict,6617,3.3333333333333335,3.3333333333333335,248.1375,248.1375,0.05555555555555555,0.0,0.06451612903225806,0.0,0.06003584229390681,0.0,0.0,538.5648980000042,9.72301848833028,1.3623583385296305,"In Document Section 1, the authors mention that they built a simple set of patterns for each of the three classes (STRENGTH, WEAKNESS, SUGGESTION) on the POS-tagged form of","In Document Section 2, the authors mention the use of BERT (Bidirectional Encoder Representations from Transformers) as a neural model for the task of privacy question answering. They also provide baselines using SVM"
+qasper_e,qasper_e_pair_5,5_question_aware_block,6617,1.0,3.3333333333333335,248.1375,827.125,0.4651162790697675,0.0,0.0,0.0,0.23255813953488375,0.0,0.0,1989.6388970000771,9.744047895013221,1.3653049119196965,"In Document Section 1, the specific clustering algorithm used for discovering clusters within sentence classes was not mentioned. However, it was stated that a simple clustering algorithm which uses the cosine similarity between word embeddings of","In Document Section 2, the type of neural model used is not explicitly mentioned. The document focuses on establishing baselines for the subtask of deciding on the answerability of a question and the overall task of identifying evidence for questions from policies"
+qasper_e,qasper_e_pair_5,8_kivi4bit_paged_block_s1_s2,6617,3.764705882352941,12.549019607843139,65.9115234375,219.705078125,0.4651162790697675,0.0,0.0,0.0,0.23255813953488375,0.0,0.34858980702622466,1991.0894459999327,5.324740667370428,0.7460856787844785,"In Document Section 1, the clustering algorithm used for discovering clusters within sentence classes was not explicitly mentioned. However, it was stated that a simple clustering algorithm which uses the cosine similarity between word embeddings of","In Document Section 2, the specific type of neural model used is not explicitly mentioned. However, it is mentioned that machine learning methods are used for identifying relevant evidence for questions in the privacy domain, and baselines are described for both the sub"
+qasper_e,qasper_e_pair_6,0_full_kv_baseline,6625,1.0,1.0,828.125,828.125,0.3111111111111111,0.0,0.11764705882352941,0.0,0.21437908496732028,0.0,0.0,0.0,7.131777798525938,1.0,"In Document Section 1, the pivot-based baselines refer to methods that use a pivot language to accomplish translation between low-resource languages. The pivot language acts as an intermediary, with the source language being translated","In Document Section 2, the datasets used for the emotion detection task are EmotionLines, which is a dialogue dataset composed of two subsets: Friends and EmotionPush. The Friends subset comes from the scripts of the Friends TV sit"
+qasper_e,qasper_e_pair_6,1_kv_quant_4bit,6625,3.764705882352941,3.764705882352941,219.970703125,219.970703125,0.30434782608695654,0.0,0.125,0.0,0.21467391304347827,0.0,0.0,0.0,7.139431610351831,1.001073198302319,"In Document Section 1, the pivot-based baselines refer to methods that use a high-resource language (pivot language) to facilitate translation between low-resource languages. The basic idea is to translate the source language to the","In Document Section 2, the datasets used for the emotion detection task are EmotionLines, which consists of two subsets: Friends and EmotionPush. The Friends subset comes from the scripts of the Friends TV sitcom, while the"
+qasper_e,qasper_e_pair_6,3_snap_h2o_evict,6625,3.3333333333333335,3.3333333333333335,248.4375,248.4375,0.21739130434782608,0.0,0.11764705882352941,0.0,0.16751918158567775,0.0,0.0,540.3768189999028,9.750843606797725,1.3672388403369942,"In Document Section 1, the pivot-based baselines refer to methods that use a high-resource language (pivot language) to facilitate translation between low-resource languages. The basic idea is to first translate the low-resource","In Document Section 2, the dataset used for the emotion detection task is EmotionLines, which is a dialogue dataset for emotion recognition. The dataset is divided into two subsets: Friends and EmotionPush. The Friends subset consists of"
+qasper_e,qasper_e_pair_6,5_question_aware_block,6625,1.0,3.3333333333333335,248.4375,828.125,0.30434782608695654,0.0,0.12903225806451613,0.0,0.21669004207573633,0.0,0.0,1992.0537710004282,9.770158180483966,1.369947081428049,"In Document Section 1, the pivot-based baselines refer to methods that use a high-resource language (pivot language) to facilitate translation between low-resource languages. The basic idea is to translate the source language (low","In Document Section 2, the dataset used for the emotion detection task is EmotionLines BIBREF6, which is a dialogue dataset composed of two subsets: one is a collection of 1,000 English dialogues"
+qasper_e,qasper_e_pair_6,8_kivi4bit_paged_block_s1_s2,6625,3.764705882352941,12.549019607843137,65.9912109375,219.970703125,0.3333333333333333,0.0,0.125,0.0,0.22916666666666666,0.0,0.32971014492753625,2001.9184449997738,5.217256770918111,0.7315506621639924,"In Document Section 1, the pivot-based baselines refer to methods that use a rich-resource language (pivot) to translate a low-resource language (source) to a target language. The process involves translating the","In Document Section 2, the dataset used for the emotion detection task is EmotionLines BIBREF6, which is a dialogue dataset composed of two subsets: one is a collection of 1,000 English dialogues from"
+qasper_e,qasper_e_pair_7,0_full_kv_baseline,6587,1.0,1.0,823.375,823.375,0.24299065420560748,0.0,0.32941176470588235,0.0,0.2862012094557449,0.0,0.0,0.0,7.149843191418885,1.0,"In Document Section 1, the evaluation protocols for the DeepMine dataset are as follows:
+
+1. Text-dependent speaker verification (TD-SV):
+	* Three experimental setups with different numbers of speakers in the","In Gaussian-masked directional multi-head attention, the attention mechanism is modified to capture the localness relationship between characters in a sequence. The key steps are as follows:
+
+1. Gaussian weight matrix G: A matrix is"
+qasper_e,qasper_e_pair_7,1_kv_quant_4bit,6587,3.764705882352941,3.764705882352941,218.708984375,218.708984375,0.27272727272727276,0.0,0.3255813953488372,0.0,0.29915433403805497,0.0,0.0,0.0,7.151485629216226,1.000229716618025,"In Document Section 1, the evaluation protocols for the DeepMine dataset in text-dependent speaker verification (TD-SV) are as follows:
+
+1. Three experimental setups with different numbers of speakers in the evaluation set","In Gaussian-masked directional multi-head attention, the attention mechanism is modified to capture the localness relationship between characters in a sequence. The key steps are as follows:
+
+1. Gaussian weight matrix G is defined, which"
+qasper_e,qasper_e_pair_7,3_snap_h2o_evict,6587,3.3333333333333335,3.3333333333333335,247.0125,247.0125,0.11320754716981131,0.0,0.1686746987951807,0.0,0.140941122982496,0.0,0.0,538.9281969996773,9.738895677823493,1.3621131844558414,"In Document Section 1, the evaluation protocols for the DeepMine dataset in the context of text-dependent speaker verification are described as follows:
+
+1. Part1 - Text-dependent (TD) speaker verification:","In Document Section 2, the Gaussian-masked directional multi-head attention is a modification of the multi-head attention mechanism used in the Transformer model. Here's a simplified explanation of how it works:"
+qasper_e,qasper_e_pair_7,5_question_aware_block,6587,1.0,3.3333333333333335,247.0125,823.375,0.1320754716981132,0.0,0.18823529411764706,0.0,0.16015538290788012,0.0,0.0,2000.1266389999728,9.77467763564174,1.3671177638375531,"In Document Section 1, the evaluation setups for each part of the DeepMine dataset are described. Here are the evaluation protocols provided for each part:
+
+1. Part1 - Text-dependent (TD):
+*","In Gaussian-masked directional multi-head attention, the main idea is to improve the standard multi-head self-attention mechanism used in the Transformer model to capture directional information more effectively. Here's a step-"
+qasper_e,qasper_e_pair_7,8_kivi4bit_paged_block_s1_s2,6587,3.764705882352941,12.549019607843139,65.6126953125,218.708984375,0.1320754716981132,0.0,0.18823529411764706,0.0,0.16015538290788012,0.0,0.37082912032355914,2007.9266890006693,5.492348394953758,0.7681774617862358,"In Document Section 1, the evaluation setups for each part of the DeepMine dataset are described. Here are the evaluation protocols provided for each part:
+
+1. Part1 - Text-dependent (TD)
+*","In Gaussian-masked directional multi-head attention, the main idea is to improve the standard multi-head self-attention mechanism used in the Transformer model to capture directional information more effectively. Here's a step-"
+qasper_e,qasper_e_pair_8,0_full_kv_baseline,7033,1.0,1.0,879.125,879.125,0.14285714285714285,0.0,0.07547169811320754,0.0,0.10916442048517519,0.0,0.0,0.0,6.917758988661907,1.0,"In Document Section 1, the amount of training data used for the non-English languages varies depending on the specific language. For languages like French, Russian, and Arabic, which are considered high resource languages, parallel data is used for","In Document Section 2, the focus is on cases where attention does not follow alignment, which are analyzed to determine whether those cases represent errors or desirable behavior of the attention model. The analysis is conducted using two different attention models: the"
+qasper_e,qasper_e_pair_8,1_kv_quant_4bit,7033,3.764705882352941,3.764705882352941,233.517578125,233.517578125,0.13333333333333336,0.0,0.0784313725490196,0.0,0.10588235294117648,0.0,0.0,0.0,6.9238489802208285,1.0008803416784111,"In Document Section 1, the amount of training data from the non-English language varies for each language. For languages where parallel data is used to initialize foreign specific parameters, the amount of data used is not specified, but it is mentioned","In Document Section 2, the focus is on examining cases where attention does not follow alignment, answering the question whether those cases represent errors or desirable behavior of the attention model. The analysis is conducted using two different attention models: the"
+qasper_e,qasper_e_pair_8,3_snap_h2o_evict,7033,3.3333333333333335,3.3333333333333335,263.7375,263.7375,0.19512195121951217,0.0,0.0851063829787234,0.0,0.14011416709911778,0.0,0.0,549.6764359995723,9.629657250862774,1.392019766321091,"In Document Section 1, the amount of training data from the non-English language used by the system is not explicitly mentioned. However, it is stated that the system is built by adapting an existing English pre-trained model to","In Document Section 2, the focus is on examining cases where the attention mechanism in Neural Machine Translation (NMT) models behaves differently from human alignments. The authors argue that in some cases, the attention mechanism may"
+qasper_e,qasper_e_pair_8,5_question_aware_block,7033,1.0,3.3333333333333335,263.7375,879.125,0.16216216216216214,0.0,0.12244897959183675,0.0,0.14230557087699944,0.0,0.0,2017.4315269996441,9.663616421396442,1.396928750659708,"In Document Section 1, the system uses monolingual data (e.g., English and foreign monolingual data) for the target language when parallel data is not available. However, the specific amount of data used is","In Document Section 2, the text discusses the relationship between attention and alignment in Neural Machine Translation (NMT). While it is a commonly held assumption that attention corresponds to word alignments, the text suggests that this relationship is"
+qasper_e,qasper_e_pair_8,8_kivi4bit_paged_block_s1_s2,7033,3.764705882352941,12.549019607843139,70.05527343749999,233.517578125,0.16216216216216214,0.0,0.16,0.0,0.16108108108108107,0.0,0.3721532091097308,2009.1443420005817,5.497444977977474,0.7946858205074354,"In Document Section 1, the system uses monolingual data (e.g., English and foreign monolingual data) for the target language when parallel data is not available. However, the specific amount of data used is","In Document Section 2, the text discusses the common assumption that attention in attention models corresponds to word alignments. However, the text also mentions that there are cases where the attention paid by the model to different words in the source"
+qasper_e,qasper_e_pair_9,0_full_kv_baseline,6186,1.0,1.0,773.25,773.25,0.05882352941176471,0.0,0.0,0.0,0.029411764705882356,0.0,0.0,0.0,7.314971334987031,1.0,"In Document Section 1, the authors do not explicitly specify the exact model they use for end-to-end speech recognition. However, they mention that the RNN takes in spectrograms of utterances, passes them through two","In Document Section 2, the baseline for the Nepali Named Entity Recognition (NER) model is not explicitly mentioned. However, it is mentioned that the model is compared with several other models, including BiLSTM, Bi"
+qasper_e,qasper_e_pair_9,1_kv_quant_4bit,6186,3.764705882352941,3.764705882352941,205.39453125,205.39453125,0.05882352941176471,0.0,0.0,0.0,0.029411764705882356,0.0,0.0,0.0,7.3233646786991216,1.0011474199047024,"In Document Section 1, the authors do not explicitly specify the exact model they use for end-to-end speech recognition. However, they mention that the RNN takes in spectrograms of utterances, passes them through two","In Document Section 2, the baseline for the Nepali Named Entity Recognition (NER) model is not explicitly mentioned. However, it is mentioned that the model is compared with several other models, including BiLSTM, Bi"
+qasper_e,qasper_e_pair_9,3_snap_h2o_evict,6186,3.3333333333333335,3.3333333333333335,231.975,231.975,0.2222222222222222,0.0,0.0,0.0,0.1111111111111111,0.0,0.0,543.7364230001549,9.847465303271065,1.346206957253719,"In Document Section 1, the authors do not explicitly specify the exact model architecture they use for end-to-end speech recognition. However, they mention that they use a Recurrent Neural Network (RNN) for implementing the","In Document Section 2, the baseline for the Nepali Named Entity Recognition (NER) task is not explicitly mentioned. However, the authors compare their proposed neural network-based approach with various models such as BiLSTM,"
+qasper_e,qasper_e_pair_9,5_question_aware_block,6186,1.0,3.3333333333333335,231.975,773.25,0.16666666666666666,0.0,0.041666666666666664,0.0,0.10416666666666666,0.0,0.0,2003.894131998095,9.901698695251534,1.3536209838434166,"In Document Section 1, the authors do not explicitly specify the exact model they use for end-to-end speech recognition. However, they mention that the conditional distribution is modeled by a Recurrent Neural Network (R","In Document Section 2, the baseline for the Nepali Named Entity Recognition (NER) task is not explicitly mentioned. However, the paper proposes a neural-based NER model for Nepali language and compares its"
+qasper_e,qasper_e_pair_9,8_kivi4bit_paged_block_s1_s2,6186,3.764705882352941,12.549019607843137,61.618359375,205.39453125,0.2222222222222222,0.0,0.04081632653061225,0.0,0.13151927437641722,0.0,0.4285714285714286,2012.749581999742,6.226766187237866,0.8512358971874092,"In Document Section 1, the authors do not explicitly specify the exact model they use for end-to-end speech recognition. However, they mention that the conditional distribution is modeled using a Recurrent Neural Network (RNN),","In Document Section 2, the baseline for the Nepali Named Entity Recognition (NER) task is not explicitly mentioned. However, the paper proposes a neural NER model for Nepali language and compares its performance with"
+qasper_e,qasper_e_pair_10,0_full_kv_baseline,6801,1.0,1.0,850.125,850.125,0.0,0.0,0.05714285714285715,0.0,0.028571428571428574,0.0,0.0,0.0,7.040440197131414,1.0,"The publication date for the paper discussed in Document Section 1 is not explicitly mentioned in the provided text. However, it can be inferred that the paper was published after 2018 since it mentions BERT, which was","In Document Section 2, around 500 different workers were involved in the annotation process for the human evaluation of the table-to-text models. However, it's important to note that each pair was judged by"
+qasper_e,qasper_e_pair_10,1_kv_quant_4bit,6801,3.764705882352941,3.764705882352941,225.814453125,225.814453125,0.0,0.0,0.05405405405405405,0.0,0.027027027027027025,0.0,0.0,0.0,7.031685638908797,0.9987565325494586,"The publication date for the paper discussed in Document Section 1 is not explicitly mentioned in the provided text. However, the paper was likely published in a conference or journal after 2018, as it references works published in 2","In Document Section 2, it is mentioned that around 500 different workers were involved in the annotation process for the human evaluation of the table-to-text models. However, it is not explicitly stated how many workers were"
+qasper_e,qasper_e_pair_10,3_snap_h2o_evict,6801,3.3333333333333335,3.3333333333333335,255.0375,255.0375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,551.857538999684,9.652443195574214,1.3709999553020913,"The publication date for the paper discussed in Document Section 1 is not explicitly mentioned in the provided text. However, it can be inferred that the paper was published after 2018 since it mentions the use of BERT","In Document Section 2, the authors mention that they collected human evaluations from around 1100 tables for their evaluation study of table-to-text models. However, they do not specify the exact number of people who participated"
+qasper_e,qasper_e_pair_10,5_question_aware_block,6801,1.0,3.3333333333333335,255.0375,850.125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2014.6607770002447,9.675336448905718,1.3742516345565832,"The publication date for the paper discussed in Document Section 1 is not explicitly mentioned in the provided text. However, it can be inferred that the paper was published after 2018 since it mentions the use of BERT","In Document Section 2, the number of people who participated in the evaluation study of table-to-text models was not explicitly mentioned. However, it was stated that each table and reference pair was judged by 3 independent workers,"
+qasper_e,qasper_e_pair_10,8_kivi4bit_paged_block_s1_s2,6801,3.764705882352941,12.549019607843137,67.7443359375,225.814453125,0.0,0.0,0.0,0.0,0.0,0.0,0.3692073170731708,2028.6598849997972,5.767146372942236,0.8191457084305646,"The publication date for the paper discussed in Document Section 1 is not explicitly mentioned in the provided text. However, it can be inferred that the paper was published after the year 2018 since it references works published in that","In Document Section 2, the number of people who participated in their evaluation study of table-to-text models is not explicitly mentioned. However, they mention that they used Thurstone's method for computing correlations between the generated"
+qasper_e,qasper_e_pair_11,0_full_kv_baseline,7004,1.0,1.0,875.5,875.5,0.4444444444444444,0.0,0.06060606060606061,0.0,0.2525252525252525,0.0,0.0,0.0,6.9390813758005425,1.0,"In Document Section 1, the models used in the experiments are:
+
+1. Linear Support Vector Machine (SVM)
+2. Bidirectional Long Short-Term Memory (BiLSTM) model
+3.","In Document Section 2, the authors explore the following machine learning models for Nepali Named Entity Recognition (NER):
+
+1. BiLSTM (Bidirectional Long Short-Term Memory)
+2. Bi"
+qasper_e,qasper_e_pair_11,1_kv_quant_4bit,7004,3.764705882352941,3.764705882352941,232.5546875,232.5546875,0.4444444444444444,0.0,0.05714285714285714,0.0,0.2507936507936508,0.0,0.0,0.0,6.9368136123496935,0.9996731896733828,"In Document Section 1, the models used in the experiments are:
+
+1. Linear Support Vector Machine (SVM)
+2. Bidirectional Long Short-Term Memory (BiLSTM) model
+3.","In Document Section 2, the authors propose a neural-based Named Entity Recognition (NER) model for the Nepali language. They compare their model with several existing models, including:
+
+1. BiLSTM ("
+qasper_e,qasper_e_pair_11,3_snap_h2o_evict,7004,3.3333333333333335,3.3333333333333335,262.65,262.65,0.3783783783783784,0.0,0.0,0.0,0.1891891891891892,0.0,0.0,546.3868779997938,9.616899994498276,1.3859039076896256,"In Document Section 1, the models used in the experiments are:
+
+1. Linear SVM (Support Vector Machine)
+2. Bi-directional Long Short-Term Memory (BiLSTM)
+3. Con","In Document Section 2, the authors propose a neural-based Named Entity Recognition (NER) model for the Nepali language. They compare their model with several state-of-the-art models, including:"
+qasper_e,qasper_e_pair_11,5_question_aware_block,7004,1.0,3.3333333333333335,262.65,875.5,0.27906976744186046,0.0,0.0,0.0,0.13953488372093023,0.0,0.0,2002.296382998793,9.656660294302675,1.391633815965822,"In Document Section 1, the experiments use several models for evaluating the proposed dataset. The models mentioned include:
+
+1. Linear SVM trained on word unigrams.
+2. Deep learning methods, but the","In Document Section 2, the authors propose a neural-based Named Entity Recognition (NER) model for the Nepali language. They do not explicitly mention which specific machine learning models they explore, but they mention that they use"
+qasper_e,qasper_e_pair_11,8_kivi4bit_paged_block_s1_s2,7004,3.764705882352941,12.549019607843137,69.76640625,232.5546875,0.24489795918367344,0.0,0.0,0.0,0.12244897959183672,0.0,0.46395663956639566,1999.165097999139,6.437330955205194,0.9276920973509317,"In Document Section 1, the experiments use a linear SVM trained on word unigrams as the simplest model. Additionally, they also evaluate and compare the models using deep learning methods, but the specific deep learning models are not","In Document Section 2, the authors propose a neural-based Named Entity Recognition (NER) model for the Nepali language. They do not explicitly mention which specific machine learning models they explore, but they mention that they use"
+lcc_e,lcc_e_pair_0,0_full_kv_baseline,4495,1.0,1.0,561.875,561.875,0.0,0.0,0.07692307692307691,0.0,0.03846153846153846,0.0,0.0,0.0,8.136832430496042,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```java
+add(buttonsPanel,""cell 2 9 1 1, align right"");
+```
+
+This line","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+[EntityFieldDatabaseMappingAttribute(TableName=""WorkQueue"", ColumnName=""GroupID"")]
+public ISearch"
+lcc_e,lcc_e_pair_0,1_kv_quant_4bit,4495,3.764705882352941,3.764705882352941,149.248046875,149.248046875,0.0,0.0,0.07692307692307691,0.0,0.03846153846153846,0.0,0.0,0.0,8.115362873708904,0.9973614355499478,"The next line of code in the snippet from Document Section 1 would be:
+
+```java
+add(raspodelaScrollPane,""cell 2 0 1 7, grow"");
+```","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+[EntityFieldDatabaseMappingAttribute(TableName=""WorkQueue"", ColumnName=""GroupID"")]
+public ISearch"
+lcc_e,lcc_e_pair_0,3_snap_h2o_evict,4495,3.3333333333333335,3.3333333333333335,168.5625,168.5625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,533.7167659999977,10.228704667798674,1.2570868031474387,"The next line of code in the snippet from Document Section 1 would be:
+
+```java
+private void handleRaspodeli() {
+```
+
+This is based on the naming convention used in the","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+public override void ToXml(XmlWriter writer)
+{
+    writer.WriteStartElement(""WorkQueueSelect"
+lcc_e,lcc_e_pair_0,5_question_aware_block,4495,1.0,3.3333333333333335,168.5625,561.875,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2020.865918000709,10.260008001029409,1.26093391853271,"Based on the given code snippet, the next line of code would likely be:
+
+```java
+setLayout(new MigLayout());
+```
+
+This is because the code snippet is creating a JPanel and","Based on the given code snippet, the next line of code would likely be:
+
+```csharp
+public class EntityBroker : IEntityBroker
+{
+```
+
+This is because the code sn"
+lcc_e,lcc_e_pair_0,8_kivi4bit_paged_block_s1_s2,4495,3.764705882352941,12.549019607843137,44.7744140625,149.248046875,0.0,0.0,0.0,0.0,0.0,0.0,0.265625,2019.3035789998248,5.731052041371557,0.7043345294776062,"Based on the context, the next line of code would likely be:
+
+```java
+setLayout(new MigLayout());
+```
+
+This is because the code snippet is creating a JPanel and setting up various","Based on the context, the next line of code in Document Section 2 would likely be:
+
+```csharp
+public class EntityBroker : IEntityBroker
+{
+```
+
+This is because the"
+lcc_e,lcc_e_pair_1,0_full_kv_baseline,6779,1.0,1.0,847.375,847.375,0.07142857142857142,0.0,0.15384615384615385,0.0,0.11263736263736264,0.0,0.0,0.0,7.027903055095182,1.0,"The next line of code in Document Section 1 is:
+
+```csharp
+static void BuildHash ()
+{
+}
+```
+
+This function is used to build a hash table for storing aliases","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+def _parse_char_class(source):
+    for class_name, class_contents in _BRACKET"
+lcc_e,lcc_e_pair_1,1_kv_quant_4bit,6779,3.764705882352941,3.764705882352941,225.083984375,225.083984375,0.07407407407407408,0.0,0.16666666666666666,0.0,0.12037037037037038,0.0,0.0,0.0,7.038681514136102,1.0015336664374028,"The next line of code in Document Section 1 is:
+
+```csharp
+static Dictionary<string, string> aliases;
+```
+
+This line declares a static dictionary named `aliases` that","The next line of code in Document Section 2 would be:
+
+```python
+def _parse_char_class(source):
+    for class_name, class_contents in _BRACKET_CHARACTER"
+lcc_e,lcc_e_pair_1,3_snap_h2o_evict,6779,3.3333333333333335,3.3333333333333335,254.21249999999998,254.21249999999998,0.0,0.0,0.16666666666666666,0.0,0.08333333333333333,0.0,0.0,554.9568970000109,9.6957628729024,1.3796096498333221,"The next line of code in Document Section 1 would likely be:
+
+```csharp
+static void BuildHash ()
+{
+}
+```
+
+This is because the code snippet provided is a part of","The next line of code in Document Section 2 would be:
+
+```python
+def _parse_char_class(source):
+    for class_name, class_contents in _BRACKET_CHARACTER"
+lcc_e,lcc_e_pair_1,5_question_aware_block,6779,1.0,3.3333333333333335,254.21249999999998,847.375,0.0,0.0,0.15384615384615385,0.0,0.07692307692307693,0.0,0.0,2030.3642790004233,9.718535827062219,1.382850012425306,"The next line of code in Document Section 1 would likely be:
+
+```csharp
+static void BuildAliasMap()
+```
+
+This function is not explicitly shown in the provided code snippet, but it","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+def _parse_char_class(source):
+    for class_name, class_contents in _BRACKET"
+lcc_e,lcc_e_pair_1,8_kivi4bit_paged_block_s1_s2,6779,3.764705882352941,12.549019607843137,67.5251953125,225.083984375,0.07407407407407408,0.0,0.16666666666666666,0.0,0.12037037037037038,0.0,0.5517676767676767,2032.6880859993253,7.719710915411166,1.0984373083823955,"The next line of code in Document Section 1 is:
+
+```csharp
+static Dictionary<string, string> aliases;
+```
+
+This line declares a static dictionary named `aliases` that","The next line of code in Document Section 2 would be:
+
+```python
+def _parse_char_class(source):
+    for class_name, class_contents in _BRACKET_CHARACTER_CLAS"
+lcc_e,lcc_e_pair_2,0_full_kv_baseline,6219,1.0,1.0,777.375,777.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.3046658981975865,1.0,"The next line of code in Document Section 1 is:
+
+`plt.show()`
+
+This line is used to display the image that was plotted in the previous line using `plt.imshow()`.","The next line of code in the snippet from Document Section 2 is:
+```
+public void testNotInSelect()
+```
+This line declares a new test method called `testNotInSelect()`. The"
+lcc_e,lcc_e_pair_2,1_kv_quant_4bit,6219,3.764705882352941,3.764705882352941,206.490234375,206.490234375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.310275730963406,1.0007679793770177,"The next line of code in Document Section 1 is:
+
+`plt.show()`
+
+This line is used to display the image that was plotted in the previous line using `plt.imshow()`.","The next line of code in the snippet from Document Section 2 is:
+```
+public void testNotInSelect()
+```
+This line declares a new test method called `testNotInSelect()`. The"
+lcc_e,lcc_e_pair_2,3_snap_h2o_evict,6219,3.3333333333333335,3.3333333333333335,233.21249999999998,233.21249999999998,0.0,0.0,0.0,0.0,0.0,0.0,0.0,545.149444999879,9.773922611044028,1.3380382822786907,"The next line of code in Document Section 1 is:
+
+`plt.show()`
+
+This line is used to display the image that was plotted in the previous line using `plt.imshow()`.","The next line of code in Document Section 2 is:
+
+```
+public void testNotInSelect()
+```
+
+This line is the start of a new test method for testing the NOT IN operator in SQL-"
+lcc_e,lcc_e_pair_2,5_question_aware_block,6219,1.0,3.3333333333333335,233.21249999999998,777.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2032.875731999411,9.832204418971486,1.3460169918787888,"The next line of code in Document Section 1 is:
+
+`plt.show()`
+
+This line is used to display the plot created by the previous line of code (`plt.imshow(img,","The next line of code in Document Section 2 is:
+
+```
+public void testNotInNullableCoercion()
+```
+
+This line is the start of a new test method in the TestSubselectIn"
+lcc_e,lcc_e_pair_2,8_kivi4bit_paged_block_s1_s2,6219,3.764705882352941,12.549019607843139,61.947070312499996,206.490234375,0.0,0.0,0.0,0.0,0.0,0.0,0.3383940620782726,2026.112838998415,5.715903149409858,0.782500285306717,"The next line of code in Document Section 1 is:
+
+`plt.show()`
+
+This line is used to display the plot created by the previous line of code (`plt.imshow(img, c","The next line of code in Document Section 2 is:
+
+```
+public void testNotInSelect()
+```
+
+This line is the start of a new test method in the `TestSubselectIn` class"
+lcc_e,lcc_e_pair_3,0_full_kv_baseline,9038,1.0,1.0,1129.75,1129.75,0.07692307692307693,0.0,0.0,0.0,0.038461538461538464,0.0,0.0,0.0,5.7744718163741675,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```java
+private void createPubMedProperties() {
+    renewPropertyPage(""PubMed"");
+    activePropertyPage = new Pub","The next line of code in Document Section 2 would likely be:
+
+```java
+add(panel, BorderLayout.CENTER);
+```
+
+This line adds the `panel` to the center of the"
+lcc_e,lcc_e_pair_3,1_kv_quant_4bit,9038,3.764705882352941,3.764705882352941,300.08984375,300.08984375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.776973502916771,1.000433232098477,"Based on the context, the next line of code in Document Section 1 could be:
+
+```java
+public void saveSettings() {
+```
+
+This is because the method `saveSettings()` is being called","The next line of code in the snippet from Document Section 2 would likely be:
+
+```java
+add(panel, BorderLayout.CENTER);
+```
+
+This line adds the `panel` to"
+lcc_e,lcc_e_pair_3,3_snap_h2o_evict,9038,3.3333333333333335,3.3333333333333335,338.925,338.925,0.06666666666666667,0.0,0.0,0.0,0.03333333333333333,0.0,0.0,569.0791590004665,9.215646978072211,1.595928990758982,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+private void createGoogleDesktopSearchProperties() {
+```
+
+This method is a new method that will be defined to","The next line of code in Document Section 2 would be:
+
+```java
+public void onRelocalization() {
+    clearButton.setText(Language.INSTANCE.localize(""common.clear""));
+    search"
+lcc_e,lcc_e_pair_3,5_question_aware_block,9038,1.0,3.3333333333333335,338.925,1129.75,0.0,0.0,0.07692307692307691,0.0,0.03846153846153846,0.0,0.0,2055.5975019997277,9.221601919698188,1.5969602438008776,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+private void createGeneralProps() {
+```
+
+This method is a method declaration for the `PreferencesDialog` class,","The next line of code in Document Section 2 would be:
+
+`nilCard.setTitle(Language.INSTANCE.localize(""tabs.instances.nodisplay""));`
+
+This line sets the title of the"
+lcc_e,lcc_e_pair_3,8_kivi4bit_paged_block_s1_s2,9038,3.764705882352941,12.549019607843139,90.02695312499999,300.08984375,0.0,0.0,0.07407407407407407,0.0,0.037037037037037035,0.0,0.48205128205128206,2049.985154000751,6.683269720003567,1.1573819965754097,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public PreferencesDialog(Shell parentShell, String dialogTitle, GUI fetcherGui) {
+```
+
+This","The next line of code in the snippet from Document Section 2 would be:
+
+`nilCard.setTitle(Language.INSTANCE.localize(""tabs.instances""));`
+
+This line sets the title of the `"
+lcc_e,lcc_e_pair_4,0_full_kv_baseline,6904,1.0,1.0,863.0,863.0,0.0,0.0,0.4444444444444444,0.0,0.2222222222222222,0.0,0.0,0.0,6.97099436308965,1.0,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public GraphicsImage(DataInputStream in, File dir) throws IOException {
+```
+
+This is the constructor for the","The next line of code in the snippet from Document Section 2 is:
+
+```python
+self.__tick_id = gobject.timeout_add(1000/60, self._tick_cb"
+lcc_e,lcc_e_pair_4,1_kv_quant_4bit,6904,3.764705882352941,3.764705882352941,229.234375,229.234375,0.0,0.0,0.37037037037037035,0.0,0.18518518518518517,0.0,0.0,0.0,6.978390005314933,1.0010609163972992,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public void setFile(String fileName, boolean constrainAspect) {
+```
+
+This method sets the file for","The next line of code in the snippet from Document Section 2 is:
+
+```python
+self.__tick_id = gobject.idle_add(self._tick_cb)
+```
+
+This line"
+lcc_e,lcc_e_pair_4,3_snap_h2o_evict,6904,3.3333333333333335,3.3333333333333335,258.9,258.9,0.0,0.0,0.4444444444444444,0.0,0.2222222222222222,0.0,0.0,553.4641589993043,9.662624635230618,1.3861185552512765,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public GraphicsImage(DataInputStream in, File dir) throws IOException {
+```
+
+This is a constructor for the","The next line of code in the snippet from Document Section 2 is:
+
+```python
+self.__tick_id = gobject.timeout_add(1000/60, self._tick_cb"
+lcc_e,lcc_e_pair_4,5_question_aware_block,6904,1.0,3.3333333333333335,258.9,863.0,0.06896551724137931,0.0,0.0,0.0,0.034482758620689655,0.0,0.0,2029.5019129998764,9.706868096831622,1.392465348735326,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public GraphicsImage(Transformation transform, float x, float y) {
+```
+
+This is the constructor for","The next line of code in the snippet from Document Section 2 is:
+
+`class Translator(object):`
+
+This line defines a new class named `Translator` that inherits from the built-"
+lcc_e,lcc_e_pair_4,8_kivi4bit_paged_block_s1_s2,6904,3.764705882352941,12.549019607843137,68.7703125,229.234375,0.06896551724137931,0.0,0.0,0.0,0.034482758620689655,0.0,0.46203007518796996,2033.8617140005226,6.699076346286635,0.9609929369269354,"The next line of code in the snippet from Document Section 1 is:
+
+```java
+public GraphicsImage(Transformation transform, float x, float y) {
+```
+
+This is the constructor for","The next line of code in the snippet from Document Section 2 is:
+
+```python
+class Translator(object):
+```
+
+This line defines a new class named `Translator` that inher"
+lcc_e,lcc_e_pair_5,0_full_kv_baseline,7409,1.0,1.0,926.125,926.125,0.0,0.0,0.08,0.0,0.04,0.0,0.0,0.0,6.685868158901194,1.0,"The next line of code in the snippet from Document Section 1 is:
+
+`def run_tests(config, test_paths, product, **kwargs):`
+
+This function is defined to run the web-platform","The next line of code in the snippet from Document Section 2 would likely be:
+
+```python
+self._wavemeterdll.Operation(self._cCtrlStop) #stops measurement
+```"
+lcc_e,lcc_e_pair_5,1_kv_quant_4bit,7409,3.764705882352941,3.764705882352941,246.001953125,246.001953125,0.0,0.0,0.08695652173913043,0.0,0.043478260869565216,0.0,0.0,0.0,6.718429943405894,1.0048702402935286,"Based on the context, the next line of code in Document Section 1 would likely be:
+
+```python
+def run_tests(config, test_paths, product, **kwargs):
+```
+
+This is","The next line of code in the snippet from Document Section 2 is:
+
+```python
+self._hardware_pull.handle_timer.connect(self._hardware_pull.handle_timer)
+``"
+lcc_e,lcc_e_pair_5,3_snap_h2o_evict,7409,3.3333333333333335,3.3333333333333335,277.8375,277.8375,0.0,0.0,0.08,0.0,0.04,0.0,0.0,553.4338750003371,9.552368814521053,1.428740230511958,"The next line of code in the snippet from Document Section 1 is:
+
+`def run_tests(config, test_paths, product, **kwargs):`
+
+This function is defined to run the web-platform","The next line of code in the snippet from Document Section 2 is:
+
+```python
+def handle_wavelength(self, wavelength1, wavelength2):
+    """""" Function to save the wavelength,"
+lcc_e,lcc_e_pair_5,5_question_aware_block,7409,1.0,3.3333333333333335,277.8375,926.125,0.0,0.0,0.06896551724137932,0.0,0.03448275862068966,0.0,0.0,2036.4264030004051,9.56571894290045,1.4307369986297416,"The next line of code in the snippet from Document Section 1 is:
+
+`logger = wptlogging.setup(*args, **kwargs)`
+
+This line sets up the logging system for the web-platform-","The next line of code in the snippet from Document Section 2 would likely be:
+
+```python
+def __init__(self, config, **kwargs):
+```
+
+This is because the code snippet provided"
+lcc_e,lcc_e_pair_5,8_kivi4bit_paged_block_s1_s2,7409,3.764705882352941,12.549019607843137,73.8005859375,246.001953125,0.0,0.0,0.07142857142857142,0.0,0.03571428571428571,0.0,0.41428571428571426,2046.0695080000733,5.9769463639345215,0.8939671291569139,"Based on the context, the next line of code in Document Section 1 is likely to be:
+
+`def run_tests(config, test_paths, product, **kwargs):`
+
+This function is defined to run","The next line of code in the snippet from Document Section 2 is:
+
+```python
+def __init__(self, config, **kwargs):
+```
+
+This is the constructor method for the HardwarePull class"
+lcc_e,lcc_e_pair_6,0_full_kv_baseline,7431,1.0,1.0,928.875,928.875,0.0,0.0,0.07142857142857142,0.0,0.03571428571428571,0.0,0.0,0.0,6.672694221214085,1.0,"The next line of code in the snippet from Document Section 1 is:
+
+`supportedStatusSet1.put(supportedStatus.getStatusName(), supportedStatus);`
+
+This line is adding the supported status to the","The next line of code in the snippet from Document Section 2 is:
+
+`public ServerBattle(ZkLobbyServer server, string founder) {`
+
+This line is the constructor for the `ServerBattle`"
+lcc_e,lcc_e_pair_6,1_kv_quant_4bit,7431,3.764705882352941,3.764705882352941,246.732421875,246.732421875,0.0,0.0,0.07142857142857142,0.0,0.03571428571428571,0.0,0.0,0.0,6.684499990252986,1.0017692657040043,"The next line of code in the snippet from Document Section 1 is:
+
+`supportedStatusSet2.put(supportedStatus.getStatusName(), supportedStatus);`
+
+This line is adding the supported status to the","The next line of code in the provided snippet is:
+
+`public ServerBattle(ZkLobbyServer server, string founder) {`
+
+This line is the constructor for the `ServerBattle` class, which is"
+lcc_e,lcc_e_pair_6,3_snap_h2o_evict,7431,3.3333333333333335,3.3333333333333335,278.66249999999997,278.66249999999997,0.08,0.0,0.08000000000000002,0.0,0.08000000000000002,0.0,0.0,554.5203320007204,9.526616575487846,1.4277016538837435,"The next line of code in the snippet from Document Section 1 is:
+
+`public TestOperationSetPresence(String name)`
+
+This is the constructor for the `TestOperationSetPresence` class, which","The next line of code in the snippet from Document Section 2 is:
+
+`public ServerBattle()`
+
+This line declares the constructor for the `ServerBattle` class."
+lcc_e,lcc_e_pair_6,5_question_aware_block,7431,1.0,3.3333333333333335,278.66249999999997,928.875,0.08,0.0,0.07142857142857142,0.0,0.0757142857142857,0.0,0.0,2045.695988999796,9.54348466259251,1.430229581366324,"The next line of code in the snippet from Document Section 1 is:
+
+`public TestOperationSetPresence(String name)`
+
+This is the constructor for the `TestOperationSetPresence` class, which","The next line of code in the snippet from Document Section 2 is:
+
+`public ServerBattle(ZkLobbyServer server, string founder) {`
+
+This line is the constructor for the `ServerBattle`"
+lcc_e,lcc_e_pair_6,8_kivi4bit_paged_block_s1_s2,7431,3.764705882352941,12.549019607843137,74.0197265625,246.732421875,0.08,0.0,0.07142857142857142,0.0,0.0757142857142857,0.0,0.4024390243902439,2044.2497920003007,5.893324788317967,0.883200187651591,"The next line of code in the snippet from Document Section 1 is:
+
+`public TestOperationSetPresence(String name)`
+
+This is the constructor for the `TestOperationSetPresence` class, which","The next line of code in the snippet from Document Section 2 is:
+
+`public ServerBattle(ZkLobbyServer server, string founder) {`
+
+This line is the constructor for the `ServerBattle`"
+lcc_e,lcc_e_pair_7,0_full_kv_baseline,11363,1.0,1.0,1420.375,1420.375,0.37500000000000006,0.0,0.15384615384615383,0.0,0.2644230769230769,0.0,0.0,0.0,5.096579580177433,1.0,"The next line of code in the snippet from Document Section 1 is likely to be:
+
+`this.label11.Location = new System.Drawing.Point(292, 185);`","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+if (ret != null)
+	return ret;
+```
+
+This line checks if the `ret"
+lcc_e,lcc_e_pair_7,1_kv_quant_4bit,11363,3.764705882352941,3.764705882352941,377.287109375,377.287109375,0.45161290322580644,0.0,0.15384615384615383,0.0,0.3027295285359801,0.0,0.0,0.0,5.104503761441045,1.0015548037932012,"Based on the given code snippet, the next line of code would likely be:
+
+```csharp
+this.label16.Location = new System.Drawing.Point(6, 185);","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+if (ret != null)
+	return ret;
+```
+
+This line checks if the `ret"
+lcc_e,lcc_e_pair_7,3_snap_h2o_evict,11363,3.3333333333333335,3.3333333333333335,426.1125,426.1125,0.2285714285714286,0.0,0.0,0.0,0.1142857142857143,0.0,0.0,587.4077439993926,8.755215123014427,1.7178609664149738,"The next line of code in the snippet from Document Section 1 is:
+
+`this.label1 = new System.Windows.Forms.Label();`
+
+This line creates a new `Label` control and assigns","The next line of code in the snippet from Document Section 2 would be:
+
+```csharp
+public override Type GetType(string componentName, out string source, out string ns)
+{
+    //"
+lcc_e,lcc_e_pair_7,5_question_aware_block,11363,1.0,3.3333333333333335,426.1125,1420.375,0.25,0.0,0.14814814814814814,0.0,0.19907407407407407,0.0,0.0,2076.289793999422,8.754110232788276,1.7176441758775616,"Based on the given code snippet, the next line of code would likely be:
+
+```csharp
+this.label1 = new System.Windows.Forms.Label();
+```
+
+This is because the","The next line of code in the snippet from Document Section 2 would likely be:
+
+```csharp
+if (error != null)
+    throw error;
+```
+
+This line checks if an error"
+lcc_e,lcc_e_pair_7,8_kivi4bit_paged_block_s1_s2,11363,3.764705882352941,12.549019607843139,113.18613281249999,377.287109375,0.06896551724137932,0.0,0.08695652173913045,0.0,0.07796101949025488,0.0,0.4200892857142857,2083.4121340012643,6.149567716708667,1.206606827180078,"Based on the given code snippet, the next line of code would likely be:
+
+```csharp
+this.label6.UseMnemonic = true;
+```
+
+This is because the `","The next line of code in the snippet from Document Section 2 would likely be:
+
+```csharp
+public void RegisterAssembly(Assembly assembly)
+{
+    // ...
+}
+```
+
+This"
+lcc_e,lcc_e_pair_8,0_full_kv_baseline,9259,1.0,1.0,1157.375,1157.375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.688427969520944,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+def main():
+```
+
+This line defines the main function, which is the entry point for the script. The","The next line of code in the snippet from Document Section 2 would be:
+
+```
+return new LinkList(linkRanges, urlArray, textArray);
+```
+
+This line creates a new `"
+lcc_e,lcc_e_pair_8,1_kv_quant_4bit,9259,3.764705882352941,3.764705882352941,307.427734375,307.427734375,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.694211365440559,1.0010166949376176,"The next line of code in Document Section 1 is:
+
+    EXAMPLES = '''
+
+This line starts a new section for examples of how to use the `ce_link_status` module. The triple quotes (","The next line of code in Document Section 2 would likely be:
+
+```
+return linkList;
+```
+
+This line returns the `LinkList` object that contains the hyperlink ranges, URLs, and"
+lcc_e,lcc_e_pair_8,3_snap_h2o_evict,9259,3.3333333333333335,3.3333333333333335,347.2125,347.2125,0.0,0.0,0.06896551724137931,0.0,0.034482758620689655,0.0,0.0,572.0551280001018,9.156017472946646,1.6095866067049325,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+def main():
+```
+
+This is because the provided code snippet is a part of a Python script, and","The next line of code in Document Section 2 would likely be:
+
+```
+return new LinkList(
+    (int[][]) linkRanges.toArray(new int[linkRanges.size()][]),"
+lcc_e,lcc_e_pair_8,5_question_aware_block,9259,1.0,3.3333333333333335,347.2125,1157.375,0.0,0.0,0.19999999999999998,0.0,0.09999999999999999,0.0,0.0,2054.6559180002077,9.185024266698639,1.6146858703164986,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+def main():
+```
+
+This is because the code snippet provided is a part of a Python script, and","The next line of code in the snippet from Document Section 2 would be:
+
+```java
+public static LinkList getUrls(String s) {
+    int max = 0;
+    // ... ("
+lcc_e,lcc_e_pair_8,8_kivi4bit_paged_block_s1_s2,9259,3.764705882352941,12.549019607843137,92.2283203125,307.427734375,0.0,0.0,0.06666666666666667,0.0,0.03333333333333333,0.0,0.4541125541125541,2063.28058499912,6.629725641848812,1.1654758884829721,"The next line of code in Document Section 1 is:
+
+    EXAMPLES = '''
+
+This line defines a variable named `EXAMPLES` and assigns it a multi-line string containing examples of how to use","The next line of code in the snippet from Document Section 2 would likely be:
+
+```
+private boolean hasOnlyDigits(String s) {
+    return s.matches(""\\d+"");
+}"
+lcc_e,lcc_e_pair_9,0_full_kv_baseline,7574,1.0,1.0,946.75,946.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.567141335003443,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+m_Writer.WriteLine( ""# Web Link : {0}"", auction.WebLink != null ? auction.Web","The next line of code in the snippet from Document Section 2 would be:
+
+```java
+private void collapHubs(HashMap<Integer, ArrayList<Integer>> nodemap, ArrayList<Integer> maxs"
+lcc_e,lcc_e_pair_9,1_kv_quant_4bit,7574,3.764705882352941,3.764705882352941,251.48046875,251.48046875,0.0,0.0,0.12903225806451613,0.0,0.06451612903225806,0.0,0.0,0.0,6.572970463725827,1.0008876204157986,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+m_Writer.WriteLine( ""# Web Link : {0}"", auction.WebLink != null ? auction.Web","The next line of code in the snippet from Document Section 2 is:
+
+```java
+private void resolve(HashMap<Integer, ArrayList<Integer>> nodemap, Integer start, Integer stop, int hub_th"
+lcc_e,lcc_e_pair_9,3_snap_h2o_evict,7574,3.3333333333333335,3.3333333333333335,284.025,284.025,0.0,0.0,0.0,0.0,0.0,0.0,0.0,558.5259910003515,9.487969145233423,1.4447639636841239,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+m_Writer.WriteLine( ""###############################"" );
+```
+
+This line writes a line","The next line of code in the snippet from Document Section 2 would be:
+
+```java
+public static void main(String[] args) {
+```
+
+This line is the starting point of the main method"
+lcc_e,lcc_e_pair_9,5_question_aware_block,7574,1.0,3.3333333333333335,284.025,946.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2037.9955280004651,9.520573796156242,1.4497287800721972,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+m_Writer.WriteLine( ""# Web Link : {0}"", auction.WebLink != null ? auction.Web","The next line of code in the snippet from Document Section 2 would be:
+
+```java
+public class PathFinder10 {
+    // ...
+}
+```
+
+This line defines the class `Path"
+lcc_e,lcc_e_pair_9,8_kivi4bit_paged_block_s1_s2,7574,3.764705882352941,12.549019607843137,75.444140625,251.48046875,0.0,0.0,0.0,0.0,0.0,0.0,0.544912559618442,2042.1803379995254,7.557724295870931,1.1508392937407321,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+m_Writer.WriteLine( ""# Web Link : {0}"", auction.WebLink != null ? auction.Web","The next line of code in the snippet from Document Section 2 would be:
+
+```java
+public class PathFinder10 {
+    // ...
+}
+```
+
+This is the closing brace for the"
+lcc_e,lcc_e_pair_10,0_full_kv_baseline,4919,1.0,1.0,614.875,614.875,0.0625,0.0,0.0,0.0,0.03125,0.0,0.0,0.0,7.8898850878024795,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+this.SuspendLayout();
+```
+
+This line is used to suspend the layout of the form,","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+# join together observations with translations
+observations_with_translations = [observation.copy() for observation in"
+lcc_e,lcc_e_pair_10,1_kv_quant_4bit,4919,3.764705882352941,3.764705882352941,163.326171875,163.326171875,0.06060606060606061,0.0,0.0,0.0,0.030303030303030304,0.0,0.0,0.0,7.899334362329963,1.001197644125653,"The next line of code in the snippet from Document Section 1 would likely be:
+
+```csharp
+this.SuspendLayout();
+```
+
+This line is used to suspend the layout of the form","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+# join together observations with translations
+observations_with_translations = [observations[i] for i in"
+lcc_e,lcc_e_pair_10,3_snap_h2o_evict,4919,3.3333333333333335,3.3333333333333335,184.4625,184.4625,0.0625,0.0,0.06896551724137932,0.0,0.06573275862068967,0.0,0.0,535.8851020000657,10.128202659759763,1.2836945718534805,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+this.SuspendLayout();
+```
+
+This line is used to suspend the layout of the form,","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+behavior = [observation for observation in observations if observation['code'] in tourlist]
+```
+
+This"
+lcc_e,lcc_e_pair_10,5_question_aware_block,4919,1.0,3.3333333333333335,184.4625,614.875,0.0625,0.0,0.0,0.0,0.03125,0.0,0.0,2022.4685280008998,10.152324218197288,1.28675184812165,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+this.SuspendLayout();
+```
+
+This line is used to suspend the layout of the form,","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+behavior = json.dumps(observations, indent=4)
+```
+
+This line of code d"
+lcc_e,lcc_e_pair_10,8_kivi4bit_paged_block_s1_s2,4919,3.764705882352941,12.549019607843139,48.997851562499996,163.326171875,0.0625,0.0,0.0,0.0,0.03125,0.0,0.3888888888888889,2020.763751999766,6.3310991187062715,0.802432360959725,"The next line of code in the snippet from Document Section 1 would be:
+
+```csharp
+this.SuspendLayout();
+```
+
+This line is used to suspend the layout of the form,","The next line of code in the snippet from Document Section 2 would be:
+
+```python
+behavior = json.dumps(observations, indent=4)
+```
+
+This line of code d"
+lcc_e,lcc_e_pair_11,0_full_kv_baseline,5447,1.0,1.0,680.875,680.875,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.621387999873963,1.0,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+with Html(""div"", class_=""content"", id='subsection narrative') as sec4:
+```","The next line of code in the snippet from Document Section 2 is:
+
+`self.set_rc(3, 1500)`
+
+This line sets the collective control channel 3 to 1"
+lcc_e,lcc_e_pair_11,1_kv_quant_4bit,5447,3.764705882352941,3.764705882352941,180.857421875,180.857421875,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6262944669621255,1.0006437760534228,"The next line of code in the snippet from Document Section 1 is:
+
+```python
+        body += section
+```
+
+This line is adding the newly created HTML section to the main body of the web page","The next line of code in the snippet from Document Section 2 is:
+
+`self.takeoff(10)`
+
+This line of code calls the `takeoff` method of the `AutoTestHelic"
+lcc_e,lcc_e_pair_11,3_snap_h2o_evict,5447,3.3333333333333335,3.3333333333333335,204.2625,204.2625,0.0,0.0,0.0,0.0,0.0,0.0,0.0,542.4664180000036,9.983279591593085,1.3099030769406022,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+with Html(""div"", class_=""content"", id='EventDetail') as section:
+```
+
+This","The next line of code in the snippet from Document Section 2 is:
+
+`self.start_sitl()`
+
+This line starts the SITL (Simulator in the Loop) for the helic"
+lcc_e,lcc_e_pair_11,5_question_aware_block,5447,1.0,3.3333333333333335,204.2625,680.875,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2024.5717550005793,10.037615327555962,1.3170324523199655,"The next line of code in the snippet from Document Section 1 would be:
+
+```python
+body += section
+```
+
+This line is adding the `section` variable to the `body` variable, which","The next line of code in the snippet from Document Section 2 would be:
+
+`self.mav.wait_heartbeat()`
+
+This line of code is used to wait for the heartbeat message from the"
+lcc_e,lcc_e_pair_11,8_kivi4bit_paged_block_s1_s2,5447,3.764705882352941,12.549019607843137,54.2572265625,180.857421875,0.0,0.0,0.20689655172413793,0.0,0.10344827586206896,0.0,0.37246621621621623,2031.267569001102,6.21487016752754,0.8154512232719705,"The next line of code in the snippet from Document Section 1 is:
+
+```python
+body += section
+```
+
+This line is adding the `section` variable, which contains the HTML content for the statistics","The next line of code in the snippet from Document Section 2 would likely be:
+
+```python
+if m.alt > max_relalt_mm:
+    print(""The drone is not on the ground."")"
